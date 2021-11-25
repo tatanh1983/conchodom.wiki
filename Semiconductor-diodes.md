@@ -1,0 +1,1 @@
+Next year, I will concentrate on studying [Semiconductor diodes](https://www.futureelectronics.com/c/semiconductors/discretes--diodes), [switching diode](https://www.futureelectronics.com/c/semiconductors/discretes--diodes/products) and [What is a bridge rectifier](https://www.futureelectronics.com/c/semiconductors/discretes--diodes--bridge-rectifiers/products).
