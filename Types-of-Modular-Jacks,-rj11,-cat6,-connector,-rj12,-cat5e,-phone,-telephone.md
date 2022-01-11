@@ -1,0 +1,3 @@
+The parametric filters on our website can help refine your search results depending on the required specifications. The most common values for Number of Positions are 4, 6 and 8. We also carry modular jacks with up to 144 positions.
+
+[https://www.futureelectronics.com/c/interconnect/modular-ethernet-connectors--modular-jacks/products](https://www.futureelectronics.com/c/interconnect/modular-ethernet-connectors--modular-jacks/products)
