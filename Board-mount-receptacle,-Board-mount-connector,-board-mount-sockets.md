@@ -1,0 +1,3 @@
+IC socket, or integrated circuit socket, is used in devices that contain an integrated circuit. An IC socket is used as a placeholder for IC chips and is used to allow safe removal and insertion of IC chips because IC chips may become damaged from heat due to soldering.
+
+[https://www.futureelectronics.com/c/interconnect/pin-and-socket-connectors--header-plug-board-mount/products](https://www.futureelectronics.com/c/interconnect/pin-and-socket-connectors)
