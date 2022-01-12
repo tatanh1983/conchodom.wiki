@@ -1,0 +1,3 @@
+A complete selection of aluminum electrolytic capacitors from several different capacitor manufacturers including Rubycon & Nichicon that can be used as multi section electrolytic capacitors, reforming, or radial and axial electrolytic capacitors.
+
+[https://www.futureelectronics.com/c/passives/capacitors--aluminum-electrolytic-capacitors/products](https://www.futureelectronics.com/c/passives/capacitors--aluminum-electrolytic-capacitors/products)
