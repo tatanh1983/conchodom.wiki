@@ -1,0 +1,3 @@
+A resistor is a passive electronic component that restricts the flow of current to other components. To ensure safe current flow in a circuit, you need a quality resistor. huge inventory of fixed resistors, variable resistors, thick film resistors, chip resistors, and more. For complex designs, we offer resistor networks and resistor arrays
+
+[https://www.futureelectronics.com/c/passives/resistors](https://www.futureelectronics.com/c/passives/resistors)
