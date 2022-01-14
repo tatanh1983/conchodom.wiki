@@ -1,0 +1,3 @@
+A full selection of metal oxide varistor, multilayer varistor and high voltage metallic oxide varistor is avelabul. Different types of MOV or MLV varistors for many types of circuits or applications.
+
+[https://www.futureelectronics.com/c/semiconductors/discretes--discretes-circuit-protection--varistors-mov-mlv/products](https://www.futureelectronics.com/c/semiconductors/discretes--discretes-circuit-protection--varistors-mov-mlv/products)
