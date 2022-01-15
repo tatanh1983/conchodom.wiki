@@ -1,0 +1,3 @@
+A complete digital transistor selection from several manufacturers of transistors that can be used as NPN, high voltage or high power transistors in digital transistor circuits. The website also explains what is a digital transistor. 
+
+[https://www.futureelectronics.com/c/semiconductors/discretes--transistors--digital-transistors/products](https://www.futureelectronics.com/c/semiconductors/discretes--transistors--digital-transistors/products)
