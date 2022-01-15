@@ -1,0 +1,3 @@
+The metal–oxide–semiconductor field-effect transistor (MOSFET, MOS-FET, or MOS FET), also known as the metal–oxide–silicon transistor (MOS transistor, or MOS), is a type of insulated-gate field-effect transistor that is fabricated by the controlled oxidation of a semiconductor, typically silicon.
+
+[https://www.futureelectronics.com/c/semiconductors/discretes--transistors--mosfets/products](https://www.futureelectronics.com/c/semiconductors/discretes--transistors--mosfets/products)
