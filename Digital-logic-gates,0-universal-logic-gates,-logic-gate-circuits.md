@@ -1,0 +1,3 @@
+Common types categorized by Logic Circuit, Output Characteristics, Number of Functions, Nominal Supply Voltage, Family and Packaging Type. The parametric filters on our website can help refine your search results depending on the required specifications.
+
+[https://www.futureelectronics.com/c/semiconductors/logic--4000-series/products](https://www.futureelectronics.com/c/semiconductors/logic--4000-series/products)
