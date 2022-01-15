@@ -1,0 +1,3 @@
+A full selection of mid power LEDs from different manufacturers; Everlight, LG Innoteck and Philips Lumileds to match your specific mid power LED application needs
+
+[https://www.futureelectronics.com/c/semiconductors/lighting-solutions--led-emitters--high-power-led-emitters-rev/products](https://www.futureelectronics.com/c/semiconductors/lighting-solutions--led-emitters--high-power-led-emitters-rev/products)
