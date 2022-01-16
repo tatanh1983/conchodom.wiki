@@ -1,0 +1,3 @@
+There are several different kinds of timing solutions. We stock many of the most common types categorized by several parameters including type, maximum clock input frequency, maximum clock output frequency, nominal supply voltage, maximum input voltage, temperature range and packaging type.
+
+[https://www.futureelectronics.com/c/semiconductors/logic--timing-solutions/products](https://www.futureelectronics.com/c/semiconductors/logic--timing-solutions/products)
