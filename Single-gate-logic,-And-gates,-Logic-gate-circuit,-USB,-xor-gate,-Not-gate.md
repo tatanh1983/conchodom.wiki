@@ -1,0 +1,3 @@
+There are several different kinds of single gate logic devices. At Future Electronics we stock many of the most common types categorized by Logic Circuit, Output Characteristics, Number of Functions, Nominal Supply Voltage, Family and Packaging Type. The parametric filters on our website can help refine your search results depending on the required specifications.
+
+[https://www.futureelectronics.com/c/semiconductors/logic--gates--single-gate/products](https://www.futureelectronics.com/c/semiconductors/logic--gates--single-gate/products)
