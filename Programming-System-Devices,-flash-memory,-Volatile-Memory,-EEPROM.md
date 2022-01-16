@@ -1,0 +1,3 @@
+Data storage needs with our comprehensive line of memory modules. While memory chips are used in various portable devices like smartphones, tablets, PCs, and media players, flash memory is widely used in BIOS, PCMCIA cards and modems. Whatever your needs, we house several categories of memory devices including FRAM, MRAM, Static RAM, DRAM, EPROM and more. Our search filters help you search by brand or category for convenience.
+
+[https://www.futureelectronics.com/c/semiconductors/memory](https://www.futureelectronics.com/c/semiconductors/memory)
