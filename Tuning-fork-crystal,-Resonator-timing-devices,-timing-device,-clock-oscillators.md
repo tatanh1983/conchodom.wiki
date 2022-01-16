@@ -1,0 +1,3 @@
+Timing device from any manufacturer including FOX, Citizen, Abracon, CTS, AVX, Murata, IQD, Hosonic, Raltron, Saronix, TDK, Vishay and Aker. Crystal, Oscillator & Resonator timing devices. Several timing device manufacturers.
+
+[https://www.futureelectronics.com/c/semiconductors/logic--timing-solutions--clocks/products](https://www.futureelectronics.com/c/semiconductors/logic--timing-solutions--clocks/products)
