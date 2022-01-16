@@ -1,0 +1,2 @@
+A logic gate often uses diodes or transistors that act like electronic switches. Electronic logic gates differ from their relay-and-switch equivalents because they consume less power and are much faster and smaller.
+[https://www.futureelectronics.com/c/semiconductors/logic--gates/products](https://www.futureelectronics.com/c/semiconductors/logic--gates/products)
