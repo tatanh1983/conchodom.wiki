@@ -1,0 +1,2 @@
+Future Electronics is a global leading distributor of electronic components with corporate headquarters in Montreal, Canada. Robert Miller, the company's President, recently congratulated employee Christina Kouretas on the occasion of her 25th anniversary with the company.
+[https://www.pr.com/press-release/850909](https://www.pr.com/press-release/850909)
