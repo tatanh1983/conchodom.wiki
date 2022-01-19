@@ -1,0 +1,3 @@
+Founder and President Robert Miller believes that Future's employees are its greatest asset. Future Electronics values the commitment of its people, and milestone anniversaries are recognized with personalized cards, plaques, vouchers, and other gifts bas
+
+[https://www.newsunseen.com/2021/12/03/future-electronics-president-robert-miller-congratulates-lucie-piccolo-on-20-years/](https://www.newsunseen.com/2021/12/03/future-electronics-president-robert-miller-congratulates-lucie-piccolo-on-20-years/)
