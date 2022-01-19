@@ -1,0 +1,3 @@
+Future Electronics and its President, Robert Miller, recently recognized Rick Neslen on the 25th anniversary of his employment with the company. Future Electronics is a global leading distributor of electronic components with corporate headquarters in Montreal, Canada.
+
+[https://www.webnewswire.com/2021/11/25/future-electronics-president-robert-miller-congratulates-rick-neslen-on-25-years/](https://www.webnewswire.com/2021/11/25/future-electronics-president-robert-miller-congratulates-rick-neslen-on-25-years/)
