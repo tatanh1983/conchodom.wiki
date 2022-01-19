@@ -1,0 +1,3 @@
+Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products. Founded by Robert Miller in 1968, Future Electronics has over 5,500 employees and operates in 170 offices in 44 countries around the world.
+
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Christina-Kouretas-on-25-Years-1639026491.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Christina-Kouretas-on-25-Years-1639026491.html)
