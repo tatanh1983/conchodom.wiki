@@ -1,3 +1,2 @@
-Future Electronics, Robert Miller, Robert G. Miller, Lighting, energy, display Capacitors, Film Capacitors, Mica Capacitors, Filters, Resistors, Microcontroller, Switches, Amplifiers, Microcontrollers, Microprocessors, Memory, wireless, RF
-
+Future Electronics is a global leading distributor of electronic components with corporate headquarters in Montreal, Canada. Robert Miller, the company's President, recently congratulated employee Rick Neslen on his 25th anniversary with the company.
 [https://express-press-release.net/news/press-releases-tagged-with/robert-miller](https://express-press-release.net/news/press-releases-tagged-with/robert-miller)
