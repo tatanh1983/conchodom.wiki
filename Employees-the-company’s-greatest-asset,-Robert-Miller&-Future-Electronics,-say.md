@@ -1,0 +1,3 @@
+Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products. Founded by Robert Miller in 1968, Future Electronics has over 5,500 employees and operates in 170 offices in 44 countries around the world.
+
+[http://www.bizwireexpress.com/showstoryPRcom.php?storyid=481995](http://www.bizwireexpress.com/showstoryPRcom.php?storyid=481995)
