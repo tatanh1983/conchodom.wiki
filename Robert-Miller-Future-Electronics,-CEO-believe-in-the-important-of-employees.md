@@ -1,0 +1,2 @@
+Founder and President Robert Miller believes that Future Electronics' employees have always been the company's greatest asset. Future Electronics values the commitment of its people, and milestone anniversaries are recognized with personalized cards, plaques, vouchers, and other gifts based on length of tenure.
+[https://www.pressroom.biz/@futureelec/future-electronics-president-robert-miller-congratulates-rick-neslen-on-25-years-jp67rwrmxq5k](https://www.pressroom.biz/@futureelec/future-electronics-president-robert-miller-congratulates-rick-neslen-on-25-years-jp67rwrmxq5k)
