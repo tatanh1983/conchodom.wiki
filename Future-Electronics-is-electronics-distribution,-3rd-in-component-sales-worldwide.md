@@ -1,0 +1,3 @@
+Robert Miller, the company's President, recently congratulated Jacques Blais on the occasion of his 35th anniversary with the company. Jacques was hired by Future Electronics in Montreal on December 17, 1984. He began working as a Product Specialist in Product Marketing and quickly progressed to Marketing Director in 1987 and was then again promoted to Vice President in 1994.
+
+[https://www.pressroom.biz/tags/employee-recognition-3718.html](https://www.pressroom.biz/tags/employee-recognition-3718.html)
