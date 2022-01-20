@@ -1,0 +1,3 @@
+Future Electronics’ Market Conditions report is put together by Product Marketing specialist teams, supplier partners and other sources worldwide. It allows all customers to stay on top of the latest market trends and provides detailed information that spreads across our wide range of product technologies.
+
+[http://businessnewsthisweek.com/tag/future-electronics/](http://businessnewsthisweek.com/tag/future-electronics/)
