@@ -1,0 +1,3 @@
+Future's new Shanghai office is designed around futuristic concepts of science and technology. The office area is nearly 2,200 square meters, with independent and floating working areas, employee leisure areas, a canteen, training rooms, and several multifunctional conference rooms. 
+
+[https://www.pr.com/company-profile/press-releases/294294](https://www.pr.com/company-profile/press-releases/294294)
