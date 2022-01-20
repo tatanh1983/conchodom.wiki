@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently won the 2020 Broadline Global Distributor of the Year award from TE Connectivity. Robert Miller, President of Future Electronics, thanked everyone who contributed to the company’s industry-leading performance on behalf of TE in 2020.
+
+[https://getnewsdesk.com/myaccount/claudiocaporicci/?profiletab=posts](https://getnewsdesk.com/myaccount/claudiocaporicci/?profiletab=posts)
