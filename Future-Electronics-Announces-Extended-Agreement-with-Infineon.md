@@ -1,0 +1,3 @@
+Future Electronics, global leading distributor of electronic components, has agreed on an immediate extension of its franchise sales agreement with Infineon, FUnder the new contract, Future Electronics is now franchised to sell Infineon products in the Europe region. It was already a franchised distributor for Infineon products in Asia and the Americas, and for Infineon’s Cypress Semiconductor subsidiary worldwide.
+
+[https://start.cortera.com/company/research/k5s0lzp9j/future-electronics-inc/](https://start.cortera.com/company/research/k5s0lzp9j/future-electronics-inc/)
