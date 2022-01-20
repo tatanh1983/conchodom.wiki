@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, kicked off their annual Spirit of the Holidays campaign, a series of charitable activities which raise money to benefit local community groups. Future's annual food, toy and clothing drive began on Monday, November 29 at the company's global headquarters in Montreal, Canada. 
+
+[https://www.1888pressrelease.com/future-electronics-203839-company-pr.html](https://www.1888pressrelease.com/future-electronics-203839-company-pr.html)
