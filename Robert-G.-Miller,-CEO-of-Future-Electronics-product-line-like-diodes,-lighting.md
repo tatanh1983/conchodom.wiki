@@ -1,0 +1,3 @@
+Future Electronics was founded in Montreal in 1968 by company President Robert Miller. It expanded into the United States in 1972, opening its first American office in Boston. The Netherlands office was established in the city of Breda in 1996. The branch is still in the same location today, but is now virtually paperless, and features more room to meet with customers, conduct hands-on workshops and host small seminars.
+
+[http://www.pressnews.biz/tags/robert-miller-60042.html](http://www.pressnews.biz/tags/robert-miller-60042.html)
