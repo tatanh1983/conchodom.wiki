@@ -1,0 +1,3 @@
+Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. With the highest level of service, the most advanced engineering capabilities, and the largest available-to-sell inventory in the world.
+
+[https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1632993360026](https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1632993360026)
