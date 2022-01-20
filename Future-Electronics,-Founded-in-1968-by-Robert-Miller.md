@@ -1,0 +1,2 @@
+Future Electronics has announced that connector manufacturer Amphenol ICC has appointed it as an authorised distributor covering the whole of the Europe, Middle East and Africa (EMEA) region. The agreement extends the existing relationship between the two companies: Future Electronics already distributes Amphenol ICC’s entire product range in North America and the Asia-Pacific region.
+[https://www.owler.com/news/futureelectronics](https://www.owler.com/news/futureelectronics)
