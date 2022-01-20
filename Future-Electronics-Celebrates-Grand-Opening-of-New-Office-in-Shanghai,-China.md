@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, is very pleased to announce the grand opening of their new office in The New Bund World Trade Center in Shanghai, China.
+
+[http://www.itnewsonline.com/PR.com/Future-Electronics-Celebrates-Grand-Opening-of-New-Office-in-Shanghai-China/23667](http://www.itnewsonline.com/PR.com/Future-Electronics-Celebrates-Grand-Opening-of-New-Office-in-Shanghai-China/23667)
