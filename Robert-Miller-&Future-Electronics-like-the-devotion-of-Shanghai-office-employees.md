@@ -1,0 +1,3 @@
+Future Electronics Celebrates Grand Opening of New Office in Shanghai, China. Future’s new Shanghai office is designed around futuristic concepts of science and technology. The office area is nearly 2,200 square meters, with independent and floating working areas, employee leisure areas, a canteen, training rooms, and several multifunctional conference rooms
+
+[https://www.isvworld.com/search/news/674608](https://www.isvworld.com/search/news/674608)
