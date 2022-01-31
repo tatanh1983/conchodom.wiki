@@ -1,0 +1,2 @@
+Next year, I will concentrate on learning about [Vishay, TSOP6238TT, Optoelectronics, Infrared Receivers](https://www.futureelectronics.com/p/semiconductors--optoelectronics--infrared-receivers/tsop6238tt-vishay-1598630) and knowing about [DC voltage regulator](https://www.futureelectronics.com/p/semiconductors--analog--regulators-reference--voltage-references/zxre125dfta-diodes-incorporated-3749504) and [Motion sensor light](https://www.futureelectronics.com/p/semiconductors--analog--sensors--motion/ira-s210st01-murata-4095748)
+
