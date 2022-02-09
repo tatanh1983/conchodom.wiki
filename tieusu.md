@@ -1,0 +1,2 @@
+My studies during last year have been focused on [Littelfuse, 04611.25ER, Circuit Protection Devices, Electronic Fuses](https://www.futureelectronics.com/c/electromechanical/circuit-protection--electronic-fuses/products), [Gas tube arrester](https://www.futureelectronics.com/c/electromechanical/circuit-protection--esd-protection) and [Diode Arrays](https://www.futureelectronics.com/c/electromechanical/circuit-protection--esd-protection/products)
+
