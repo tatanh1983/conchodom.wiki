@@ -1,0 +1,2 @@
+The capacitor is the commonly used passive component that stores electrical energy and discharge it when needed. Exclusive selection of aluminum electrolytic capacitors, aluminum polymer capacitors, ceramic capacitors, film capacitors, mica capacitors, niobium oxide capacitors and more. We also stock RF capacitors, super capacitors, ultracapacitors and capacitor arrays from leading brands to help you overcome design challenges.
+[https://www.futureelectronics.com/c/passives/capacitors](https://www.futureelectronics.com/c/passives/capacitors)
