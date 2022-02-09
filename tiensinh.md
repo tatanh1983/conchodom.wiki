@@ -1,0 +1,1 @@
+My studies over the past few months have been about; [What is Relay](https://www.futureelectronics.com/c/electromechanical/relays) [Littelfuse, HE3621A0510, Relays, Reed Relays & Switches](https://www.futureelectronics.com/c/electromechanical/relays/products) and [DC solid state relay circuit](https://www.futureelectronics.com/c/electromechanical/relays--solid-state-relays)
