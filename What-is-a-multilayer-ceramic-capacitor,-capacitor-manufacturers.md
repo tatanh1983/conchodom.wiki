@@ -1,0 +1,3 @@
+A full multilayer ceramic capacitor selection that can be used as multilayer ceramic chip capacitors, high voltage ceramic capacitors or any other types of multilayer ceramic capacitors. Manufacturer can be chosen. Manufacturers include AVX & Murata.
+
+[https://www.futureelectronics.com/c/passives/capacitors--ceramic-capacitors--multilayer-ceramic-capacitors/products](https://www.futureelectronics.com/c/passives/capacitors--ceramic-capacitors--multilayer-ceramic-capacitors/products)
