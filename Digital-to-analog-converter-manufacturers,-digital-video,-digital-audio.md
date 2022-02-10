@@ -1,0 +1,3 @@
+A wide range of programmable analog data converters from several manufacturers. The selection includes analog to digital converter, digital to analog converter & special function converters. The search results can be narrowed to match specific needs.
+
+[https://www.futureelectronics.com/c/semiconductors/analog--data-converters/products](https://www.futureelectronics.com/c/semiconductors/analog--data-converters/products)
