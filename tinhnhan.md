@@ -1,0 +1,2 @@
+Next year, I will concentrate my studies on: [Watch crystals](https://www.futureelectronics.com/c/electromechanical/timing-devices--crystals), [Frequency Control, Timing Devices Crystals, ABS05-32.768KHZ-T, Abracon ](https://www.futureelectronics.com/c/electromechanical/timing-devices--crystals/products) and [Rectangular Industrial Connector](https://www.futureelectronics.com/c/interconnect/connectors-rectangular-plastic-industrial)
+
