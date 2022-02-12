@@ -1,0 +1,2 @@
+Power switches are used to control the flow of electricity between devices or components in a circuit. They are used in LCD monitors, computers, servers, printers, and other electronic applications to control current flow. Whether you want a USB power switch, PC power switch, Mosfet switch or Ethernet power switch.
+[https://www.futureelectronics.com/c/semiconductors/analog--power-switches/products](https://www.futureelectronics.com/c/semiconductors/analog--power-switches/products)
