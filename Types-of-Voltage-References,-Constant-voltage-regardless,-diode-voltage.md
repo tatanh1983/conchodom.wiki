@@ -1,0 +1,3 @@
+A voltage reference is an electronic device which produces a constant voltage regardless of the loading on the device, temperature changes, passage of time and power supply variations. The voltage reference circuit most used in integrated circuits is the bandgap voltage reference. A bandgap voltage reference uses analog circuits to add a multiple of the voltage difference 
+
+[https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference--voltage-references/products](https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference--voltage-references/products)
