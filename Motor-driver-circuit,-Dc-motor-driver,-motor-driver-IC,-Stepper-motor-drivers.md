@@ -1,0 +1,3 @@
+A selection of programmable motor drivers from several chip manufacturers that can be used for a motor driver IC, bipolar stepper, stepper, H bridge, servo, DC or brushless motor driver or for any circuit that may require a motor driver.
+
+[https://www.futureelectronics.com/c/semiconductors/analog--drivers--motor-drivers/products](https://www.futureelectronics.com/c/semiconductors/analog--drivers--motor-drivers/products)
