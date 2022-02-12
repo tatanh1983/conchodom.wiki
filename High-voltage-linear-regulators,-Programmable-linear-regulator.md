@@ -1,0 +1,3 @@
+ A linear regulator is a system used to maintain a steady voltage. Regulator resistance varies according to the load and results in a constant output voltage. This regulating device acts like a variable resistor and continuously adjusts the voltage divider network to maintain an output voltage which is constant. The difference between the input voltage 
+
+[https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference--linear-regulators/products](https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference--linear-regulators/products)
