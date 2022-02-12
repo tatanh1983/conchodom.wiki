@@ -1,3 +1,2 @@
 Several MosFet / IGBT drivers from many chip manufacturers that can be used for a MosFet gate driver, MosFet driver IC (integrated circuit), high side or low side MosFet driver, photovoltaic, power or P channel MosFet driver or MosFet motor driver.
-
-[https://www.futureelectronics.com/c/semiconductors/analog--drivers--lcd-display-drivers/products](https://www.futureelectronics.com/c/semiconductors/analog--drivers--lcd-display-drivers/products)
+[https://www.futureelectronics.com/c/semiconductors/analog--drivers--mosfet-igbt-drivers/products](https://www.futureelectronics.com/c/semiconductors/analog--drivers--mosfet-igbt-drivers/products)
