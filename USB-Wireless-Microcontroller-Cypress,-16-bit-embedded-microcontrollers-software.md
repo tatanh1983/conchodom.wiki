@@ -1,0 +1,3 @@
+A 16 bit microcontroller is a self-contained system that includes memory, a processor and peripherals that can easily be embedded to any system to enable smooth operation. Our 16-bit microcontrollers are categorized by flash size, number of input/output lines, packaging type, RAM size, supply voltage and speed. Simply explore the collection and find the right one for your application.
+
+[https://www.futureelectronics.com/c/semiconductors/microcontrollers--16-bit-general-purpose](https://www.futureelectronics.com/c/semiconductors/microcontrollers--16-bit-general-purpose)
