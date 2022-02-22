@@ -1,0 +1,3 @@
+Future Electronics President Robert Miller congratulated the Shanghai team and thanked everyone who helped coordinate the opening of the new facility.
+
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Shanghai-Team-on-Opening-of-New-Office-1640153394.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Shanghai-Team-on-Opening-of-New-Office-1640153394.html)
