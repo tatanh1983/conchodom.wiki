@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, has released a market conditions and lead time trends update in the latest video episode of The Current podcast series.
+
+[http://journaltag.com/future-electronics-releases-lead-time-market-conditions-report-in-recent-video-podcast-episode/](http://journaltag.com/future-electronics-releases-lead-time-market-conditions-report-in-recent-video-podcast-episode/)
