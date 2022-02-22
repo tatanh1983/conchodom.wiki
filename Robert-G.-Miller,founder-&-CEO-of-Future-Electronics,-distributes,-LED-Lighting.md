@@ -1,0 +1,2 @@
+Future Electronics was founded by Robert Miller in 1968, and the company remains the only distributor with a globally integrated worldwide IT infrastructure.
+[http://www.bizwireexpress.com/showstoryPRcom.php?storyid=482314](http://www.bizwireexpress.com/showstoryPRcom.php?storyid=482314)
