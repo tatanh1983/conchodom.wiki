@@ -1,0 +1,3 @@
+Future Electronics Inc. is a distributor of electronic and electro-mechanical components headquartered in Pointe-Claire, Quebec. Founded in 1968 by reclusive billionaire Robert Miller, the company is one of Quebec's largest privately owned companies and is currently the fourth largest electronics distributor in the world. It operates in 169 locations in 42 countries in the Americas, Europe and Asia.
+
+[https://www.linknovate.com/affiliation/future-electronics-104389/all/?query=robert+miller&slug=future-electronics-104389](https://www.linknovate.com/affiliation/future-electronics-104389/all/?query=robert+miller&slug=future-electronics-104389)
