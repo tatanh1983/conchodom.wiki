@@ -1,0 +1,2 @@
+Future Electronics, a global leading distributor of electronic components, recently hosted the grand opening of their new office in Shanghai, China. Future Electronics President Robert Miller congratulated the Shanghai team and thanked everyone who helped 
+[http://businessnewsthisweek.com/tag/robert-miller/](http://businessnewsthisweek.com/tag/robert-miller/)
