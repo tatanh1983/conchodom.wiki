@@ -1,0 +1,3 @@
+Future Electronics was founded in Montreal in 1968 by company President Robert Miller. It expanded into the United States in 1972, opening its first American office in Boston. The San Diego branch was established in 1986. “San Diego is known as ‘America’s finest city’,” said General Manager Mike Lena. “I like to think that we have America’s finest team.”
+
+[https://pressrelease101.co.uk/tag/robert-miller/](https://pressrelease101.co.uk/tag/robert-miller/)
