@@ -1,0 +1,2 @@
+Future Electronics, a global leading distributor of electronic components, has enabled the next generation of innovative motor control solutions by offering Infineon's complete Motor Control Solutions Brochure available for download.
+[https://www.1888pressrelease.com/future-electronics-203839-company-pr.html](https://www.1888pressrelease.com/future-electronics-203839-company-pr.html)
