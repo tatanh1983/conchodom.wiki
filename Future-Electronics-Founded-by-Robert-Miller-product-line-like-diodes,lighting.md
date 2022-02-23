@@ -1,0 +1,3 @@
+Future Electronics has also established a holiday donation campaign to help improve the lives of those in need, and the company will match all contributions from their employees. The campaign will remain open until December 17th, and all contributions will go to the West Island Mission.
+
+[https://www.pressroom.biz/@futureelec/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities-pwk7xpjk37xy](https://www.pressroom.biz/@futureelec/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities-pwk7xpjk37xy)
