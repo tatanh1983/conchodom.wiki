@@ -1,0 +1,3 @@
+ Future Electronics, Robert Miller, Robert G. Miller, Analog, development tools, electromechanical, interconnect, lighting solutions, logic, memory, microcontrollers, microprocessors, signal/interface, wireless & RF
+
+[https://www.newslocker.com/en-ca/news/electronics-news/future-electronics-president-robert-miller-congratulates-shanghai-team-on-opening-of-new-office-it-news-online/](https://www.newslocker.com/en-ca/news/electronics-news/future-electronics-president-robert-miller-congratulates-shanghai-team-on-opening-of-new-office-it-news-online/)
