@@ -1,0 +1,3 @@
+Future Electronics is offering one-on-one sessions with a Manulife Financial Advisor to all their head office employees in January and February 2022. Financial advice can help during good economic times, but it becomes even more important during periods of uncertainty.
+
+[https://www.forpressrelease.com/forpressrelease/591622/21/future-electronics-offers-employees-one-on-one-sessions-with-manulife-financial-advisors](https://www.forpressrelease.com/forpressrelease/591622/21/future-electronics-offers-employees-one-on-one-sessions-with-manulife-financial-advisors)
