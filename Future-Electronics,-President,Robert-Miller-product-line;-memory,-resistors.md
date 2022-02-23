@@ -1,0 +1,3 @@
+Employees who sign up will be able to schedule a 45-minute one-on-one session with a Manulife PlanRight® Advisor who will answer their questions through MS Teams. The sessions will be offered in both French and English, and they are open to all Montreal-based employees of Future Electronics and Future Lighting Solutions.
+
+[https://menafn.com/1103599600/Future-Electronics-Offers-Employees-One-on-One-Sessions-with-Manulife-Financial-Advisors](https://menafn.com/1103599600/Future-Electronics-Offers-Employees-One-on-One-Sessions-with-Manulife-Financial-Advisors)
