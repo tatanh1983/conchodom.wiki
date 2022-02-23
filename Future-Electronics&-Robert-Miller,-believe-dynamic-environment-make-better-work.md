@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, is featuring an advanced Wi-Fi antenna from Taoglas in the latest edition of Sense Connect Control.The Taoglas TGX.04 is a 4* 5G/4G MIMO cross-polarized omnidirectional dipole antenna with a wide bandwidth covering all worldwide sub 6GHz cellular bands from 400 to 6000MHz. 
+
+[https://www.linknovate.com/affiliation/future-electronics-104389/all/](https://www.linknovate.com/affiliation/future-electronics-104389/all/)
