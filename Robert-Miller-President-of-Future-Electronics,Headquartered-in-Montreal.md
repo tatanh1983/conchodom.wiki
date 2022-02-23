@@ -1,0 +1,3 @@
+Future Electronics launched their annual Spirit of the Holidays charity campaign at the company’s global headquarters in Montreal, Canada. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://www.computeruser.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities/](https://www.computeruser.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities/)
