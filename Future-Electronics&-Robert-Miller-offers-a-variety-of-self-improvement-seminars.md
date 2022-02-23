@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently celebrated the 25th anniversary of the opening of the company's office in Holland. Future Electronics was founded in Montreal in 1968 by company President Robert Miller. It expanded into the United States in 1972, opening its first American office in Boston.
+
+[http://www.pressnews.biz/tags/robert-miller-60042.html](http://www.pressnews.biz/tags/robert-miller-60042.html)
