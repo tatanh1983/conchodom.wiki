@@ -1,0 +1,3 @@
+Infineon's Automotive Motor Control Solutions complete brochure covers all the ins and outs of electrical motor needs to help find the right component for various prototyping needs. The free updated guide is packed with access to the latest products and solutions for low-voltage motor control applications and more.
+
+[https://www.owler.com/news/futureelectronics](https://www.owler.com/news/futureelectronics)
