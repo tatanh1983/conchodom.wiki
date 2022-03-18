@@ -1,0 +1,3 @@
+Malvena is one of Future’s longest-tenured employees. Her first day was September 20, 1976, when she began working in administration. Today, Malvena is a switchboard operator at the company’s corporate headqu q arters.
+
+[http://journaltag.com/future-electronics-president-robert-miller-congratulates-malvena-hensley-on-45-years/](http://journaltag.com/future-electronics-president-robert-miller-congratulates-malvena-hensley-on-45-years/)
