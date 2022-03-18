@@ -1,0 +1,3 @@
+Future Electronics is a global leading distributor of electronic components with corporate headquarters in Montreal, Canada.
+
+[https://www.mynewsdesk.com/ca/future-electronics/pressreleases/future-electronics-and-president-robert-miller-recognize-malvena-hensley-for-40-years-of-service-1660081](https://www.mynewsdesk.com/ca/future-electronics/pressreleases/future-electronics-and-president-robert-miller-recognize-malvena-hensley-for-40-years-of-service-1660081)
