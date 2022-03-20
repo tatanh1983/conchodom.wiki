@@ -1,0 +1,3 @@
+Robert Miller, the company’s President, recently congratulated employee Malvena Hensley on the occasion of her 45th anniversary with the company.
+
+[https://www.pressroom.biz/@futureelec/future-electronics-president-robert-miller-congratulates-malvena-hensley-on-45-years-yb4qyjbd57wp](https://www.pressroom.biz/@futureelec/future-electronics-president-robert-miller-congratulates-malvena-hensley-on-45-years-yb4qyjbd57wp)
