@@ -1,0 +1,3 @@
+Future Electronics has state a cycle of events for Spirit of Holiday season, Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products. 
+
+[https://www.newsunseen.com/2021/12/16/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities/](https://www.newsunseen.com/2021/12/16/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities/)
