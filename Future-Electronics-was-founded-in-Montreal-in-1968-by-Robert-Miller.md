@@ -1,0 +1,3 @@
+Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://www.1888pressrelease.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-c-pr-700972.html](https://www.1888pressrelease.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-c-pr-700972.html)
