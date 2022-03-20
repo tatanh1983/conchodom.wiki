@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, kicked off their annual Spirit of the Holidays campaign, a series of charitable activities which raise money to benefit local community groups.
+
+[https://www.computeruser.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities/](https://www.computeruser.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities/)
