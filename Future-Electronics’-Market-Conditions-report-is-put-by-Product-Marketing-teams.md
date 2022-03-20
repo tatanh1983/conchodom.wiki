@@ -1,0 +1,3 @@
+Future Electronics Releases Lead Time & Market Conditions Report in Recent Video Podcast. The series aims to help manufacturers achieve design goals in trending markets and be adept to all the industry’s best practices, while avoiding any potential hazards or difficulties that may arise within an embedded design.
+
+[http://journaltag.com/future-electronics-releases-lead-time-market-conditions-report-in-recent-video-podcast-episode/](http://journaltag.com/future-electronics-releases-lead-time-market-conditions-report-in-recent-video-podcast-episode/)
