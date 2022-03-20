@@ -1,0 +1,3 @@
+Future's annual food, toy and clothing drive began on Monday, November 29 at the company's global headquarters in Montreal, Canada. Employees are encouraged to donate non-perishable food items, new toys, clothing and gifts during the month-long drive.
+
+[https://www.forpressrelease.com/forpressrelease/588665/21/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities](https://www.forpressrelease.com/forpressrelease/588665/21/future-electronics-kicks-off-annual-spirit-of-the-holidays-charity-activities)
