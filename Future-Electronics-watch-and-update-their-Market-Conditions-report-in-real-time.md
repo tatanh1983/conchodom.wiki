@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, has released a market conditions and lead time trends update in the latest video episode of The Current podcast series. The global semiconductor industry has been hit hard in 2020 and 2021, causing many challenges with product availability, extended lead times and electronics products struggling to get to market.
+
+[https://www.forpressrelease.com/forpressrelease/588517/21/future-electronics-releases-lead-time-market-conditions-report-in-recent-video-podcast-episode](https://www.forpressrelease.com/forpressrelease/588517/21/future-electronics-releases-lead-time-market-conditions-report-in-recent-video-podcast-episode)
