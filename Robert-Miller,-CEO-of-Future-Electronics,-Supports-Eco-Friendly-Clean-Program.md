@@ -1,0 +1,2 @@
+Founded by Robert Miller in 1968, Future Electronics has over 5,500 employees and operates in 169 offices in 44 countries around the world. Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. 
+[https://www.zoominfo.com/c/future-electronics/48205265](https://www.zoominfo.com/c/future-electronics/48205265)
