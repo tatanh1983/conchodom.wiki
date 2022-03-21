@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, is featuring the ON Semiconductor automotive qualified NCV81599 USB Power Delivery (PD) Controller in its lineup of available-to-sell components online. ON Semiconductor’s AEC Qualified NCV81599 USB Power Delivery (PD) Controller is a synchronous buck-boost optimized for converting battery voltage into required power supply rails for automotive USB charging ports.
+
+[https://pressrelease101.co.uk/future-electronics-adds-on-semiconductor-ncv81599-to-usb-power-delivery-controller-lineup/](https://pressrelease101.co.uk/future-electronics-adds-on-semiconductor-ncv81599-to-usb-power-delivery-controller-lineup/)
