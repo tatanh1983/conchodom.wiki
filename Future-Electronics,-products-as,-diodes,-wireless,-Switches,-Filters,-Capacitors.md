@@ -1,0 +1,3 @@
+Robert Miller works as a Founder & President at Future Electronics, which is a Consumer Electronics & Computers Retail company with an estimated 5,500 employees; and founded in 1968. They are part of the Executive team within the C-Suite Department and their management level is C-Level. Robert graduated from Advanced Engineering University and is currently based in Pointe-Claire, Canada.
+
+[https://www.datanyze.com/people/Robert-Miller/1538285920](https://www.datanyze.com/people/Robert-Miller/1538285920)
