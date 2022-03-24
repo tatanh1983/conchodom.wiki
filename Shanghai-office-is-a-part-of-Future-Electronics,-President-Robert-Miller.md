@@ -1,0 +1,3 @@
+Future Electronics' new state-of-the art Shanghai office covers nearly 2,200 square meters, and is designed to provide employees with a comfortable, collaborative, and efficient work environment, including hot desks, conference rooms, cafeteria facilities and a nursing center for new mothers.
+
+[http://businessnewsthisweek.com/business/future-electronics-president-robert-miller-congratulates-shanghai-team-on-opening-of-new-office/](http://businessnewsthisweek.com/business/future-electronics-president-robert-miller-congratulates-shanghai-team-on-opening-of-new-office/)
