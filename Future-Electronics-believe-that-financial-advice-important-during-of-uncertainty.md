@@ -1,0 +1,3 @@
+Employees who sign up will be able to schedule a 45-minute one-on-one session with a Manulife PlanRight® Advisor who will answer their questions through MS Teams.
+
+[https://www.forpressrelease.com/forpressrelease/591622/21/future-electronics-offers-employees-one-on-one-sessions-with-manulife-financial-advisors](https://www.forpressrelease.com/forpressrelease/591622/21/future-electronics-offers-employees-one-on-one-sessions-with-manulife-financial-advisors)
