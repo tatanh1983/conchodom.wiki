@@ -1,0 +1,3 @@
+Virtual Fatigue: Prevention and Practical Tips to Reduce its Impacts' is part of Future's wellness program and is open to all employees of Future Electronics and Future Lighting Solutions.
+
+[https://www.marketpressrelease.com/Future-Electronics-Hosts-LifeWorks-Virtual-Fatigue-Webinar-for-All-Employees-1644988052.html](https://www.marketpressrelease.com/Future-Electronics-Hosts-LifeWorks-Virtual-Fatigue-Webinar-for-All-Employees-1644988052.html)
