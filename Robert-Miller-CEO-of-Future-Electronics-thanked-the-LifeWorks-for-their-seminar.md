@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, will offer a LifeWorks webinar about healthy approaches to virtual communication on Wednesday, February 16, 2022.
+
+[https://menafn.com/1103706068/Future-Electronics-Hosts-LifeWorks-Virtual-Fatigue-Webinar-for-All-Employees](https://menafn.com/1103706068/Future-Electronics-Hosts-LifeWorks-Virtual-Fatigue-Webinar-for-All-Employees)
