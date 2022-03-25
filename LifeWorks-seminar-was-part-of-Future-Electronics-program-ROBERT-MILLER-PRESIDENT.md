@@ -1,0 +1,3 @@
+Future Electronics Hosts LifeWorks Virtual Fatigue Webinar for All Employees. They will also learn practical strategies to reduce virtual fatigue, and various approaches to adapt to this mode of communication and stay engaged in virtual meetings.
+
+[https://onlineprnews.com/news/50017925-1644989490-future-electronics-hosts-lifeworks-virtual-fatigue-webinar-for-all-employees.html/](https://onlineprnews.com/news/50017925-1644989490-future-electronics-hosts-lifeworks-virtual-fatigue-webinar-for-all-employees.html/)
