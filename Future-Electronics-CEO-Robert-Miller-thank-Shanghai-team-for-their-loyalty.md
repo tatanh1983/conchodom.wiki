@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, congratulated the company’s Shanghai, China branch following the grand opening of their new office. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Shanghai-Team-on-Opening-of-New-Office-1640153394.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Shanghai-Team-on-Opening-of-New-Office-1640153394.html)
