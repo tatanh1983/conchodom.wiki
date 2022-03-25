@@ -1,0 +1,3 @@
+The sessions will be offered in both French and English, and they are open to all Montreal-based employees of Future Electronics and Future Lighting Solutions.
+
+[http://prsync.com/future-electronics/future-electronics-offers-employees-one-on-one-sessions-with-manulife-financial-advisors-3589883/](http://prsync.com/future-electronics/future-electronics-offers-employees-one-on-one-sessions-with-manulife-financial-advisors-3589883/)
