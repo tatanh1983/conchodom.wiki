@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, will offer a webinar about financial health and retirement on Wednesday, March 2, 2022 for employees at their Montreal headquarters.
+
+[https://menafn.com/1103780744/Future-Electronics-Hosts-Healthy-Financial-Relationships-Webinar-for-Employees](https://menafn.com/1103780744/Future-Electronics-Hosts-Healthy-Financial-Relationships-Webinar-for-Employees)
