@@ -1,0 +1,3 @@
+EI Sensor Technologies has design and manufacturing facilities in Anaheim, CA, Mankato, MN, and has aligned themselves with strategic partners around the world. With deep roots in the temperature sensing industry, EI Sensor focuses on innovation, reliability and responsiveness to deliver high quality sensing products that meet or exceed expectations.
+
+[https://www.prsafe.com/release/12467](https://www.prsafe.com/release/12467)
