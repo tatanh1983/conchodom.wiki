@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently observed the 35th anniversary of the opening of the company’s branch in Atlanta, Georgia. Future Electronics, founded in Montreal in November of 1968 by Robert Miller, President, expanded into the United States in 1972, opening its first American office in Boston, Massachusetts.
+
+[https://www.linknovate.com/affiliation/marketing-communications-82550384/all/?query=passivate%20electronic](https://www.linknovate.com/affiliation/marketing-communications-82550384/all/?query=passivate%20electronic)
