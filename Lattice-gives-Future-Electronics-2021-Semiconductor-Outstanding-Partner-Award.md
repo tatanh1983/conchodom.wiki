@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components worldwide, has received the 2021 Semiconductor Outstanding Partner Award by Lattice Semiconductor. The award was announced at a 2022 Lattice Semiconductor sales conference, recognizing Future Electronics as a top-performing distributor partner worldwide.
+
+[https://www.owler.com/news/futureelectronics](https://www.owler.com/news/futureelectronics)
