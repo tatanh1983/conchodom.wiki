@@ -1,0 +1,3 @@
+The webinar will be offered in both French and English and is open to all Montreal-based employees of Future Electronics and Future Lighting Solutions
+
+[https://www.forpressrelease.com/forpressrelease/593381/21/future-electronics-hosts-healthy-financial-relationships-webinar-for-employees](https://www.forpressrelease.com/forpressrelease/593381/21/future-electronics-hosts-healthy-financial-relationships-webinar-for-employees)
