@@ -1,0 +1,3 @@
+Microcontrollers are also known as embedded systems, for these self-contained chips feature everything from a processor and memory to input/output peripherals. MCUs or microcontroller units are widely used in office machinery, toys, vending machines, medical equipment, engine control systems, home appliances and other embedded systems to perform specific tasks.
+
+[https://www.futureelectronics.com/c/semiconductors/microcontrollers](https://www.futureelectronics.com/c/semiconductors/microcontrollers)
