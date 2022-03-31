@@ -1,0 +1,3 @@
+An optical coupler is a passive optical component can combine or optical power from optical fibers. Range of programmable motion controls from several chip manufacturers that can be used for programming an advanced industrial motion control system
+
+[https://www.futureelectronics.com/c/semiconductors/optoelectronics--isolation-components-optocouplers/products](https://www.futureelectronics.com/c/semiconductors/optoelectronics--isolation-components-optocouplers/products)
