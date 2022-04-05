@@ -1,0 +1,3 @@
+The i.MX RT106S and i.MX RT105S NXP EdgeReady solutions feature NXP’s advanced implementation of the Arm® Cortex®-M7 core, which operates at speeds up to 600 MHz to provide high performance and real-time response to target low cost embedded local voice control applications.
+
+[https://www.futureelectronics.com/npi/nxp-sln-local2-iot-rt-solution-for-offline-voice-control](https://www.futureelectronics.com/npi/nxp-sln-local2-iot-rt-solution-for-offline-voice-control)
