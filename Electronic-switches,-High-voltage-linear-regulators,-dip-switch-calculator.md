@@ -1,0 +1,3 @@
+The Power Integrations InnoSwitch4-CZ group also includes primary and secondary controllers, active clamp drive, synchronous rectification and safety-rated feedback in a single, compact InSOP-24D package. A switching frequency of up to 140 kHz minimizes transformer size, further increasing power density, while the ClampZero active clamp device increases system efficiency up to 95%.
+
+[https://www.futureelectronics.com/npi/power-integrations-innoswitch4-cz-flyback-switcher-ics](https://www.futureelectronics.com/npi/power-integrations-innoswitch4-cz-flyback-switcher-ics)
