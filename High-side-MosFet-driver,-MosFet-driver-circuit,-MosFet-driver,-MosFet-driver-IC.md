@@ -1,0 +1,3 @@
+The EiceDRIVER™ X3 Compact (1ED31xx) family is the next generation easy-to-design-in single-channel, isolated gate driver family with active Miller clamp or separate outputs. The gate driver family provides typical peak output currents of up to 14 A, excellent propagation delays and matching. This makes it ideal for conventional IGBTs, MOSFETs or SiC MOSFETs and IGBT7. The active Miller clamp function is highly recommended for SiC MOSFETs and IGBT7 at 0 V turn-off. This avoids parasitic turn-ons and improves the application safety.
+
+[https://www.futureelectronics.com/npi/infineon/eicedriver-x3-isolated-gate-drivers](https://www.futureelectronics.com/npi/infineon/eicedriver-x3-isolated-gate-drivers)
