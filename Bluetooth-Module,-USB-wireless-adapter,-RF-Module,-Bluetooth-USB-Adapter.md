@@ -1,0 +1,3 @@
+The Silex SX-USBAC is a dual-band IEEE 802.11 ac WLAN USB module plus Bluetooth 5.0 BR/EDR/LE combo module. Based on Qualcomm’s QCA9377-7 System-on-Chip, the module supports 1x1 MU-MIMO technology and delivers reliable wireless PHY data rate up to 433Mbp.
+
+[https://www.futureelectronics.com/npi/silex-technology-sx-usbac-wifi-bluetooth-combo-module](https://www.futureelectronics.com/npi/silex-technology-sx-usbac-wifi-bluetooth-combo-module)
