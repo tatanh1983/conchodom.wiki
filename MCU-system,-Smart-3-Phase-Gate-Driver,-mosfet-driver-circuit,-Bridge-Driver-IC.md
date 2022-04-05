@@ -1,0 +1,3 @@
+The TLE987x IC provides an unmatched level of integration and system cost to optimize the target application segments. In addition to this, Infineon’s TLE987x series offers scalability in terms of flash memory sizes and MCU system clock frequency supporting a wide range of motor control algorithms, either sensor-based or sensor-less. Moreover, the charge pump is capable to drive gate charges up to 150nC per MOSFET under limited conditions.
+
+[https://www.futureelectronics.com/npi/Infineon-tle987x-3-phase-bridge-driver-ic](https://www.futureelectronics.com/npi/Infineon-tle987x-3-phase-bridge-driver-ic)
