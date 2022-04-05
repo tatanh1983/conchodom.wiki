@@ -1,0 +1,3 @@
+The i.MX RT1160 is a dual-core MCU, boasting a 600 MHz Arm Cortex-M7 and a 240 MHz Cortex-M4. Both Arm Cortex cores include a good amount of tightly coupled memory that further improves overall system performance. The i.MX RT1160 device includes advanced security features along with up to 1MB SRAM, and 2D hardware GPU, 2 Ethernet ports, 2 HS USB OTG with PHY and support for a MIPI display and camera.
+
+[https://www.futureelectronics.com/npi/i-mx-rt1160-crossover-mcu-family](https://www.futureelectronics.com/npi/i-mx-rt1160-crossover-mcu-family)
