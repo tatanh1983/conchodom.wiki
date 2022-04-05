@@ -1,0 +1,3 @@
+Faraday is a simple platform designed by Future Electronics System Design Center to demonstrate current sensing designs. It implements four channels with current sensors controlled by two Infineon PSoC 4 (CY8C4245) microcontrollers to measure voltage, current and power.
+
+[https://www.futureelectronics.com/future-development-boards/faraday](https://www.futureelectronics.com/future-development-boards/faraday)
