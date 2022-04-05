@@ -1,0 +1,3 @@
+The ongoing trends towards automotive system electrification, autonomy, and connectivity have automotive system developers looking for ways to deliver the advanced features and user experiences that today’s drivers want. Lattice Certus-NX Automotive FPGAs make a compelling silicon platform for next-generation automotive applications.
+
+[https://www.futureelectronics.com/npi/lattice-semiconductor-certus-nx_automotive](https://www.futureelectronics.com/npi/lattice-semiconductor-certus-nx_automotive)
