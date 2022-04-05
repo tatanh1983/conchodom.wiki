@@ -1,0 +1,3 @@
+The RACM1200-V series was developed in Europe with a unique baseplate cooling design which supports heat dissipation directly through the metal enclosure without raising the internal temperature. It consumes less than 1W in standby mode, has a 95% efficiency rating and provides an isolated 5VSB/1A auxiliary output.
+
+[https://www.futureelectronics.com/npi/recom-racm1200-v-series-ac-power-supply](https://www.futureelectronics.com/npi/recom-racm1200-v-series-ac-power-supply)
