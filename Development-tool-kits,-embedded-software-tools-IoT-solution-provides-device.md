@@ -1,0 +1,3 @@
+NXP’s EdgeReady SLN-ALEXA-IOT is an MCU-based solution for Amazon Alexa Voice Service (AVS) Integration for AWS IoT Core. The kit leverages the NXP i.MX RT106A audio crossover processor, enabling developers to build Alexa quickly and easily into their products.
+
+[https://www.futureelectronics.com/npi/nxp-sln-alexa-iot-edgeready-mcu-based-solution-for-amazon-alexa](https://www.futureelectronics.com/npi/nxp-sln-alexa-iot-edgeready-mcu-based-solution-for-amazon-alexa)
