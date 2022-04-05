@@ -1,0 +1,3 @@
+The Lattice Semiconductor CertusPro™-NX is the company’s fourth FPGA family based on the Lattice Nexus™ development platform and will deliver best-in-class system bandwidth, industry-leading power efficiency, and support for new protocols and advanced standards for a wide range of markets and applications.
+
+[https://www.futureelectronics.com/npi/lattice-semiconductor-certuspro-nx](https://www.futureelectronics.com/npi/lattice-semiconductor-certuspro-nx)
