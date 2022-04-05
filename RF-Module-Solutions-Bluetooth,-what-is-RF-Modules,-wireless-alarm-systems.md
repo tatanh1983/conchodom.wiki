@@ -1,0 +1,3 @@
+The Panasonic PAN1781 Series Bluetooth Low Energy Module is the newest solution for IoT applications requiring long-range capabilities. This newest addition featuring the Nordic nRF52820 Single-Chip Controller to the Panasonic Wireless Connectivity RF Module product line is ideal for IoT Wireless Connectivity applications!
+
+[https://www.futureelectronics.com/resources/featured-products/panasonic-pan1781-bluetooth-low-energy-module](https://www.futureelectronics.com/resources/featured-products/panasonic-pan1781-bluetooth-low-energy-module)
