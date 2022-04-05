@@ -1,0 +1,2 @@
+The Renesas RA6M5 series of Microcontrollers (MCUs), has expanded their popular RA6 Series with an extensive new lineup that completes the mainstream of RA6 Series MCUs.
+[https://www.futureelectronics.com/npi/renesas-ra6m5-microcontrollers](https://www.futureelectronics.com/npi/renesas-ra6m5-microcontrollers)
