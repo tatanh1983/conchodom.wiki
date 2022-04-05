@@ -1,0 +1,3 @@
+Microchip’s AgileSwitch digital programmable gate driver and SP6LI SiC power module kit is a unified system solution to help designers quickly and effectively adopt disruptive Silicon Carbide (SiC) power devices – reducing time to market and ensuring confidence in field deployment.
+
+[https://www.futureelectronics.com/npi/microchip-agileswitch-gate-drivers](https://www.futureelectronics.com/npi/microchip-agileswitch-gate-drivers)
