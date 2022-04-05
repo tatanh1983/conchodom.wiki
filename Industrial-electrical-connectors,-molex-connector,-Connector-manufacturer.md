@@ -1,0 +1,3 @@
+The Hirose Electric D.FL75 Series micro coaxial connector was developed in response to the 12G-SDI standard. The D.FL75 improves board design freedom and reduces design time for internal wiring in applications such as broadcasting and video equipment.
+
+[https://www.futureelectronics.com/npi/hirose-dfl75-micro-coaxial-connectors](https://www.futureelectronics.com/npi/hirose-dfl75-micro-coaxial-connectors)
