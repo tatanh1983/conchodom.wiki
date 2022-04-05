@@ -1,0 +1,3 @@
+The Vishay SiC45x is a PMBus 1.3 compliant non-isolated DC/DC buck regulator with integrated MOSFETs. Capable of supplying up to 40 A (SiC450) continuous output current, the SiC45x output voltage is digitally adjustable from 0.3 V to 12 V from a 4.5 V to 20 V input with switching frequencies up to 1.5 MHz.
+
+[https://www.futureelectronics.com/npi/vishay-sic45x-microbuck-regulators](https://www.futureelectronics.com/npi/vishay-sic45x-microbuck-regulators)
