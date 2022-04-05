@@ -1,0 +1,3 @@
+The MultiTech Conduit® Access Point extends LoRa® connectivity in commercial buildings and retail facilities that present unique installation challenges, specifically in regards to the Access Point location and the availability of power. The Conduit® AP offers models with several power options including Power over Ethernet that overcome these hurdles to simplify the installation process.
+
+[https://www.futureelectronics.com/resources/featured-products/multitech-conduit-ap-access-point-for-lora](https://www.futureelectronics.com/resources/featured-products/multitech-conduit-ap-access-point-for-lora)
