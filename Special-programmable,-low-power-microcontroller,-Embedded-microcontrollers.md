@@ -1,0 +1,2 @@
+The new STMicroelectronics STM32G0 Series is a group of microcontrollers and the very definition of an efficient MCU. Efficient, robust and simple, the STM32G0 series is available with 16 to 512 Kbytes of Flash memory in 8- to 100-pin packages, satisfying the needs of a large variety of applications and segments.
+[https://www.futureelectronics.com/npi/stmicroelectronics-stm32g0-series-arm-cortex-m0-microcontrollers](https://www.futureelectronics.com/npi/stmicroelectronics-stm32g0-series-arm-cortex-m0-microcontrollers)
