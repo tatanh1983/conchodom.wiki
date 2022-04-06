@@ -1,0 +1,3 @@
+Scale-It development platform features Renesas RX23E-A MCU, a Digital Signal Processing (DSP)/Floating Point Unit (FPU) compatible 32-bit microcomputer with a built-in high-precision Analog Front End (AFE) that enables precise measurement of less than 0.1% without correction. RX23E-A is also a single chip solution that could achieve maximum effective resolution (up to 23-bit) of the 24-bit ΔΣ A/D converter without any external analog components.
+
+[https://www.futureelectronics.com/future-development-boards/scale-it](https://www.futureelectronics.com/future-development-boards/scale-it)
