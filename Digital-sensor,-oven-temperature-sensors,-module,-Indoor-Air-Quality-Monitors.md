@@ -1,0 +1,2 @@
+The SFA30 is Sensirion’s new digital formaldehyde sensor designed for easy integration into air purifiers, demand-controlled ventilation systems, or indoor air quality monitors. The sensor module’s on-board SHT sensor provides accurate humidity and temperature readings and enables a fully
+[https://www.futureelectronics.com/npi/sensirion-sfa30-formaldehyde-sensor-module](https://www.futureelectronics.com/npi/sensirion-sfa30-formaldehyde-sensor-module)
