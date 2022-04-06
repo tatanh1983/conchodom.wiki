@@ -1,0 +1,2 @@
+The LPC5500 MCU Series leverages the Arm® Cortex®-M33 technology, combining significant product architecture enhancements and greater integration over previous generations; offering dramatic power consumption improvements and advanced security features including SRAM PUF based root of trust and provisioning, real-time execution from encrypted images (internal flash), and asset protection with Arm TrustZone®-M.
+[https://www.futureelectronics.com/npi/nxp-lpc550x-s0x-microcontroller-family](https://www.futureelectronics.com/npi/nxp-lpc550x-s0x-microcontroller-family)
