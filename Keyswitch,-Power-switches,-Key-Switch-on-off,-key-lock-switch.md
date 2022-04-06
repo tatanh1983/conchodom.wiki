@@ -1,0 +1,2 @@
+The Switchtec PFX/PFX-I PCIe Gen3 fanout switch families comprise high reliabil-ity PCIe Base Specifi cation 3.1-compliant switches supporting up to 96 lanes, 24 virtual switch partitions, 48 Non-Transparent Bridges (NTBs), hot- and surprise-plug controllers for each port, advanced error containment and comprehensive diagnostics and debug capabilities.
+[https://www.futureelectronics.com/npi/microchip-switchtec-pcie-switches](https://www.futureelectronics.com/npi/microchip-switchtec-pcie-switches)
