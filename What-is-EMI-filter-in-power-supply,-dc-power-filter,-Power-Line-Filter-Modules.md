@@ -1,0 +1,3 @@
+A power filter is a type of electronic filter which is placed between an external power line and electronic devices. It is used to attenuate conducted radio frequencies or electromagnetic interference between the AC or DC power line and the equipment.
+
+[https://www.futureelectronics.com/c/electromechanical/power-supplies--emi-power-filters-modules/products](https://www.futureelectronics.com/c/electromechanical/power-supplies--emi-power-filters-modules/products)
