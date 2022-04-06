@@ -1,0 +1,3 @@
+High-performance modular power systems achieve higher levels of flexibility and scalability than ground-up custom designs. Our continual advances in power distribution architectures, conversion topologies and packaging technology will keep you ahead in system efficiency and density, converting and managing power from the source to the point-of-load.
+
+[https://www.futureelectronics.com/m/vicor](https://www.futureelectronics.com/m/vicor)
