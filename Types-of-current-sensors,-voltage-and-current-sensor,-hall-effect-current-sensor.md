@@ -1,0 +1,3 @@
+The MLX91220 series defines Melexis’ next-generation high-speed isolated integrated current sensor. The Hall-effect based current sensors are qualified for use in a wide range of automotive and industrial applications, such as on-board chargers (OBC), DC/DC converters, power supplies, and small electric drives.
+
+[https://www.futureelectronics.com/resources/featured-products/melexis-mlx91220-21-current-monitoring-sensor](https://www.futureelectronics.com/resources/featured-products/melexis-mlx91220-21-current-monitoring-sensor)
