@@ -1,0 +1,3 @@
+The RA6T1 can control two BLDC motors simultaneously with a single chip, which, to put into simpler teams, Bills of Material can be cut in half because the incorporating analog parts such as Comparator and Amplifier functions help reduce the number of external analog parts needed.
+
+[https://www.futureelectronics.com/resources/featured-products/renesas-ra6t1-microcontroller-group](https://www.futureelectronics.com/resources/featured-products/renesas-ra6t1-microcontroller-group)
