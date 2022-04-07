@@ -1,0 +1,3 @@
+Incorporating a SiC MOSFET and control circuitry optimized for auxiliary power supplies for industrial equipment in a single package significantly reduces the number of parts required when compared to the conventional designs (from 12pcs plus heat sink to a single IC).
+
+[https://www.futureelectronics.com/resources/new-featured-products/rohm-semiconductor-bm2scq12xt-lbz-series](https://www.futureelectronics.com/resources/new-featured-products/rohm-semiconductor-bm2scq12xt-lbz-series)
