@@ -1,0 +1,3 @@
+The SLN-VIZNAS-IOT includes the NXP face and emotion recognition run-time library, a set of pre-integrated machine learning algorithms, as well as required drivers for peripherals such as camera, memories, and optional connectivity features. From an optimized, small form factor reference hardware to fully tested, documented, and supported software, the SLN-VIZNAS-IOT reduces complexity for OEMs and ODMs with quick out-of-the-box operation designed to accelerate time to market.
+
+[https://www.futureelectronics.com/npi/nxp-sln-viznas-iot-face-recognition-solution](https://www.futureelectronics.com/npi/nxp-sln-viznas-iot-face-recognition-solution)
