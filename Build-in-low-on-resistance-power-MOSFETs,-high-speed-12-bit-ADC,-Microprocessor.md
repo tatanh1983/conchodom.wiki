@@ -1,0 +1,3 @@
+Geared for versatility, the ROHM BD9F500QUZ/BD9G500EFJ-LA Buck DC/DC Converters achieve high power density in single and multi-channel configurations, delivering industry-leading performance. This allows designers to develop unique and differentiated power designs using a small footprint on the PCB.
+
+[https://www.futureelectronics.com/npi/rohm-bd9f500quz-bd9g500efj-la-buck-dc-dc-converters](https://www.futureelectronics.com/npi/rohm-bd9f500quz-bd9g500efj-la-buck-dc-dc-converters)
