@@ -1,0 +1,2 @@
+A voltage regulator is an electronic device that automatically maintains a constant voltage level. It may be a simple feed-forward design or may include negative feedback control loops and could be used to regulate one or more DC or AC voltages.
+[https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference/products](https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference/products)
