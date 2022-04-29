@@ -1,0 +1,3 @@
+Nonvolatile SRAM, shortly known as nvSRAM offers similar functionality as static RAM, but provides faster access times. Unlike battery backed SRAM, it enables data retrieval without a need for a battery making nvSRAM a suitable option for aerospace, networking and medical applications. Explore quality nonvolatile SRAM collections at Future Electronics. For easy selection, it is categorized based on varied technical attributes.
+
+[https://www.futureelectronics.com/c/semiconductors/memory--RAM--nvram--quantum-trap-nvsram/products](https://www.futureelectronics.com/c/semiconductors/memory--RAM--nvram--quantum-trap-nvsram/products)
