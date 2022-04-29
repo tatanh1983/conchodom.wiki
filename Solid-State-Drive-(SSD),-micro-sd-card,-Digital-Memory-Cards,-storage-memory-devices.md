@@ -1,0 +1,2 @@
+A memory card is a storage device used for storing media and data files. It provides a permanent and non-volatile medium to store data and files from the attached device.
+[https://www.futureelectronics.com/c/semiconductors/memory--storage/products](https://www.futureelectronics.com/c/semiconductors/memory--storage/products)
