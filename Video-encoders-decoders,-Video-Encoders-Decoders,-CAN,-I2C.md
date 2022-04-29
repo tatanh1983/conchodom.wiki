@@ -1,0 +1,3 @@
+A great selection of networking accessories - get everything from CAN transceiver, Ethernet Controller and Ethernet MAC Controller to PCI Bridges and video decoder/encoder for your networking needs. For easy selection of video encoders/decoders, our webpage provides the option to choose them by their interface circuit type, number of functions/channels, supply voltage and package style.
+
+[https://www.futureelectronics.com/c/semiconductors/comm-products/products](https://www.futureelectronics.com/c/semiconductors/comm-products/products)
