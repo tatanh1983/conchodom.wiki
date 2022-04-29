@@ -1,0 +1,2 @@
+eMMC offers a flash memory system with low cost. eMMC stands for embedded MultiMediaCard. It's a type of internal storage embedded or attached to a device or a PC motherboard.  
+[https://www.futureelectronics.com/c/semiconductors/memory--storage--embedded-storage/products](https://www.futureelectronics.com/c/semiconductors/memory--storage--embedded-storage/products)
