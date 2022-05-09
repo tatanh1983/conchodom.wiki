@@ -1,0 +1,2 @@
+The Gatekeeper contains five different Panasonic components including a PIR sensor and the PAN1781 module, which features high throughput of 2 Mbps, long range and direction finding, and supports Bluetooth mesh, Thread and Zigbee protocols.
+[https://www.pr.com/press-release/857649](https://www.pr.com/press-release/857649)
