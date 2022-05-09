@@ -1,0 +1,3 @@
+TechVentures is hosted a Technical Marketing Engineer at Future Electronics. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[http://www.itnewsonline.com/PR.com/Future-Electronics-New-TechVentures-Episode-Features-Panasonic-Gatekeeper-Board/24202](http://www.itnewsonline.com/PR.com/Future-Electronics-New-TechVentures-Episode-Features-Panasonic-Gatekeeper-Board/24202)
