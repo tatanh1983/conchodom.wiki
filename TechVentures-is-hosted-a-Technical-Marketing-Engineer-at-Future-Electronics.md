@@ -1,0 +1,3 @@
+TechVentures with Lazina is a series of engaging and informative videos that explore the latest applications of Future's cutting-edge sensors and wireless connectivity portfolio. TechVentures is hosted by Lazina Rahman, a Technical Marketing Engineer at Future Electronics.
+
+[https://www.marketscreener.com/quote/stock/PANASONIC-CORPORATION-6492473/news/Future-Electronics-New-TechVentures-Episode-Features-Panasonic-Gatekeeper-Board-39843510/](https://www.marketscreener.com/quote/stock/PANASONIC-CORPORATION-6492473/news/Future-Electronics-New-TechVentures-Episode-Features-Panasonic-Gatekeeper-Board-39843510/)
