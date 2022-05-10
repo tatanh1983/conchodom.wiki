@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently won the 2021 Semiconductor Outstanding Partner Award from Lattice Semiconductor.
+
+[https://menafn.com/1103977887/Robert-Miller-Congratulates-Future-Team-on-2021-Outstanding-Partner-Award-from-Lattice-Semiconductor](https://menafn.com/1103977887/Robert-Miller-Congratulates-Future-Team-on-2021-Outstanding-Partner-Award-from-Lattice-Semiconductor)
