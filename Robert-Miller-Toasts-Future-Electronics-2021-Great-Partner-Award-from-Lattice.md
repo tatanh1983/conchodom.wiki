@@ -1,0 +1,3 @@
+Future Electronics was founded by Robert Miller in 1968, and the company remains the only distributor with a globally integrated worldwide IT infrastructure.
+
+[https://getonlinepr.com/robert-miller-congratulates-future-team-on-2021-outstanding-partner-award-from-lattice-semiconductor/](https://getonlinepr.com/robert-miller-congratulates-future-team-on-2021-outstanding-partner-award-from-lattice-semiconductor/)
