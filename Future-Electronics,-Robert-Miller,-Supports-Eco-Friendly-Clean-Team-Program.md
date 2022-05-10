@@ -1,0 +1,3 @@
+Future Electronics TechVentures useful videos explore the latest applications. The latest episode in Future Electronics' TechVentures series explores the capabilities of the Panasonic Gatekeeper board.
+
+[https://www.forpressrelease.com/forpressrelease/594403/21/future-electronics-new-techventures-episode-features-panasonic-gatekeeper-board](https://www.forpressrelease.com/forpressrelease/594403/21/future-electronics-new-techventures-episode-features-panasonic-gatekeeper-board)
