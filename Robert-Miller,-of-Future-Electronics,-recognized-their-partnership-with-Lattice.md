@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, thanked everyone who contributed to the company's industry-leading performance on behalf of Lattice Semiconductor in 2021.
+
+[https://www.forpressrelease.com/forpressrelease/595286/21/robert-miller-congratulates-future-team-on-2021-outstanding-partner-award-from-lattice-semiconductor](https://www.forpressrelease.com/forpressrelease/595286/21/robert-miller-congratulates-future-team-on-2021-outstanding-partner-award-from-lattice-semiconductor)
