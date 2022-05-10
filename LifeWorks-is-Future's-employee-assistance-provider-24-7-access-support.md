@@ -1,0 +1,3 @@
+LifeWorks is Future's employee assistance provider. It offers Future employees and their immediate families 24/7 access to confidential support and resources to help manage virtually any personal or professional issue, so they can lead healthier, happier, more productive lives.
+
+[https://menafn.com/1103996309/Future-Electronics-Hosts-LifeWorks-Webinar-on-Happiness-and-Positive-Psychology-for-All-Employees/](https://menafn.com/1103996309/Future-Electronics-Hosts-LifeWorks-Webinar-on-Happiness-and-Positive-Psychology-for-All-Employees/)
