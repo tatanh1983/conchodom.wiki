@@ -1,0 +1,3 @@
+The webinar will be led by Jonathan Zinck, who will help define happiness and identify what drives genuine happiness. Participants will explore the latest research on happiness and the role that positive psychology can play in their lives and will learn where they can have the greatest impact and influence on their happiness levels. 
+
+[http://getonlinepr.com/future-electronics-hosts-lifeworks-webinar-on-happiness-and-positive-psychology-for-all-employees/](http://getonlinepr.com/future-electronics-hosts-lifeworks-webinar-on-happiness-and-positive-psychology-for-all-employees/)
