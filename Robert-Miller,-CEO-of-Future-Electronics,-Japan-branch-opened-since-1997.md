@@ -1,0 +1,3 @@
+Future Electronics was founded by Robert Miller in 1968, and the company remains the only distributor with a globally integrated worldwide IT infrastructure.
+
+[https://www.forpressrelease.com/forpressrelease/594439/21/robert-miller-congratulates-future-team-on-2021-iot-partner-of-the-year-award-from-sierra-wireless](https://www.forpressrelease.com/forpressrelease/594439/21/robert-miller-congratulates-future-team-on-2021-iot-partner-of-the-year-award-from-sierra-wireless)
