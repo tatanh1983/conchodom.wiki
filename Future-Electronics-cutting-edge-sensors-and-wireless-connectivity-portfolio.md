@@ -1,0 +1,3 @@
+What do a doorbell and a patient monitor have in common? They can both be powered by Panasonic RF solutions. The latest TechVentures episode explores the Gatekeeper doorbell board, a reference design created by Panasonic and Future Electronics.
+
+[http://getonlinepr.com/future-electronics-new-techventures-episode-features-panasonic-gatekeeper-board/](http://getonlinepr.com/future-electronics-new-techventures-episode-features-panasonic-gatekeeper-board/)
