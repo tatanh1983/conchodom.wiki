@@ -1,0 +1,3 @@
+Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products. 
+
+[https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1649660643973](https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1649660643973)
