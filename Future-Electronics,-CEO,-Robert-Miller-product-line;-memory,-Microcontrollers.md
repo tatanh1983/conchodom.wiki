@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, re-worked their programs to ensure long-term resilience and availability for their customers' designs. The worldwide chip shortage has resulted in significant impacts on lead times, and many engineers and product teams have been forced to make adjustments and rely on short-term-solutions
+
+[http://getonlinepr.com/future-electronics-commits-to-design-resilience-and-availability-for-customers/](http://getonlinepr.com/future-electronics-commits-to-design-resilience-and-availability-for-customers/)
