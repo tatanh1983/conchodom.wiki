@@ -1,0 +1,3 @@
+Montreal, Canada (market press release ) April 11, 2022 - Future Electronics, a global leading distributor of electronic components, will offer a LifeWorks webinar about happiness and positive psychology on Wednesday, April 13, 2022.
+
+[http://www.pressnews.biz/@futureelec/future-electronics-hosts-lifeworks-webinar-on-happiness-and-positive-psychology-for-all-employees-4y8ejbjd73p5](http://www.pressnews.biz/@futureelec/future-electronics-hosts-lifeworks-webinar-on-happiness-and-positive-psychology-for-all-employees-4y8ejbjd73p5)
