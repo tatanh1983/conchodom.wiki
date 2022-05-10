@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, thanked everyone who contributed to the company's industry-leading performance on behalf of Sierra in 2021.
+
+[https://menafn.com/1103895794/Robert-Miller-Congratulates-Future-Team-on-2021-IoT-Partner-of-the-Year-Award-from-Sierra-Wireless](https://menafn.com/1103895794/Robert-Miller-Congratulates-Future-Team-on-2021-IoT-Partner-of-the-Year-Award-from-Sierra-Wireless)
