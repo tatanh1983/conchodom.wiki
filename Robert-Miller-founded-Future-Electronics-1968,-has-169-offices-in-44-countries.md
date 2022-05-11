@@ -1,0 +1,4 @@
+In 'A Deep Dive Into Current Sensing with the Faraday Board', Todd Baker speaks to Paul Schmokel and Bruno Boury of Melexis about Future Electronics' current monitoring demo platform, the Faraday Board.
+The Current is an application technology podcast series featuring industry-leading engineers that explores the newest, fastest-growing and most exciting technologies.
+
+[http://prsync.com/future-electronics/future-electronics-new-episode-of-the-current-features-current-sensing-with-the-faraday-board-3602118/](http://prsync.com/future-electronics/future-electronics-new-episode-of-the-current-features-current-sensing-with-the-faraday-board-3602118/)
