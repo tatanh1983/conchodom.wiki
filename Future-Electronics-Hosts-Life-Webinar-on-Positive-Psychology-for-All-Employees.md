@@ -1,0 +1,3 @@
+Happiness: Learning from Positive Psychology' is part of Future's wellness program, and is open to all employees of Future Electronics, Future Lighting Solutions, and Convergia.
+
+[http://prsync.com/future-electronics/future-electronics-hosts-lifeworks-webinar-on-happiness-and-positive-psychology-for-all-employees-3601577/](http://prsync.com/future-electronics/future-electronics-hosts-lifeworks-webinar-on-happiness-and-positive-psychology-for-all-employees-3601577/)
