@@ -1,0 +1,3 @@
+Engineers face many challenges when designing accurate current-measurement circuits for their applications, and inductive current sensing has become the least obtrusive method of measuring power consumption.
+
+[https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1649849517882](https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1649849517882)
