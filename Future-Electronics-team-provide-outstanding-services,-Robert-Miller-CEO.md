@@ -1,0 +1,3 @@
+The Current is an application technology podcast series featuring industry-leading engineers that explores the newest, fastest-growing and most exciting technologies. The series is hosted by Todd Baker, Vice President, Advanced Engineering Group at Future Electronics, who applies his passion for engineering and 20+ years of semiconductor industry experience to helping engineers around the world build cutting-edge designs.
+
+[http://getonlinepr.com/future-electronics-new-episode-of-the-current-features-current-sensing-with-the-faraday-board/](http://getonlinepr.com/future-electronics-new-episode-of-the-current-features-current-sensing-with-the-faraday-board/)
