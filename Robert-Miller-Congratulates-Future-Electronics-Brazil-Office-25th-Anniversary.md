@@ -1,0 +1,3 @@
+Future Electronics was founded in Montreal in 1968 by company President Robert Miller. It expanded into the United States in 1972, opening its first American office in Boston. The first Brazil branch opened its doors in the city of Campinas in 1996. “I witnessed Future’s pioneering spirit 25 years ago
+
+[https://express-press-release.net/news/press-releases-tagged-with/robert-miller](https://express-press-release.net/news/press-releases-tagged-with/robert-miller)
