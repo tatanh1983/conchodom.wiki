@@ -1,0 +1,3 @@
+The webinar will be led by Jonathan Zinck, who will explain what virtual fatigue is, and will help participants understand why virtual interactions a source of fatigue can be. They will also learn practical strategies to reduce virtual fatigue, and various approaches to adapt to this mode of communication and stay engaged in virtual meetings.
+
+[http://www.pressnews.biz/@futureelec](http://www.pressnews.biz/@futureelec)
