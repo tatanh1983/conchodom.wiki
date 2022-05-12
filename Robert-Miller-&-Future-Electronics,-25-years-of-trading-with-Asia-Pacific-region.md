@@ -1,0 +1,3 @@
+Financial advice can help during good economic times, but it becomes even more important during periods of uncertainty. Future Electronics, in collaboration with Manulife, is offering employees the opportunity to have their financial questions answered and to get more information about the company's Group Retirement Program. Employees who sign up will be able to schedule a 45-minute one-on-one session with a Manulife PlanRight® Advisor who will answer their questions through MS Teams.
+
+[http://prsync.com/future-electronics/](http://prsync.com/future-electronics/)
