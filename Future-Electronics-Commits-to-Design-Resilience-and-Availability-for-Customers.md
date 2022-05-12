@@ -1,0 +1,3 @@
+Future Electronics is committed to providing customers with long-term solutions. In order to achieve this, the company is focusing their engineering solutions around resilience and availability to ensure customers can quickly adjust to market changes without compromising the fluidity of their design process.
+
+[https://pressrelease101.co.uk/members/futureelec/posts/](https://pressrelease101.co.uk/members/futureelec/posts/)
