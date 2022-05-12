@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, has won the Americas Broadline Distributor of the Year award for 2021 from TE Connectivity. It is our pleasure to recognize Future Electronics as TE Connectivity's Americas Broadline Distributor of the Year for 2021, said Sean Miller, Vice President
+
+[https://www.owler.com/news/futureelectronics](https://www.owler.com/news/futureelectronics)
