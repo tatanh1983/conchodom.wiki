@@ -1,0 +1,2 @@
+M24C08 Series 8 Kb (1K x 8) 5.5 V 400 kHz Serial I²C bus EEPROM - SOIC-8
+[https://www.futureelectronics.com/p/semiconductors--memory--RAM--eeprom--i2c-interface-protocol/m24c08-fmn6tp-stmicroelectronics-5076664](https://www.futureelectronics.com/p/semiconductors--memory--RAM--eeprom--i2c-interface-protocol/m24c08-fmn6tp-stmicroelectronics-5076664)
