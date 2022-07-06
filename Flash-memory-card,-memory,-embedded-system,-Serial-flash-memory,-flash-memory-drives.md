@@ -1,0 +1,2 @@
+NOR Flash Serial-SPI 1.8V/2.5V/3.3V 64M-bit 64M/32M/16M x 1/2-bit/4-bit 12ns 8-P
+[https://www.futureelectronics.com/p/semiconductors--memory--flash--norflash--serial/mx25r6435fm2il0tr-macronix-2116996](https://www.futureelectronics.com/p/semiconductors--memory--flash--norflash--serial/mx25r6435fm2il0tr-macronix-2116996)
