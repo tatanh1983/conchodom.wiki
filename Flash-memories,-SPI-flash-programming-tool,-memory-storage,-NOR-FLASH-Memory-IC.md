@@ -1,0 +1,2 @@
+FLASH - NOR Memory IC 32Mb (4M x 8) SPI - Quad I/O 33MHz 8-WSON (6x5)
+[https://www.futureelectronics.com/p/semiconductors--memory--flash--norflash--serial/mx25r3235fznil0tr-macronix-5128944](https://www.futureelectronics.com/p/semiconductors--memory--flash--norflash--serial/mx25r3235fznil0tr-macronix-5128944)
