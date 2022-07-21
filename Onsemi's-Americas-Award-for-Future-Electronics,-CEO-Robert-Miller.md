@@ -1,0 +1,3 @@
+Future Electronics, won Onsemi's Distributor of the Year Award for 2021. Future Electronics was founded by Robert Miller in 1968, and the company remains the only distributor with a globally integrated worldwide IT infrastructure.
+
+[https://livepr24x7.com/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards/](https://livepr24x7.com/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards/)
