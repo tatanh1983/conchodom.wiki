@@ -1,0 +1,3 @@
+ Future Electronics was recognized for successfully growing product sales and generating significant new business on behalf of onsemi, both globally and in the Americas region. Future effectively supported their customers’ needs while meeting their own goals for operational excellence in 2021. 
+
+[https://onlineprnews.com/news/50021006-1652694673-future-electronics-named-onsemis-top-global-distributor-and-top-americas-distributor-for-2021.html/](https://onlineprnews.com/news/50021006-1652694673-future-electronics-named-onsemis-top-global-distributor-and-top-americas-distributor-for-2021.html/)
