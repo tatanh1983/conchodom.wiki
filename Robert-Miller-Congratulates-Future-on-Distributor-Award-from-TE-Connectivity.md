@@ -1,0 +1,3 @@
+Future Electronics Signs New Global Distribution Agreement with TE Connectivity. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://express-press-release.net/news/2022/05/12/1161224	](https://express-press-release.net/news/2022/05/12/1161224	)
