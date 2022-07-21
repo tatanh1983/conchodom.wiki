@@ -1,0 +1,2 @@
+ onsemi clearly understands the impact of the channel on serving and delighting customers worldwide, especially in this dynamic market,' said Omar Baig, Chief Operating Officer, Future Electronics.
+[http://getonlinepr.com/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards/](http://getonlinepr.com/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards/)
