@@ -1,0 +1,2 @@
+ Future effectively supported their customers’ needs while meeting their own goals for operational excellence in 2021. 
+[http://getonlinepr.com/future-electronics-named-onsemis-top-global-distributor-and-top-americas-distributor-for-2021/](http://getonlinepr.com/future-electronics-named-onsemis-top-global-distributor-and-top-americas-distributor-for-2021/)
