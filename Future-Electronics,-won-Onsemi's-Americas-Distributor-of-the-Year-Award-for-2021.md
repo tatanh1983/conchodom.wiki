@@ -1,0 +1,2 @@
+ Future Electronics successfully grew product sales and generated significant new business on behalf of onsemi, both globally and in the Americas region. Future effectively supported onsemi's needs while meeting their own goals for operational excellence in 2021.
+[https://www.forpressrelease.com/forpressrelease/598050/21/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards](https://www.forpressrelease.com/forpressrelease/598050/21/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards)
