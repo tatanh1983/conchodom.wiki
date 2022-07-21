@@ -1,0 +1,2 @@
+Future Electronics have won the award by onsemi, Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. 
+[https://livepr24x7.com/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards/](https://livepr24x7.com/robert-miller-congratulates-future-electronics-team-on-winning-onsemis-2021-top-distributor-awards/)
