@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently won the Top Global Distributor and Top Distribution Partner in the Americas awards for 2021 from onsemi, a leading supplier of intelligent power and sensing technologies.
+
+[https://menafn.com/1104298989/Robert-Miller-Congratulates-Future-Electronics-Team-On-Winning-Onsemis-2021-Top-Distributor-Awards](https://menafn.com/1104298989/Robert-Miller-Congratulates-Future-Electronics-Team-On-Winning-Onsemis-2021-Top-Distributor-Awards)
