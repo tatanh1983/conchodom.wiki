@@ -1,0 +1,2 @@
+ Robert Miller, President of Future Electronics, thanked everyone who contributed to the company's industry-leading performance on behalf of onsemi in 2021.
+[https://prsafe.com/release/14421/](https://prsafe.com/release/14421/)
