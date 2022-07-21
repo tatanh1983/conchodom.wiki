@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, has been awarded Top Global Distributor, and Top Distribution Partner in the Americas for 2021 by onsemi, a leading supplier of intelligent power and sensing technologies.
+
+[https://www.forpressrelease.com/forpressrelease/597145/21/future-electronics-named-onsemis-top-global-distributor-and-top-americas-distributor-for-2021](https://www.forpressrelease.com/forpressrelease/597145/21/future-electronics-named-onsemis-top-global-distributor-and-top-americas-distributor-for-2021)
