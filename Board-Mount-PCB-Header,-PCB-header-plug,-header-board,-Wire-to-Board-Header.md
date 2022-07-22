@@ -1,0 +1,2 @@
+14 Position 4 mm Pitch Triple Row Shrouded Male Pin Header Connector
+[https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/1-776262-1-te-connectivity-8020510](https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/1-776262-1-te-connectivity-8020510)
