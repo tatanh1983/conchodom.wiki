@@ -1,0 +1,3 @@
+ LITEON TopView Single Color Chip LEDs are cost efficient, low profile and available in a range of colors for multiple applications. They are also compatible with automatic placement equipment and available in automation-friendly tape and reel.
+
+[https://express-press-release.net/news/press-releases-tagged-with/future-electronics](https://express-press-release.net/news/press-releases-tagged-with/future-electronics)
