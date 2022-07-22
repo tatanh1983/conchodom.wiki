@@ -1,0 +1,2 @@
+ Future Electronics' Hungary branch is rich in industry knowledge and experience, with several team members working there for over 10 years.
+[https://prsafe.com/release/14444/](https://prsafe.com/release/14444/)
