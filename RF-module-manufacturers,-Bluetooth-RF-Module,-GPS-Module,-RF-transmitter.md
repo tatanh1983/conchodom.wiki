@@ -1,0 +1,2 @@
+M24LR16E-R Series 5.5 V 400 kHz Read Surface Mount RFID - UDFN-8
+[https://www.futureelectronics.com/p/semiconductors--wireless-rf--rf-modules-solutions--rfid/m24lr16e-rmc6t-2-stmicroelectronics-2067745](https://www.futureelectronics.com/p/semiconductors--wireless-rf--rf-modules-solutions--rfid/m24lr16e-rmc6t-2-stmicroelectronics-2067745)
