@@ -1,0 +1,3 @@
+The Hungary office was established in 1997 in Budapest, the capital city. The country is known for its passion, hard work and innovation, with the second-most Olympic gold medals per capita, and the 13th-most Nobel Prizes per capita. 
+
+[http://prsync.com/future-electronics/future-electronics-president-robert-miller-congratulates-hungary-office-on-their-th-anniversary-3611574/](http://prsync.com/future-electronics/future-electronics-president-robert-miller-congratulates-hungary-office-on-their-th-anniversary-3611574/)
