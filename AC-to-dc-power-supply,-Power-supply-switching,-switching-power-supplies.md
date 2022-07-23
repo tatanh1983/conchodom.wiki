@@ -1,0 +1,2 @@
+RAC05-K Series 5 W Single Output 5 V EMC Class B AC/DC-Converter Module
+[https://www.futureelectronics.com/p/electromechanical--power-supplies--ac-dc/rac05-05sk-recom-1090656](https://www.futureelectronics.com/p/electromechanical--power-supplies--ac-dc/rac05-05sk-recom-1090656)
