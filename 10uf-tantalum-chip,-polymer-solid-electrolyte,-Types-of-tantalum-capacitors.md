@@ -1,0 +1,2 @@
+TAJ Series 100 uF ±20 % 10 V Surface Mount Standard Tantalum Chip Capacitor
+[https://www.futureelectronics.com/p/passives--capacitors--tantalum-capacitors/tajb107m010rnj-kyocera-avx-1868660](https://www.futureelectronics.com/p/passives--capacitors--tantalum-capacitors/tajb107m010rnj-kyocera-avx-1868660)
