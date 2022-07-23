@@ -1,0 +1,2 @@
+MIC5821 Series 15 V 3.3 MHz 8-Bit Serial-Input Latched Driver - PDIP-16
+[https://www.futureelectronics.com/p/semiconductors--analog--drivers--peripheral-drivers/mic5821yn-microchip-8061611.](https://www.futureelectronics.com/p/semiconductors--analog--drivers--peripheral-drivers/mic5821yn-microchip-8061611.)
