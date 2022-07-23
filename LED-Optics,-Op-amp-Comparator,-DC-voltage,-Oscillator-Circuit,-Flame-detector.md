@@ -1,0 +1,2 @@
+TS881 Series 5.5 V 100 pA SMT Single General Purpose Comparator 
+[https://www.futureelectronics.com/p/semiconductors--analog--comparators/ts881ilt-stmicroelectronics-3046789](https://www.futureelectronics.com/p/semiconductors--analog--comparators/ts881ilt-stmicroelectronics-3046789)
