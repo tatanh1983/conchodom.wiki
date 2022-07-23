@@ -1,0 +1,2 @@
+0805 10V X7R 10uF 20% automotive grade multilayer ceramic capacitor
+[https://www.futureelectronics.com/p/passives--capacitors--ceramic-capacitors--multilayer-ceramic-capacitors/gcm21br71a106me22l-murata-1120865](https://www.futureelectronics.com/p/passives--capacitors--ceramic-capacitors--multilayer-ceramic-capacitors/gcm21br71a106me22l-murata-1120865)
