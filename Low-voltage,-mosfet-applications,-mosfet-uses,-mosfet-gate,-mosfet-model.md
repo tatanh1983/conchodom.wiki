@@ -1,0 +1,2 @@
+N-Channel 60 V 7.5 Ohm 225 mW Surface Mount Small Signal MOSFET 
+[https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/2n7002lt1g-onsemi-8146840](https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/2n7002lt1g-onsemi-8146840)
