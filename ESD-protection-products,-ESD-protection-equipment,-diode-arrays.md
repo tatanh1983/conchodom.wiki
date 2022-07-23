@@ -1,0 +1,2 @@
+RCLAMP Series 15 V 0.4 pF 
+[https://www.futureelectronics.com/p/electromechanical--circuit-protection--esd-protection/rclamp0524patct-semtech-2015894](https://www.futureelectronics.com/p/electromechanical--circuit-protection--esd-protection/rclamp0524patct-semtech-2015894)
