@@ -1,0 +1,2 @@
+16 A 250 V 5 x 20 mm PCB Mount Vertical Fuse holder
+[https://www.futureelectronics.com/p/electromechanical--circuit-protection--fuse-holders/83100000005-littelfuse-3971348](https://www.futureelectronics.com/p/electromechanical--circuit-protection--fuse-holders/83100000005-littelfuse-3971348)
