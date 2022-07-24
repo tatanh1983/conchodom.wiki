@@ -1,0 +1,2 @@
+P-Channel 60 V 111 mOhm 600 W Surface Mount Power MOSFET
+[https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/ntgs5120pt1g-onsemi-3162561](https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/ntgs5120pt1g-onsemi-3162561)
