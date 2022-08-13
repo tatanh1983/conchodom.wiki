@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 30th anniversary of the opening of the company’s office in Boise, Idaho.
+
+[https://www.forpressrelease.com/forpressrelease/598594/21/future-electronics-president-robert-miller-congratulates-boise-office-on-their-30th-anniversary](https://www.forpressrelease.com/forpressrelease/598594/21/future-electronics-president-robert-miller-congratulates-boise-office-on-their-30th-anniversary)
