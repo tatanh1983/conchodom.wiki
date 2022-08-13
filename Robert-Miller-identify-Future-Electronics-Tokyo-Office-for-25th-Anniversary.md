@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently celebrated the 25th anniversary of the opening of the company's offices in Japan. 
+
+[https://menafn.com/1104381267/Future-Electronics-President-Robert-Miller-Congratulates-Japan-Office-On-Their-25Th-Anniversary](https://menafn.com/1104381267/Future-Electronics-President-Robert-Miller-Congratulates-Japan-Office-On-Their-25Th-Anniversary)
