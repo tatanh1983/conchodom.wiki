@@ -1,0 +1,3 @@
+ Future Electronics has been an integral part of supporting growth in Boise, resulting in hundreds of millions of dollars of revenue for Future Electronics over the years.
+
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Boise-Office-on-Their-30th-Anniversary-1654836475.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Boise-Office-on-Their-30th-Anniversary-1654836475.html)
