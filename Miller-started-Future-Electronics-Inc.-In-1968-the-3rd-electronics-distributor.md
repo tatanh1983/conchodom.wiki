@@ -1,0 +1,3 @@
+ Future Electronics has been an integral part of supporting growth in Boise, resulting in hundreds of millions of dollars of revenue for Future Electronics over the years,” said General Manager Bert Wandtke
+
+[https://menafn.com/1104353599/Future-Electronics-President-Robert-Miller-Congratulates-Boise-Office-On-Their-30Th-Anniversary](https://menafn.com/1104353599/Future-Electronics-President-Robert-Miller-Congratulates-Boise-Office-On-Their-30Th-Anniversary)
