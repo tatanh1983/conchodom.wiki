@@ -1,0 +1,3 @@
+ Future Electronics Japan first opened its doors in 1997. The original branch was in Tokyo, but it moved to Yokohama's Minato Mirai (or 'Port of the Future') area in 2007. Today Future operates two offices in Japan, having added another office in Osaka to better serve customers located on the western side of the country.
+
+[http://prsync.com/future-electronics/future-electronics-president-robert-miller-congratulates-japan-office-on-their-th-anniversary-3612842/](http://prsync.com/future-electronics/future-electronics-president-robert-miller-congratulates-japan-office-on-their-th-anniversary-3612842/)
