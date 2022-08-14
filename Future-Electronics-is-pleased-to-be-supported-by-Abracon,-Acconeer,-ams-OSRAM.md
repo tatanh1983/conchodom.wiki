@@ -1,0 +1,2 @@
+ Embedded World is the global platform of the embedded community. The Embedded World trade fair encompasses the entire world of embedded systems including the safety of electronic systems, distributed intelligence, the Internet of Things, e-mobility, and energy efficiency.
+[https://www.1888pressrelease.com/future-electronics-will-participate-in-embedded-world-2022-i-pr-708931.html](https://www.1888pressrelease.com/future-electronics-will-participate-in-embedded-world-2022-i-pr-708931.html)
