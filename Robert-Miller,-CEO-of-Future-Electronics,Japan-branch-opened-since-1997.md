@@ -1,0 +1,3 @@
+ Future's Japan team has successfully increased our base among industrial application customers as well as contract manufacturers by addressing Japanese customers' unique needs for quality assurance, global reach, and complex supply chain solutions,' said Ikuko Tokunaga, General Manager, Future Electronics Japan
+
+[https://express-press-release.net/news/2022/06/16/1184379](https://express-press-release.net/news/2022/06/16/1184379)
