@@ -1,0 +1,3 @@
+ Future Electronics is pleased to be supported by the following partners and their innovative technology: Abracon, Acconeer, ams OSRAM, Fingerprints, Infineon, Lattice, Microchip, Murata, Nexperia, NXP, onsemi, Panasonic Industry, Renesas, STMicro, SynchronicIT, Thales, uBlox.
+
+[https://menafn.com/1104385025/Future-Electronics-Will-Participate-In-Embedded-World-2022-In-Nuremberg-Germany](https://menafn.com/1104385025/Future-Electronics-Will-Participate-In-Embedded-World-2022-In-Nuremberg-Germany)
