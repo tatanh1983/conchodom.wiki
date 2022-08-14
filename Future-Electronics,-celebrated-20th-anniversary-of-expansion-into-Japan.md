@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 25th anniversary of the opening of the company's offices in Japan.
+
+[http://livepr24x7.com/future-electronics-president-robert-miller-congratulates-japan-office-on-their-25th-anniversary/](http://livepr24x7.com/future-electronics-president-robert-miller-congratulates-japan-office-on-their-25th-anniversary/)
