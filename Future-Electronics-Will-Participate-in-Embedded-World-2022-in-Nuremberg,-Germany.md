@@ -1,0 +1,3 @@
+ Future's embedded technology experts will be on hand to present the latest innovations from their leading supplier partners, and they will be available for meetings to discuss specific embedded design challenges and requirements.
+
+[https://tweedia.biz/world/future-electronics-will-participate-in-embedded-world-2022-in-nuremberg-germany/](https://tweedia.biz/world/future-electronics-will-participate-in-embedded-world-2022-in-nuremberg-germany/)
