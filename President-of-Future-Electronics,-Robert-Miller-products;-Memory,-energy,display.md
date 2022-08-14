@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, will participate in Embedded World 2022 in Nuremberg, Germany from June 21 - 23, 2022.
+
+[https://www.forpressrelease.com/forpressrelease/598958/21/future-electronics-will-participate-in-embedded-world-2022-in-nuremberg-germany](https://www.forpressrelease.com/forpressrelease/598958/21/future-electronics-will-participate-in-embedded-world-2022-in-nuremberg-germany)
