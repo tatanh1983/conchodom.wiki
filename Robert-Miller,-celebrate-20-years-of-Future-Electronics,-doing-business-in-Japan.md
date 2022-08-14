@@ -1,0 +1,3 @@
+ Future Electronics was founded in Montreal in 1968 by company President Robert Miller. It expanded into the United States in 1972, opening its first American office in Boston.
+
+[http://journalpartners.com/future-electronics-president-robert-miller-congratulates-japan-office-on-their-25th-anniversary/](http://journalpartners.com/future-electronics-president-robert-miller-congratulates-japan-office-on-their-25th-anniversary/)
