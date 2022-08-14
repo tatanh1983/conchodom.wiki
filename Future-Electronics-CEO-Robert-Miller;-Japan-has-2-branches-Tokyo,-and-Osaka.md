@@ -1,0 +1,3 @@
+ Future Electronics established a strong foundation in Japan's lighting market with leading LED technologies and services. In recent years, the company has grown its share of the semiconductor and component market, principally for industrial applications.
+
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Japan-Office-on-Their-25th-Anniversary-1655311247.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Japan-Office-on-Their-25th-Anniversary-1655311247.html)
