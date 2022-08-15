@@ -1,0 +1,2 @@
+ Future Electronics is pleased to be supported by the following partners and their innovative technology: Abracon, Acconeer, ams OSRAM, Fingerprints, Infineon, Lattice, Microchip, Murata, Nexperia, NXP, onsemi, Panasonic Industry, Renesas, STMicro, SynchronicIT, Thales, uBlox.
+[http://newonlinepr.com/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for-2021/](http://newonlinepr.com/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for-2021/)
