@@ -1,0 +1,3 @@
+ Attendees will have the opportunity to discover the latest innovations in the embedded sector, and the full spectrum of embedded solutions will be represented, from components, modules and complete systems to operating systems, hardware and software and services.
+
+[http://prsync.com/future-electronics/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for--3617835/](http://prsync.com/future-electronics/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for--3617835/)
