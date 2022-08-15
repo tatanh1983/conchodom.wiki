@@ -1,0 +1,3 @@
+Future's embedded technology experts will be on hand to present the latest innovations from their leading supplier partners, and they will be available for meetings to discuss specific embedded design challenges and requirements. 
+
+[https://menafn.com/1104422157/Future-Electronics-Wins-U-Blox-Global-Demand-Creation-Distributor-Of-The-Year-Award-For-2021](https://menafn.com/1104422157/Future-Electronics-Wins-U-Blox-Global-Demand-Creation-Distributor-Of-The-Year-Award-For-2021)
