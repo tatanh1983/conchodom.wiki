@@ -1,0 +1,2 @@
+ Embedded World is the global platform of the embedded community. The Embedded World trade fair encompasses the entire world of embedded systems including the safety of electronic systems, distributed intelligence, the Internet of Things, e-mobility and energy efficiency.
+[http://livepr24x7.com/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for-2021/](http://livepr24x7.com/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for-2021/)
