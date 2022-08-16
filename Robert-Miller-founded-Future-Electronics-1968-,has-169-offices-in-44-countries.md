@@ -1,0 +1,3 @@
+Top Quote Future Electronics, a global leading distributor of electronic components, recently won Outstanding Channel Partner for 2021 from Micro Commercial Components, a manufacturer of high-quality electronic products. End Quote
+
+[http://prsync.com/future-electronics/future-electronics-wins-mccs-outstanding-channel-partner-award-for--3620570/](http://prsync.com/future-electronics/future-electronics-wins-mccs-outstanding-channel-partner-award-for--3620570/)
