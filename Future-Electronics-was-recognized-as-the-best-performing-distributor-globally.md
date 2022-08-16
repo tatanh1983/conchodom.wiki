@@ -1,0 +1,2 @@
+ Future Electronics was recognized as the best-performing distributor globally, winning significant new business from existing as well as new Dialight customers.
+[https://www.forpressrelease.com/forpressrelease/600218/21/future-electronics-wins-dialights-2021-top-global-sales-distributor-of-the-year-award](https://www.forpressrelease.com/forpressrelease/600218/21/future-electronics-wins-dialights-2021-top-global-sales-distributor-of-the-year-award)
