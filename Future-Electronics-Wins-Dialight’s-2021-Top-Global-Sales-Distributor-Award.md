@@ -1,0 +1,2 @@
+ Future Electronics, a global leading distributor of electronic components, has been awarded Top Global Sales Distributor of the Year for 2021 by Dialight, a global leader in industrial LED lighting solutions.
+[http://newonlinepr.com/tag/top-global-sales-distributor/](http://newonlinepr.com/tag/top-global-sales-distributor/)
