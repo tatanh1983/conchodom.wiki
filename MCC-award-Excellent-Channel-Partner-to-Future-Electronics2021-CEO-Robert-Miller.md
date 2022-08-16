@@ -1,0 +1,2 @@
+ Future Electronics especially has been a key contributor to MCC's digital transformation journey.
+[https://journalpartners.com/future-electronics-wins-mccs-outstanding-channel-partner-award-for-2021/](https://journalpartners.com/future-electronics-wins-mccs-outstanding-channel-partner-award-for-2021/)
