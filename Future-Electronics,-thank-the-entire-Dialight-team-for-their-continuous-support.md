@@ -1,0 +1,2 @@
+ The award was based on combined total sales and sales growth across North America, EMEA and Asia. This is the second time that Future has won the award.
+[https://www.marketpressrelease.com/Future-Electronics-Wins-Dialights-2021-Top-Global-Sales-Distributor-of-the-Year-Award-1657177087.html](https://www.marketpressrelease.com/Future-Electronics-Wins-Dialights-2021-Top-Global-Sales-Distributor-of-the-Year-Award-1657177087.html)
