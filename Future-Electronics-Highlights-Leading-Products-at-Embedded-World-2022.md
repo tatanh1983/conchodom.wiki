@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, has been awarded Global Demand Creation Distributor of the Year for 2021 by u-blox, a leading global provider of positioning and wireless communication technologies and services.
+
+[http://newonlinepr.com/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for-2021/](http://newonlinepr.com/future-electronics-wins-u-blox-global-demand-creation-distributor-of-the-year-award-for-2021/)
