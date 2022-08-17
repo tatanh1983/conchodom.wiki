@@ -1,0 +1,2 @@
+ Future Electronics' Fairfield branch first opened its doors in 1987. The region is what's considered a medium-sized market in the semiconductor industry, with customers heavily weighted toward industrial, military, robotics, and EMS spaces.
+[https://www.pr.com/press-release/865013](https://www.pr.com/press-release/865013)
