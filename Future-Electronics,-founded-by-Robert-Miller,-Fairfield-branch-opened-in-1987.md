@@ -1,0 +1,3 @@
+ This consistent growth was supported by Future Electronics' global footprint, IT infrastructure, internal processes, customer programs, customer support, and the company's expanded line card.
+
+[https://www.forpressrelease.com/forpressrelease/600296/21/future-electronics-president-robert-miller-congratulates-fairfield-office-on-their-35th-anniversary](https://www.forpressrelease.com/forpressrelease/600296/21/future-electronics-president-robert-miller-congratulates-fairfield-office-on-their-35th-anniversary)
