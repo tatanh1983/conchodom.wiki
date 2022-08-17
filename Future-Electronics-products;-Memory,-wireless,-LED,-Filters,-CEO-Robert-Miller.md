@@ -1,0 +1,2 @@
+ Dialight's Vice President and General Manager Matt Boudiette presented the award to Future Electronics at the Electronic Distribution Summit in Las Vegas, Nevada last month.
+[https://pressrelease101.co.uk/future-electronics-wins-dialights-2021-top-global-sales-distributor-of-the-year-award/](https://pressrelease101.co.uk/future-electronics-wins-dialights-2021-top-global-sales-distributor-of-the-year-award/)
