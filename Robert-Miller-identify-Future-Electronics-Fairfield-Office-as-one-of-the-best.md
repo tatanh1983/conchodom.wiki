@@ -1,0 +1,2 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 35th anniversary of the opening of the company's office in Fairfield, New Jersey.
+[https://newsplaneta.com/2022/07/10/future-electronics-president-robert-miller-congratulates-fairfield-office-on-their-35th-anniversary/](https://newsplaneta.com/2022/07/10/future-electronics-president-robert-miller-congratulates-fairfield-office-on-their-35th-anniversary/)
