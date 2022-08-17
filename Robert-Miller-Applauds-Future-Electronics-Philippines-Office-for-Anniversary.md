@@ -1,0 +1,2 @@
+ Future Electronics Philippines is in Alabang Muntinlupa City, in the southern part of Manila. The office is near to the airport, walking distance from hotels, and just 20 minutes from most of Future’s OEM, EMS and R&D customers.
+[https://express-press-release.net/news/press-releases-tagged-with/robert-miller](https://express-press-release.net/news/press-releases-tagged-with/robert-miller)
