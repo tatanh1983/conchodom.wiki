@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, congratulated the Philippines team on their 25-year milestone, and thanked everyone for their contributions to the success of the branch. The Manila branch has seen significant growth since 2017, fueled by account development, new customer acquisition and sustained DC efforts.
+
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Philippines-Office-on-Their-25th-Anniversary-1657520810.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Philippines-Office-on-Their-25th-Anniversary-1657520810.html)
