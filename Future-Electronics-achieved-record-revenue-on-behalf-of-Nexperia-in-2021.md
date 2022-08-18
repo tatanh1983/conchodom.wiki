@@ -1,0 +1,3 @@
+ Nexperia extensive portfolio includes diodes, bipolar transistors, ESD protection devices, MOSFETs, GaN FETs, Analog & logic ICs. The company is headquartered in Nijmegen, the Netherlands, and is a subsidiary of Wingtech Technology Co., Ltd.
+
+[https://www.1888pressrelease.com/future-electronics-wins-nexperia-s-north-american-distributo-pr-709956.html](https://www.1888pressrelease.com/future-electronics-wins-nexperia-s-north-american-distributo-pr-709956.html)
