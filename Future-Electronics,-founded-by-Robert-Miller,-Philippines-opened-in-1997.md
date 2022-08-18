@@ -1,0 +1,3 @@
+ Future Electronics Philippines remains focused on keeping morale up, providing relevant training, and ensuring team members keep their eyes on the goal. Robert Miller, President of Future Electronics, congratulated the Philippines team on their 25-year milestone, and thanked everyone for their contributions to the success of the branch.
+
+[http://www.itnewsonline.com/PR.com/Future-Electronics-President-Robert-Miller-Congratulates-Philippines-Office-on-Their-25th-Anniversary/24759](http://www.itnewsonline.com/PR.com/Future-Electronics-President-Robert-Miller-Congratulates-Philippines-Office-on-Their-25th-Anniversary/24759)
