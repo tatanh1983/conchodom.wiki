@@ -1,0 +1,2 @@
+ Founded by Robert Miller in 1968, Future Electronics has over 5,500 employees and operates in 170 offices in 44 countries around the world. Robert Miller, President of Future Electronics, congratulated the company’s Philippines branch, which is celebrating its 25th anniversary this year.
+[https://www.aboelfe.com/future-electronics-president-robert-miller-congratulates-philippines-office-on-their-25th-anniversary/](https://www.aboelfe.com/future-electronics-president-robert-miller-congratulates-philippines-office-on-their-25th-anniversary/)
