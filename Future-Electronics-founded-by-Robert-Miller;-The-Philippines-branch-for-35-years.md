@@ -1,0 +1,2 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 25th anniversary of the opening of the company's offices in the Philippines.
+[https://www.pr.com/press-release/865089](https://www.pr.com/press-release/865089)
