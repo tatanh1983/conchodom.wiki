@@ -1,0 +1,2 @@
+ Future Electronics, a global leading distributor of electronic components, has been awarded North American Distributor of the Year for 2021 by Nexperia, a global producer of semiconductors.
+[https://menafn.com/1104522561/Future-Electronics-Wins-Nexperias-North-American-Distributor-Of-The-Year-Award-For-2021](https://menafn.com/1104522561/Future-Electronics-Wins-Nexperias-North-American-Distributor-Of-The-Year-Award-For-2021)
