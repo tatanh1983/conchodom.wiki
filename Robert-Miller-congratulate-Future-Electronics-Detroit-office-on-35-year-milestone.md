@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 35th anniversary of the opening of the company's office in Detroit, Michigan.
+
+[https://www.itnewsonline.com/PR.com/Future-Electronics-President-Robert-Miller-Congratulates-Detroit-Office-on-Their-35th-Anniversary/24772](https://www.itnewsonline.com/PR.com/Future-Electronics-President-Robert-Miller-Congratulates-Detroit-Office-on-Their-35th-Anniversary/24772)
