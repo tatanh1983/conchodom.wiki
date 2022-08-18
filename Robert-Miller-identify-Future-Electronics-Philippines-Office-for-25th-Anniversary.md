@@ -1,0 +1,2 @@
+ The Manila branch has seen significant growth since 2017, fueled by account development, new customer acquisition and sustained DC efforts. 
+[https://www.webnewswire.com/2022/07/13/future-electronics-president-robert-miller-congratulates-philippines-office-on-their-25th-anniversary/](https://www.webnewswire.com/2022/07/13/future-electronics-president-robert-miller-congratulates-philippines-office-on-their-25th-anniversary/)
