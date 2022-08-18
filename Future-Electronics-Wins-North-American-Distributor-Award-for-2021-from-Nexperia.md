@@ -1,0 +1,2 @@
+ Future Electronics outperformed all other global distributors, generating significant sales on behalf of Nexperia across all regions while effectively supported their customers' needs in 2021.
+[http://getonlinepr.com/future-electronics-wins-nexperias-north-american-distributor-of-the-year-award-for-2021/](http://getonlinepr.com/future-electronics-wins-nexperias-north-american-distributor-of-the-year-award-for-2021/)
