@@ -1,0 +1,2 @@
+ Robert Miller, President of Future Electronics, congratulated the Detroit team on their 35-year milestone, and thanked everyone for their contributions to the success of the branch. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+[https://www.pr.com/press-release/865328](https://www.pr.com/press-release/865328)
