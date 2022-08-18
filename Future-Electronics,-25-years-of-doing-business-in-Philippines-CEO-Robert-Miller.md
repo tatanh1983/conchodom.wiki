@@ -1,0 +1,3 @@
+ Robert Miller, President of Future Electronics, congratulated the Philippines team on their 25-year milestone, and thanked everyone for their contributions to the success of the branch.
+
+[https://www.forpressrelease.com/forpressrelease/600363/21/future-electronics-president-robert-miller-congratulates-philippines-office-on-their-25th-anniversary](https://www.forpressrelease.com/forpressrelease/600363/21/future-electronics-president-robert-miller-congratulates-philippines-office-on-their-25th-anniversary)
