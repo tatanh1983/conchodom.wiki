@@ -1,0 +1,2 @@
+ Nexperia is a leading expert in the high-volume production of essential semiconductors, components that are required by every electronic design in the world. The company's extensive portfolio includes diodes, bipolar transistors, ESD protection devices, MOSFETs, GaN FETs, Analog & logic ICs. 
+[https://www.itnewsonline.com/PR.com/Future-Electronics-Wins-Nexperias-North-American-Distributor-of-the-Year-Award-for-2021/24763](https://www.itnewsonline.com/PR.com/Future-Electronics-Wins-Nexperias-North-American-Distributor-of-the-Year-Award-for-2021/24763)
