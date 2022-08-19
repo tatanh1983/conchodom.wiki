@@ -1,0 +1,2 @@
+ The Puerto Rico Branch was opened in 1992 by local Engineer Franklyn Vega as the GM handed to Enrique Gonzalez in 2001, GSM for the following 18 years.
+[https://express-press-release.net/news/2022/07/19/1206606](https://express-press-release.net/news/2022/07/19/1206606)
