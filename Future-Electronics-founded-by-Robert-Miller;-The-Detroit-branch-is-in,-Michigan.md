@@ -1,0 +1,3 @@
+ Robert Miller, President of Future Electronics, congratulated the Detroit team on their 35-year milestone, and thanked everyone for their contributions to the success of the branch. the number of semiconductors in vehicles continuing to rise, and with the dramatic growth of hybrid and electric vehicles, Shelton believes Future Detroit is uniquely positioned to make significant contributions to this changing market.
+
+[https://newsplaneta.com/2022/07/17/future-electronics-president-robert-miller-congratulates-detroit-office-on-their-35th-anniversary/?amp=1](https://newsplaneta.com/2022/07/17/future-electronics-president-robert-miller-congratulates-detroit-office-on-their-35th-anniversary/?amp=1)
