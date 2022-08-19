@@ -1,0 +1,3 @@
+ The Detroit team is a mix of more recent hires and seasoned industry vets, with experience ranging from 2 to 32 years. This diversity contributes to the team's dynamic, blending fresh perspectives with time-tested procedures, and contributing to exceptional customer service and record growth.
+
+[http://getonlinepr.com/future-electronics-president-robert-miller-congratulates-detroit-office-on-their-35th-anniversary/](http://getonlinepr.com/future-electronics-president-robert-miller-congratulates-detroit-office-on-their-35th-anniversary/)
