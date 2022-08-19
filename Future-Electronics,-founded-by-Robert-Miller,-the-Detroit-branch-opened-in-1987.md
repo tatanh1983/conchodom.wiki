@@ -1,0 +1,2 @@
+ Future Electronics' Detroit branch first opened its doors in 1987. The office is centrally located in Novi, supporting the eastern half of the state of Michigan.
+[https://prsafe.com/release/14544-future-electronics-president-robert-miller-congratulates-detroit-office-on-their-35th/](https://prsafe.com/release/14544-future-electronics-president-robert-miller-congratulates-detroit-office-on-their-35th/)
