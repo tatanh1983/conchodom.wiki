@@ -1,0 +1,2 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 25th anniversary of the opening of the company's offices in Madrid, Spain.
+[https://www.owler.com/news/futureelectronics](https://www.owler.com/news/futureelectronics)
