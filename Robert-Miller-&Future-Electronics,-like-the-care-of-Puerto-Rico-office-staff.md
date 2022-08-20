@@ -1,0 +1,3 @@
+ Robert Miller, President of Future Electronics, congratulated the Puerto Rico team on their 30-year milestone, and thanked everyone for their contributions to the success of the branch.
+
+[http://journalpartners.com/future-electronics-president-robert-miller-congratulates-puerto-rico-office-on-their-30th-anniversary/](http://journalpartners.com/future-electronics-president-robert-miller-congratulates-puerto-rico-office-on-their-30th-anniversary/)
