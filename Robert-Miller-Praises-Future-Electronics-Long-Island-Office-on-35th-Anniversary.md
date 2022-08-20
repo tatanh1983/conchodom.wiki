@@ -1,0 +1,2 @@
+ Future’s Long Island branch first opened its doors in 1987. The office is located just off Veterans Memorial Highway in Hauppauge, making it very accessible to the area’s suppliers and customer base.
+[https://express-press-release.net/news/press-releases-tagged-with/robert-miller](https://express-press-release.net/news/press-releases-tagged-with/robert-miller)
