@@ -1,0 +1,2 @@
+ Future Electronics outperformed all other distributors across the world, generating industry leading sales growth on behalf of Abracon while effectively supported their customers' needs in 2021.
+[https://www.zoominfo.com/c/future-electronics/48205265](https://www.zoominfo.com/c/future-electronics/48205265)
