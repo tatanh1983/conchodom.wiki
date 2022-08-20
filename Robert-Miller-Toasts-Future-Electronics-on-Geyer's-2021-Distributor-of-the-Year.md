@@ -1,0 +1,3 @@
+  Future Electronics, a global leading distributor of electronic components, recently won the Americas Distributor of the Year award for 2021 from Geyer Electronic, a leading manufacturer of frequency products, quartz crystals, oscillators, and ceramic resonators. Robert Miller, President of Future Electronics, thanked everyone who contributed to the company’s industry-leading performance on behalf of Geyer in 2021. “Geyer’s dedication to service and support were key factors in Future Electronic
+
+[https://www.linknovate.com/affiliation/future-electronics-104389/all/](https://www.linknovate.com/affiliation/future-electronics-104389/all/)
