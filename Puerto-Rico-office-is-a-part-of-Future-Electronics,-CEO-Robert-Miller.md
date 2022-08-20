@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 30th anniversary of the opening of the company's offices in Puerto Rico. Future Electronics was founded in Montreal in 1968 by company President Robert Miller. It expanded into the United States in 1972, opening its first American office in Boston.
+
+[https://www.prfree.org/@futureelec/future-electronics-president-robert-miller-congratulates-puerto-rico-office-on-their-30th-anniversary-3bmnq8ejak6p](https://www.prfree.org/@futureelec/future-electronics-president-robert-miller-congratulates-puerto-rico-office-on-their-30th-anniversary-3bmnq8ejak6p)
