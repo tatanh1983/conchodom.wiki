@@ -1,0 +1,3 @@
+ Pulse’s embedded antenna line is manufactured for a wide range of frequencies including Cellular, WiFi, BT, ISM, GPS/GNSS/Bediou and many more. They are ideal for a variety of applications such as smart meters, industrial remote control, and ISM band equipment.
+
+[http://journalpartners.com/embedded-antennas-from-pulse-electronics-featured-in-sense-connect-control-by-future-electronics/](http://journalpartners.com/embedded-antennas-from-pulse-electronics-featured-in-sense-connect-control-by-future-electronics/)
