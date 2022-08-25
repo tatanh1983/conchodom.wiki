@@ -1,0 +1,2 @@
+FM25W256 Series 256 Kb (32 K x 8) 3.3V Surface Mount SPI F-RAM Memory - SOIC-8
+[https://www.futureelectronics.com/p/semiconductors--memory--RAM--nvram--mram/fm25w256-g-cypress-2002279](https://www.futureelectronics.com/p/semiconductors--memory--RAM--nvram--mram/fm25w256-g-cypress-2002279)
