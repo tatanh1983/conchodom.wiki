@@ -1,0 +1,3 @@
+LUXEON 3030 2D is a high flux, hot-color targeted 6V package designed for both indoor and outdoor applications. It offers higher efficacy and a higher maximum drive current than competitors enabling LED counts to be reduced. Both the Round and Square versions use two emitters in series to deliver light from the 3.0mm x 3.0mm package. 1/9th micro-binning enables tight color control. Performance is specified at both 65mA and 120mA. Efficacy, output, and reliability in one robust, high-value LED.
+
+[https://www.futureelectronics.com/resources/featured-products/lumileds-luxeon-3030-2d](https://www.futureelectronics.com/resources/featured-products/lumileds-luxeon-3030-2d)
