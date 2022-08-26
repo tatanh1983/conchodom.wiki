@@ -1,0 +1,3 @@
+Laird Connectivity’s new Sterling-LWB+ Wi-Fi 4 with Bluetooth 5.2 module, based upon the Infineon AIROC™ CYW43439 chipset, is the latest member of the successful Sterling-LWB radio family. This embedded module series is available as a System-in-Package (SIP) and two certified module versions, suppor
+
+[https://www.futureelectronics.com/resources/featured-products/laird-connectivity-sterling-lwb-wi-fi-4-module-with-bluetooth-5-2](https://www.futureelectronics.com/resources/featured-products/laird-connectivity-sterling-lwb-wi-fi-4-module-with-bluetooth-5-2)
