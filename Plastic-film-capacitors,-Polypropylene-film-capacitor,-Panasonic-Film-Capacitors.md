@@ -1,0 +1,2 @@
+Panasonic’s ECQ-UA Series Metallized Polypropylene Film Capacitors benefit from an original in-house patterned metallization process with a fuse mechanism function. This unique technology delivers stable capacitance levels over the product lifetime and higher reliability of the application. 
+[https://www.futureelectronics.com/resources/featured-products/panasonic-ecq-ua-series](https://www.futureelectronics.com/resources/featured-products/panasonic-ecq-ua-series)
