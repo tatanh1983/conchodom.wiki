@@ -1,0 +1,2 @@
+A complete thermal solution requires not only the main method of heat transfer like a liquid cold plate or a heat sink, but also additional components for installation and optimal performance. Thermal Accessories include items like hardware to mount the cooling solution and heat sources together, thermally conductive insulation, and thermal interface materials.
+[https://www.futureelectronics.com/resources/featured-products/aavid-thermal-accessory-solutions](https://www.futureelectronics.com/resources/featured-products/aavid-thermal-accessory-solutions)
