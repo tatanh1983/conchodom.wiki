@@ -1,0 +1,2 @@
+Dynasolis™ is Nichia’s Azure™ (Blue-Green) in combination with the award-winning H6 series emitter to allow for spectral tuning and color tuning.
+[https://www.futureelectronics.com/resources/featured-products/nichia-dynasolis-led-lighting-solution-for-circadian-hcl-applications](https://www.futureelectronics.com/resources/featured-products/nichia-dynasolis-led-lighting-solution-for-circadian-hcl-applications)
