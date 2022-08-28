@@ -1,0 +1,2 @@
+Taiyo Yuden High Dielectric MLCC offers a high capacitance value in a compact package. The High Dielectric MLCC reduces board space and improves power supply and power distribution network designs, offers low ESR for superior noise absorption and a monolithic structure for high reliability. 
+[https://www.futureelectronics.com/resources/featured-products/taiyo-yuden-multilayer-ceramic-capacitors-high-dielectric-type](https://www.futureelectronics.com/resources/featured-products/taiyo-yuden-multilayer-ceramic-capacitors-high-dielectric-type)
