@@ -1,0 +1,3 @@
+The onsemi RSL10 Sensor Development Kit is a compact and a comprehensive platform to easily develop IoT applications with leading sensor technology and the industry's lowest power Bluetooth® Low Energy SoC. Several applications including industrial wearables, asset monitoring, smart sensing solutions can be easily developed on this platform.
+
+[https://www.futureelectronics.com/resources/featured-products/on-semiconductor-rsl10-sip-bluetooth-5-system-in-package](https://www.futureelectronics.com/resources/featured-products/on-semiconductor-rsl10-sip-bluetooth-5-system-in-package)
