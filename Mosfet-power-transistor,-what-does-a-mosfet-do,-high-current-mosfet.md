@@ -1,0 +1,2 @@
+Infineon StrongIRFET™ 2 Power MOSFETs are optimized for both low- and high-switching frequencies, the family supports a broad range of applications enabling design flexibility. The new portfolio is available in a variety of packages starting with TO-220 and continuing with TO-220 FullPAK, D2PAK, D2PAK 7-pin and DPAK.
+[https://www.futureelectronics.com/resources/featured-products/infineon-strong-irfet-2-power-mosfets](https://www.futureelectronics.com/resources/featured-products/infineon-strong-irfet-2-power-mosfets)
