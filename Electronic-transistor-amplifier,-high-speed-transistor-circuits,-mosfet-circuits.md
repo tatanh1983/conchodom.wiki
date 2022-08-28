@@ -1,0 +1,3 @@
+Nexperia’s SiGe rectifiers combine the high efficiency of Schottky rectifiers with the thermal stability of fast recovery diodes. Targeting automotive, server markets and communications infrastructure, the AEC-Q101 compliant rectifiers are of particular benefit in high-temperature applications. 
+
+[https://www.futureelectronics.com/resources/featured-products/nexperia-silicon-germanium-rectifiers](https://www.futureelectronics.com/resources/featured-products/nexperia-silicon-germanium-rectifiers)
