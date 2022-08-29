@@ -1,0 +1,3 @@
+The onsemi RSL10 Smart Shot Color Camera combines cloud-based Artificial Intelligence (AI) with ultra-low-power triggered image capture to allow developers to create high-tech imaging applications. Imaging is captured automatically when triggered by various elements including time or environmental changes such as motion, humidity, or temperature.
+
+[https://www.futureelectronics.com/resources/featured-products/onsemi-rsl10-smart-shot-color-camera](https://www.futureelectronics.com/resources/featured-products/onsemi-rsl10-smart-shot-color-camera)
