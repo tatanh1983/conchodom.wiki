@@ -1,0 +1,2 @@
+The Hirose Electric DF40 series connectors are slim FPC to board connectors that have a 0.4 mm pitch and 1.5 mm stacking height. They also feature a unique space-saving design, several stack heights available, strong contact forces and a reinforced structure.
+[https://www.futureelectronics.com/resources/featured-products/hirose-electric-df40-connector-series](https://www.futureelectronics.com/resources/featured-products/hirose-electric-df40-connector-series)
