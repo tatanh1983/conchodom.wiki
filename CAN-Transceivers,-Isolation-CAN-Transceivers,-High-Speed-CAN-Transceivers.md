@@ -1,0 +1,2 @@
+Infineon Motor Control Solutions enable reduced power losses and an increase in system efficiency without compromising space. These solutions, optimized for motor control systems in automotive, consumer and industrial applications, match the increasing need for longer product lifecycles by the generation, as well as easy integration of required control algorithms.
+[https://www.futureelectronics.com/resources/featured-products/infineon-motor-control-system-solutions](https://www.futureelectronics.com/resources/featured-products/infineon-motor-control-system-solutions)
