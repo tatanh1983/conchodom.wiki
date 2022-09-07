@@ -1,0 +1,3 @@
+As a global leader and innovator in the distribution and marketing of electronic components, Future Electronics boasts state-of-the-art distribution and supply chain facilities, using the latest most efficient technology and automation to ensure that the most rigorous and stringent quality measures are met. Our investment and commitment to quality is what drives our unparalleled reputation for delivering any product, anywhere, on time and every time, with the highest degree of accuracy.
+
+[https://www.futureelectronics.com/about-future/distribution-centers](https://www.futureelectronics.com/about-future/distribution-centers)
