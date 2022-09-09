@@ -1,0 +1,2 @@
+SBAS16 Series 75 V 200 mA Surface Mount Switching Diode - SOD-523
+[https://www.futureelectronics.com/p/semiconductors--discretes--diodes--switching/sbas16xv2t1g-onsemi-3159942](https://www.futureelectronics.com/p/semiconductors--discretes--diodes--switching/sbas16xv2t1g-onsemi-3159942)
