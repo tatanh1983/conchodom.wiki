@@ -1,0 +1,2 @@
+Data Acquisition ADCs/DACs - Specialized Iso Data Converter
+[https://www.futureelectronics.com/p/semiconductors--analog--multiplexer-demultiplexer/max78700-a00t-silergy-6114384](https://www.futureelectronics.com/p/semiconductors--analog--multiplexer-demultiplexer/max78700-a00t-silergy-6114384)
