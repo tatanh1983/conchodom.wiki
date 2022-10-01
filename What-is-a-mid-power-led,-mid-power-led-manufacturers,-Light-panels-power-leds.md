@@ -1,0 +1,3 @@
+ LUXEON 3030 HE Plus Horticulture LEDs. Based on the company’s leading 3030 LED portfolio and characterized for horticulture, the new options offer high PPF/W, broad spectrum white light that enable grow lights which are productive and economical.
+
+[https://www.futureelectronics.com/resources/featured-products/lumileds-luxeon-3030-he-plus-and-he-plus-horticulture](https://www.futureelectronics.com/resources/featured-products/lumileds-luxeon-3030-he-plus-and-he-plus-horticulture)
