@@ -1,0 +1,2 @@
+Advanced switch technology with the use of silver contacts to ensure safe and durable operation, Altech Motor Disconnect Switches are one of the smallest switches in the industry (80 A).
+[https://www.futureelectronics.com/resources/featured-products/altech-corporation-motor-disconnect-switches](https://www.futureelectronics.com/resources/featured-products/altech-corporation-motor-disconnect-switches)
