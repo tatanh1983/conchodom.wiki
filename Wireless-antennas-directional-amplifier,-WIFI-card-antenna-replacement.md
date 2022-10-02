@@ -1,0 +1,3 @@
+The Taoglas TGX.04 is a 4* 5G/4G MIMO cross-polarized omnidirectional dipole antenna with a wide bandwidth covering all worldwide sub 6GHz cellular bands from 400 to 6000MHz. It uses four dipole antennas to deliver the best possible throughput and quality improvements in transmitting and receiving signal levels, leading to better coverage and performance, especially in urban environments.
+
+[https://www.futureelectronics.com/resources/featured-products/taoglas-tgx-04-4-x-5g-4g-lte-mimo-cross-polarized-antenna](https://www.futureelectronics.com/resources/featured-products/taoglas-tgx-04-4-x-5g-4g-lte-mimo-cross-polarized-antenna)
