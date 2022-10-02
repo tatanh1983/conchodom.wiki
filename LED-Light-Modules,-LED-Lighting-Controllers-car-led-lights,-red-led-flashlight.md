@@ -1,0 +1,3 @@
+The Nichia H6 family of LEDs delivers the highest multi-level boost in color rendition and efficacy while maintaining the outstanding lifetime. The H6 series delivers a color rendering index (CRI) of 90 while maintaining a level of efficacy seen in standard CRI 80 LEDs.
+
+[https://www.futureelectronics.com/resources/featured-products/nichia-h6-led-series-advanced-phosphor-technology](https://www.futureelectronics.com/resources/featured-products/nichia-h6-led-series-advanced-phosphor-technology)
