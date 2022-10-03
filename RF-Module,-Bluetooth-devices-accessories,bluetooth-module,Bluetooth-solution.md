@@ -1,0 +1,3 @@
+The Panasonic PAN1740A Series is a RF Module offering a reduced boot time and supporting up to eight (8) connections to allow greater flexibility to create more advanced applications. The PAN1740A is an optimized version of Panasonic's existing PAN1740 Series Module.
+
+[https://www.futureelectronics.com/resources/featured-products/panasonic-pan1740a-series-bluetooth-5-low-energy-rf-module](https://www.futureelectronics.com/resources/featured-products/panasonic-pan1740a-series-bluetooth-5-low-energy-rf-module)
