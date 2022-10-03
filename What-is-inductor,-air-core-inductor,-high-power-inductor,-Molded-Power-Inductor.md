@@ -1,0 +1,3 @@
+Abracon’s collection of surface-mount molded inductors range in package sizes and materials to meet a variety of power, inductance and operating temperature requirements. Each series features EMI shielding to prevent interference and disruption to neighboring circuitry. This selection of inductors can service most high-reliability DC-DC conversion topologies with superior power densities and efficiencies.
+
+[https://www.futureelectronics.com/resources/featured-products/abracon-molded-inductor-family](https://www.futureelectronics.com/resources/featured-products/abracon-molded-inductor-family)
