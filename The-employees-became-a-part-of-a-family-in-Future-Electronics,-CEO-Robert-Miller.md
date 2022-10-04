@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently celebrated the 35th anniversary of the opening of the company’s offices in Minneapolis, Minnesota.
+
+[http://livepr24x7.com/future-electronics-president-robert-miller-congratulates-minneapolis-office-on-their-35th-anniversary/](http://livepr24x7.com/future-electronics-president-robert-miller-congratulates-minneapolis-office-on-their-35th-anniversary/)
