@@ -1,0 +1,2 @@
+The Panasonic PAN9520 is a 2.4 GHz ISM band Wi-Fi embedded module based on Espressif ESP32-S2. Including the powerful Xtensa® 32-bit LX7 CPU, the PAN9520 features an integrated chip antenna and QSPI memory which enables the RF Module to be used in a variety of stand-alone or host-controlled applications.
+[https://www.futureelectronics.com/resources/featured-products/panasonic-pan9520-series](https://www.futureelectronics.com/resources/featured-products/panasonic-pan9520-series)
