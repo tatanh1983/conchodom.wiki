@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, congratulated the Minneapolis team on their 35-year milestone, and thanked everyone for their contributions to the success of the branch.
+
+[http://www.itnewsonline.com/PR.com/Future-Electronics-President-Robert-Miller-Congratulates-Minneapolis-Office-on-Their-35th-Anniversary/24864](http://www.itnewsonline.com/PR.com/Future-Electronics-President-Robert-Miller-Congratulates-Minneapolis-Office-on-Their-35th-Anniversary/24864)
