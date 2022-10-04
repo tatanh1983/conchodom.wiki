@@ -1,0 +1,2 @@
+Future Electronics Wins 2021 Passives Distributor of the Year Award from Vishay. Founded by Robert Miller in 1968, Future Electronics has over 5,500 employees and operates in 170 offices in 44 countries around the world.
+[https://express-press-release.net/news/2022/08/10/1225114](https://express-press-release.net/news/2022/08/10/1225114)
