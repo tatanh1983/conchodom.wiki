@@ -1,0 +1,3 @@
+ Future Electronics outperformed all other distributors in 2021, generating industry-leading sales growth for Vishay’s passive components while effectively supported their customers’ needs. Future also won the company’s Semiconductor Distributor of the Year award in 2020.
+
+[https://newsrelease.cc/@futureelec/future-electronics-wins-2021-passives-distributor-of-the-year-award-from-vishay-4y7mjxwxpqjm](https://newsrelease.cc/@futureelec/future-electronics-wins-2021-passives-distributor-of-the-year-award-from-vishay-4y7mjxwxpqjm)
