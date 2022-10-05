@@ -1,0 +1,3 @@
+The award was presented to Future Electronics at EDS 2022 in Las Vegas by Vishay’s Gary Giordano, Senior Director, Americas Distribution and Serge LeBlanc, Global Distribution Strategic Manager.
+
+[https://blog.aujourdhui.com/maikhanh90/2685643/future_electronics_wins_2021_passives_distributor_of_the_year_award_from_vishay.html](https://blog.aujourdhui.com/maikhanh90/2685643/future_electronics_wins_2021_passives_distributor_of_the_year_award_from_vishay.html)
