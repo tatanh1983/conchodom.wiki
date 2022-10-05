@@ -1,0 +1,2 @@
+ Future Electronics, a global leading distributor of electronic components, has been awarded Passives Distributor of the Year for 2021 by Vishay Intertechnology, a global manufacturer of semiconductors and passive electronic components.
+[https://onlineprnews.com/news/50023644-1659937892-future-electronics-wins-2021-passives-distributor-of-the-year-award-from-vishay.html/](https://onlineprnews.com/news/50023644-1659937892-future-electronics-wins-2021-passives-distributor-of-the-year-award-from-vishay.html/)
