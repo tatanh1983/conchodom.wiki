@@ -1,0 +1,3 @@
+Future's Madrid office is located right in front of the Madrid Exhibition Center, close to the airport and to the M-40 ring and boasts fantastic views of the mountains.
+
+[https://menafn.com/1104686604/Future-Electronics-President-Robert-Miller-Congratulates-Madrid-Office-On-Their-25Th-Anniversary](https://menafn.com/1104686604/Future-Electronics-President-Robert-Miller-Congratulates-Madrid-Office-On-Their-25Th-Anniversary)
