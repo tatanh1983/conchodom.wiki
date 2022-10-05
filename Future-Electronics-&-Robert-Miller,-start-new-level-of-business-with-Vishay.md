@@ -1,0 +1,2 @@
+ Vishay manufactures one of the world’s largest portfolios of discrete semiconductors and passive electronic components that are essential to innovative designs in the automotive, industrial, computing, consumer, telecommunications, military, aerospace, and medical markets. Vishay Intertechnology, Inc. is a Fortune 1,000 Company listed on the NYSE (VSH).
+[http://journalpartners.com/future-electronics-wins-2021-passives-distributor-of-the-year-award-from-vishay/](http://journalpartners.com/future-electronics-wins-2021-passives-distributor-of-the-year-award-from-vishay/)
