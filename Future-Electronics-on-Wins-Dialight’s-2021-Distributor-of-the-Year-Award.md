@@ -1,0 +1,2 @@
+Future Electronics was recognized as the best-performing distributor globally, winning significant new business from existing as well as new Dialight customers. The award was based on combined total sales and sales growth across North America, EMEA and Asia. This is the second time that Future has won the award.
+[https://www.prfree.org/@futureelec](https://www.prfree.org/@futureelec)
