@@ -1,0 +1,2 @@
+TBRC’s market report includes a chapter on the COVID-19 impact on the smart air purifier industry, which gives valuable insights on supply chain disruptions, logistical challenges, and other economic implications of the virus on the market and how companies can strategize to bounce back from it.
+[https://newsrelease.cc/news-by-category/electronics-68.html](https://newsrelease.cc/news-by-category/electronics-68.html)
