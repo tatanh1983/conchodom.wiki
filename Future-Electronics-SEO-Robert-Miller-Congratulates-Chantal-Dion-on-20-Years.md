@@ -1,0 +1,2 @@
+Future Electronics is a global leading distributor of electronic components with corporate headquarters in Montreal, Canada.
+[https://www.1888pressrelease.com/future-electronics-203839-company-pr.html](https://www.1888pressrelease.com/future-electronics-203839-company-pr.html)
