@@ -1,0 +1,2 @@
+Future Electronics, a global leading distributor of electronic components, recently celebrated the 25th anniversary of the opening of the company's offices in Madrid, Spain.
+[https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Madrid-Office-on-Their-25th-Anniversary-1660117292.html](https://www.marketpressrelease.com/Future-Electronics-President-Robert-Miller-Congratulates-Madrid-Office-on-Their-25th-Anniversary-1660117292.html)
