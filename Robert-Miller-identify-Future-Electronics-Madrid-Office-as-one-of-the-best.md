@@ -1,0 +1,2 @@
+Many of the branch's earliest customers from 25 years ago are still receiving service today. "Our commitment to delight the customers, along with demand creation and supply chain services, have enabled the Madrid branch to maintain consistent growth, and to post record sales in 2021."
+[https://livepr24x7.com/future-electronics-president-robert-miller-congratulates-madrid-office-on-their-25th-anniversary/](https://livepr24x7.com/future-electronics-president-robert-miller-congratulates-madrid-office-on-their-25th-anniversary/)
