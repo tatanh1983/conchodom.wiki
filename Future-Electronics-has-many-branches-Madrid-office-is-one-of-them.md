@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, congratulated the Madrid team on their 25-year milestone, and thanked everyone for their contributions to the success of the branch.
+
+[http://newonlinepr.com/future-electronics-president-robert-miller-congratulates-madrid-office-on-their-25th-anniversary/](http://newonlinepr.com/future-electronics-president-robert-miller-congratulates-madrid-office-on-their-25th-anniversary/)
