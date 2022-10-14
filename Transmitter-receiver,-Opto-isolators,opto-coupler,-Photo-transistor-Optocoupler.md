@@ -1,0 +1,2 @@
+SOIC8 SMT Dual Channel 70 V 2500 VrmsPhototransistor Optocoupler​
+[https://www.futureelectronics.com/p/semiconductors--optoelectronics--isolation-components-optocouplers/mocd213r2m-onsemi-2531309](https://www.futureelectronics.com/p/semiconductors--optoelectronics--isolation-components-optocouplers/mocd213r2m-onsemi-2531309)
