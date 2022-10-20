@@ -1,0 +1,2 @@
+Lead Free Finish/RoHS Compliant ("P" Suffix Designates RoHS Compliant. See Order
+[https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/si2310b-tp-micro-commercial-components-5128033](https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/si2310b-tp-micro-commercial-components-5128033)
