@@ -1,0 +1,2 @@
+4GB eMMC v5.0 153-ball FBGA Operating Temperature - 25C to +85C
+[https://www.futureelectronics.com/p/semiconductors--memory--storage--embedded-storage/emmc04g-mk27-a01c-kingston-8132825](https://www.futureelectronics.com/p/semiconductors--memory--storage--embedded-storage/emmc04g-mk27-a01c-kingston-8132825)
