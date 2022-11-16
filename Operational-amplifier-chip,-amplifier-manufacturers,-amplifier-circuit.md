@@ -1,0 +1,2 @@
+MX29GL256 Series 3 V 256 Mb (32M x 8/16M x 16) 90 ns Parallel Flash - LFBGA-64
+[https://www.futureelectronics.com/p/semiconductors--analog--amplifiers--general-purpose/ts393idt-stmicroelectronics-1027334](https://www.futureelectronics.com/p/semiconductors--analog--amplifiers--general-purpose/ts393idt-stmicroelectronics-1027334)
