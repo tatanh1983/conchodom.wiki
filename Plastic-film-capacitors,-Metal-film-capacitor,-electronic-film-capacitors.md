@@ -1,0 +1,2 @@
+ Widely used in DC and AC microelectronic and electronic applications, film capacitors are available at great prices in Future Electronics from leading brands. We stock polypropylene film capacitor, plastic film capacitors and polymer film capacitors to ch
+[https://www.futureelectronics.com/c/passives/capacitors--film-capacitors/products](https://www.futureelectronics.com/c/passives/capacitors--film-capacitors/products)
