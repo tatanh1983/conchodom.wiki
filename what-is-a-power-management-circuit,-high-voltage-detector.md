@@ -1,0 +1,3 @@
+System management solutions that help you monitor and control power flow in your circuit. From current monitors and power management circuits to voltage detectors and voltage supervisors, we feature everything you need for your design. Find the right prod
+
+[https://www.futureelectronics.com/c/semiconductors/analog--system-management](https://www.futureelectronics.com/c/semiconductors/analog--system-management)
