@@ -1,0 +1,3 @@
+A full selection of programmable shunt regulators to design a shunt voltage regulator, adjustable, linear, low voltage shunt regulator or any other type of circuit that may require a shunt regulator.
+
+[https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference--shunt-regulator/products](https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference--shunt-regulator/productshttp://)
