@@ -1,0 +1,2 @@
+NOR flash memory is one of two types of non-volatile storage technologies. NAND is the other. Non-volatile memory doesn't require power to retain data.
+[https://www.futureelectronics.com/c/semiconductors/memory--flash--norflash/products](https://www.futureelectronics.com/c/semiconductors/memory--flash--norflash/products)
