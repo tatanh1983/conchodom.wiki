@@ -1,0 +1,2 @@
+Zener diodes are a special kind of diode which permits current to flow in the forward direction. What makes them different from other diodes is that Zener diodes will also allow current to flow in the reverse direction when the voltage is above a certain
+[https://www.futureelectronics.com/c/semiconductors/discretes--diodes--zener/products](https://www.futureelectronics.com/c/semiconductors/discretes--diodes--zener/products)
