@@ -1,0 +1,2 @@
+A comparator consists of a specialized high-gain differential amplifier. They are commonly used in devices that measure and digitize analog signals.
+[http://www.futureelectronics.com/c/semiconductors/analog%E2%80%94comparators](http://www.futureelectronics.com/c/semiconductors/analog%E2%80%94comparators)
