@@ -1,0 +1,2 @@
+594D Series 47 uF ±10 % 16 V SMT Solid Conformal Coated Tantalum Chip Capacitor
+[https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/dtm1312pc12pdr008-te-connectivity-5067461](https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/dtm1312pc12pdr008-te-connectivity-5067461)
