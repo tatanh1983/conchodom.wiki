@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently won the Americas Distributor of the Year award for 2021 from Vishay Intertechnology, a global manufacturer of semiconductors and passive electronic components. 
+
+[https://hype.news/future-electronics/robert-miller-congratulates-future-team-on-winning-vishays-2021-americas-distributor-of-the-year-bepj8vgp](https://hype.news/future-electronics/robert-miller-congratulates-future-team-on-winning-vishays-2021-americas-distributor-of-the-year-bepj8vgp)
