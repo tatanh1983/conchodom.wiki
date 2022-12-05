@@ -1,0 +1,2 @@
+DF17 Series Dual Row 20 Position 0.5 mm Pitch SMT Center Strip Receptacle
+[https://www.futureelectronics.com/p/interconnect--dual-in-line-package-sockets/df17-3-0-20ds-0-5v-57-hirose-electric-3001947](https://www.futureelectronics.com/p/interconnect--dual-in-line-package-sockets/df17-3-0-20ds-0-5v-57-hirose-electric-3001947)
