@@ -1,0 +1,2 @@
+Robert Miller, President of Future Electronics, thanked everyone who contributed to the company's industry-leading performance on behalf of Vishay in 2021. 
+[https://newonlinepr.com/robert-miller-congratulates-future-team-on-winning-vishays-2021-americas-distributor-of-the-year/](https://newonlinepr.com/robert-miller-congratulates-future-team-on-winning-vishays-2021-americas-distributor-of-the-year/)
