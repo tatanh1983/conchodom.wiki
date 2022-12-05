@@ -1,0 +1,3 @@
+This mention on Business Insider highlights Todd Baker, our host and corporate vice-president, for his over 20 years of experience in the semiconductor field, and his ability to digest and communicate the more complex topics and trends 
+
+[https://journalpartners.com/future-electronics-the-current-podcast-featured-in-select-list-by-business-insider/](https://journalpartners.com/future-electronics-the-current-podcast-featured-in-select-list-by-business-insider/)
