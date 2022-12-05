@@ -1,0 +1,3 @@
+Future's Corporate Vice President, Strategic Supplier Development. "Because of this, Future being recognized as Vishay's Americas Distributor of the Year is a special honor. The award was presented to Future Electronics at EDS 2022 in Las Vegas, Nevada ea
+
+[https://www.theopenpress.com/Robert-Miller-Congratulates-Future-Team-On-Winning-Vishays-2021-Americas-Distributor-Of-T](https://www.theopenpress.com/Robert-Miller-Congratulates-Future-Team-On-Winning-Vishays-2021-Americas-Distributor-Of-T)
