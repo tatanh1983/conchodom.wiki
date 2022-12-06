@@ -1,0 +1,2 @@
+Robert Miller, President of Future Electronics, thanked everyone who contributed to the company's industry-leading performance on behalf of Vishay in 2021.
+[https://express-press-release.net/news/2022/08/23/1232387](https://express-press-release.net/news/2022/08/23/1232387)
