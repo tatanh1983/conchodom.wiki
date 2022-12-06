@@ -1,0 +1,2 @@
+Future being recognized as Vishay's Americas Distributor of the Year is a special honor.The award was presented to Future Electronics at EDS 2022 in Las Vegas, Nevada earlier this year. Future outperformed all other distributors in the Americas, generatin
+[http://prsync.com/future-electronics/robert-miller-congratulates-future-team-on-winning-vishays--americas-distributor-of-the-year-3653575/](http://prsync.com/future-electronics/robert-miller-congratulates-future-team-on-winning-vishays--americas-distributor-of-the-year-3653575/)
