@@ -1,0 +1,2 @@
+Robert Miller, President of Future Electronics, thanked everyone who contributed to the company's industry-leading performance on behalf of Dialight in 2021.
+[http://journalpartners.com/robert-miller-congratulates-future-team-on-winning-dialights-2021-distributor-of-the-year-award/](http://journalpartners.com/robert-miller-congratulates-future-team-on-winning-dialights-2021-distributor-of-the-year-award/)
