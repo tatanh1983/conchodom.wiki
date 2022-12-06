@@ -1,0 +1,3 @@
+Vishay Antitechnology manufactures one of the world's largest portfolios of discrete semiconductors and passive electronic components that are essential to innovative designs in the automotive, industrial, computing, consumer, telecommunications, military
+
+[https://www.marketpressrelease.com/Robert-Miller-Congratulates-Future-Team-on-Winning-Vishays-2021-Americas-Distributor-of-the-Year-1661144325.html](https://www.marketpressrelease.com/Robert-Miller-Congratulates-Future-Team-on-Winning-Vishays-2021-Americas-Distributor-of-the-Year-1661144325.html)
