@@ -1,0 +1,2 @@
+Future Electronics, a global leading distributor of electronic components, is promoting the Diodes Incorporated AH1390 Hall Effect Switch in the latest edition of THE EDGE.
+[http://newonlinepr.com/tag/future-electronics/](http://newonlinepr.com/tag/future-electronics/)
