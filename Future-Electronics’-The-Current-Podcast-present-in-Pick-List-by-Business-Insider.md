@@ -1,0 +1,2 @@
+The Current now has 24 published episodes and going strong into the ever-evolving future of the tech world. Listen to all episodes and stay up to date with the latest news to spearhead the industry with Future Electronics and The Current.
+[http://getonlinepr.com/future-electronics-the-current-podcast-featured-in-select-list-by-business-insider/](http://getonlinepr.com/future-electronics-the-current-podcast-featured-in-select-list-by-business-insider/)
