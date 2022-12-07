@@ -1,0 +1,2 @@
+Pointe Claire, Canada August 26, 2022 --(PR.com)-- Future Electronics, a global leading distributor of electronic components, recently won the 2021 Top Global Sales Distributor of the Year Award from Dialight, a global leader in industrial LED lighting so
+[https://menafn.com/1104746876/Robert-Miller-Congratulates-Future-Team-On-Winning-Dialights-2021-Distributor-Of-The-Year-Award](https://menafn.com/1104746876/Robert-Miller-Congratulates-Future-Team-On-Winning-Dialights-2021-Distributor-Of-The-Year-Award)
