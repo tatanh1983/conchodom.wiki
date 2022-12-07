@@ -1,0 +1,2 @@
+Dialight's Vice President and General Manager Matt Boudiette presented the award to Future Electronics at the 2022 Electronic Distribution Summit in Las Vegas, Nevada earlier this year.
+[http://www.itnewsonline.com/PR.com/Robert-Miller-Congratulates-Future-Team-on-Winning-Dialights-2021-Distributor-of-the-Year-Award/24959](http://www.itnewsonline.com/PR.com/Robert-Miller-Congratulates-Future-Team-on-Winning-Dialights-2021-Distributor-of-the-Year-Award/24959)
