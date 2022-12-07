@@ -1,0 +1,2 @@
+Future Electronics are proud to announce our most recent feature in Business Insider which brought our own video podcast, The Current, into their carefully curated list of podcasts in the chip industry.
+[https://www.prfree.org/@futureelec/future-electronics-the-current-podcast-featured-in-select-list-by-business-insider-6rmy55yx5mb4](https://www.prfree.org/@futureelec/future-electronics-the-current-podcast-featured-in-select-list-by-business-insider-6rmy55yx5mb4)
