@@ -1,0 +1,2 @@
+The Current is an application technology podcast that has gained the audience trust and loyalty thanks to its engaging talks with industry-leading engineers on trending topics around the semiconductor industry. Each episode unpacks new, fast-growing, and
+[https://express-press-release.net/news/2022/08/17/1228148](https://express-press-release.net/news/2022/08/17/1228148)
