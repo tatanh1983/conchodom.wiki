@@ -1,0 +1,2 @@
+The Current now has 24 published episodes and going strong into the ever-evolving future of the tech world.
+[https://menafn.com/1104701064/Future-Electronics-The-Current-Podcast-Featured-In-Select-List-By-Business-Insider](https://menafn.com/1104701064/Future-Electronics-The-Current-Podcast-Featured-In-Select-List-By-Business-Insider)
