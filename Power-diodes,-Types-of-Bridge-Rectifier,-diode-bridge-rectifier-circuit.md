@@ -1,0 +1,2 @@
+GBPC Series 600V 400A Glass Passivated Single Phase Bridge Power Module - GBPC-W
+[https://www.futureelectronics.com/p/semiconductors--discretes--diodes--bridge-rectifiers/gbpc3506w-e4-51-vishay-3695798](https://www.futureelectronics.com/p/semiconductors--discretes--diodes--bridge-rectifiers/gbpc3506w-e4-51-vishay-3695798)
