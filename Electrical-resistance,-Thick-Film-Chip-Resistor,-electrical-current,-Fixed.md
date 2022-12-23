@@ -1,0 +1,2 @@
+There are several different kinds of resistors. T the most common types categorized by several parameters including Resistance, Size Code, Tolerance, Rated Power, Maximum Working Voltage, Power Dissipation, and other parameters specific to the type of res
+[https://www.futureelectronics.com/c/passives/resistors--fixed-resistors](https://www.futureelectronics.com/c/passives/resistors--fixed-resistors)
