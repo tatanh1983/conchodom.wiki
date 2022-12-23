@@ -1,0 +1,2 @@
+A comparator is a device that compares two voltages or currents in a circuit and indicates which one of them is larger than the other. types of comparators, including voltage comparators, differential comparators, general purpose comparators, and more.
+[https://www.futureelectronics.com/c/semiconductors/analog--comparators/](https://www.futureelectronics.com/c/semiconductors/analog--comparators/)
