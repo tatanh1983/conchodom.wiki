@@ -1,0 +1,2 @@
+A website with a full selection of operational amplifiers (op amps) from many manufacturers for any general purpose amplifier circuit that may require a power op amp or for any circuits or applications that require understanding of what is an amp.
+[https://www.futureelectronics.com/c/semiconductors/analog--amplifiers--general-purpose/products](https://www.futureelectronics.com/c/semiconductors/analog--amplifiers--general-purpose/products)
