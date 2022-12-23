@@ -1,0 +1,2 @@
+A Schottky diode, also known as a hot carrier diode, is a semiconductor diode which has a low forward voltage drop and a very fast switching action. There is a small voltage drop across the diode terminals when current flows through a diode
+[https://www.futureelectronics.com/c/semiconductors/discretes--diodes--schottky-diodes/products](https://www.futureelectronics.com/c/semiconductors/discretes--diodes--schottky-diodes/products)
