@@ -1,0 +1,2 @@
+RAM's purpose is to store the short term data that a PC requires to properly operate. But unlike a hard disc drive or SSD (solid-state drive), which store data indefinitely, RAM resets every time the system is rebooted.​
+[https://www.futureelectronics.com/c/semiconductors/memory--RAM/products](https://www.futureelectronics.com/c/semiconductors/memory--RAM/products)
