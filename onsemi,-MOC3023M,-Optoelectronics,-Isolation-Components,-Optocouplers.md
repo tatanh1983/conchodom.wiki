@@ -1,0 +1,3 @@
+An optocoupler, also known as a photocoupler, is an electronic component that interconnects two electrical circuits through a light sensitive optical interface. It enables transfer of electrical signals between two isolated circuits with the help of light
+
+[https://www.futureelectronics.com/c/semiconductors/optoelectronics--isolation-components-optocouplers/products](https://www.futureelectronics.com/c/semiconductors/optoelectronics--isolation-components-optocouplers/products)
