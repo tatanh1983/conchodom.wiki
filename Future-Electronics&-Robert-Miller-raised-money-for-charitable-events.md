@@ -1,0 +1,2 @@
+Future Electronics has state a cycle of events for Spirit of Holiday season. Employees are encouraged to give whatever they can, and the company will match every dollar to double the funds that are donated.
+[https://www.marketpressrelease.com/Future-Electronics-Kicks-Off-Annual-Spirit-of-the-Holidays-Charity-Fundraiser-1670305897.html](https://www.marketpressrelease.com/Future-Electronics-Kicks-Off-Annual-Spirit-of-the-Holidays-Charity-Fundraiser-1670305897.html)
