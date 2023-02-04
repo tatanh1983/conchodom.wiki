@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, has kicked off their annual Spirit of the Holidays fundraising campaign to benefit local community groups.
+
+[https://menafn.com/1105272342/Future-Electronics-Kicks-Off-Annual-Spirit-Of-The-Holidays-Charity-Fundraiser](https://menafn.com/1105272342/Future-Electronics-Kicks-Off-Annual-Spirit-Of-The-Holidays-Charity-Fundraiser)
