@@ -1,0 +1,3 @@
+Electronica 2022 was held in Munich, Germany from November 15th to 18th. Exhibitors included leading companies offering products and services used in the development, quality control, maintenance and repair of electronic designs, devices and more.
+
+[https://menafn.com/1105255631/Robert-Miller-Congratulates-Future-Team-On-Empowering-A-Greener-Future-At-Electronica-2022](https://menafn.com/1105255631/Robert-Miller-Congratulates-Future-Team-On-Empowering-A-Greener-Future-At-Electronica-2022)
