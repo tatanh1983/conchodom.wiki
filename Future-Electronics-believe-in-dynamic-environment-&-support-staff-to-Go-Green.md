@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, recently participated in the leading electronics trade fair and conference; Electronica 2022 in Munich, Germany.
+
+[https://www.webnewswire.com/2022/12/03/robert-miller-congratulates-future-team-on-empowering-a-greener-future-at-electronica-2022/](https://www.webnewswire.com/2022/12/03/robert-miller-congratulates-future-team-on-empowering-a-greener-future-at-electronica-2022/)
