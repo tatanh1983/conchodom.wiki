@@ -1,0 +1,3 @@
+Future Electronics has a long-running tradition of raising money to help improve the lives of those in need during the holiday season. This year, Future's annual fundraising campaign will begin on Friday, December 2 at the company's global headquarters in
+
+[https://www.1888pressrelease.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-c-pr-715544.html](https://www.1888pressrelease.com/future-electronics-kicks-off-annual-spirit-of-the-holidays-c-pr-715544.html)
