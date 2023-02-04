@@ -1,0 +1,3 @@
+Future Electronics experts were on hand to 'Empower a Greener Future' by showcasing various application areas such as Wide Bandgap, Cybersecurity & Safety, Internet of Things (IoT) and Industrial Electronics (IE).
+
+[https://www.prfree.org/@futureelec/robert-miller-congratulates-future-team-on-empowering-a-greener-future-at-electronica-2022-n0lifzy6t2bb](https://www.prfree.org/@futureelec/robert-miller-congratulates-future-team-on-empowering-a-greener-future-at-electronica-2022-n0lifzy6t2bb)
