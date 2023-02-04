@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, will hold their employee Bake Sale on Monday, December 12, 2022 at the company's global headquarters in Montreal, Canada. The employee Bake Sale is part of Future Electronics' annu
+
+[https://www.1888pressrelease.com/future-electronics-announces-2022-charity-bake-sale-for-the-pr-715631.html](https://www.1888pressrelease.com/future-electronics-announces-2022-charity-bake-sale-for-the-pr-715631.html)
