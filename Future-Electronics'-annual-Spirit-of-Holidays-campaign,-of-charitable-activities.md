@@ -1,0 +1,3 @@
+Future Electronics, Robert Miller high priority make the world a better place. Employees are encouraged to donate non-perishable food items, new and gently used toys and clothing during the collection drive. On December 16, all the items that have been co
+
+[https://www.prfree.org/@futureelec/future-electronics-begins-annual-food-toy-and-clothing-drive-for-charity-n1fv85egjws4](https://www.prfree.org/@futureelec/future-electronics-begins-annual-food-toy-and-clothing-drive-for-charity-n1fv85egjws4)
