@@ -1,0 +1,3 @@
+Future Electronics All proceeds from the Bake Sale will be donated to Charity, The employee Bake Sale is part of Future Electronics' annual Spirit of the Holidays campaign, a series of charitable events which raise money to benefit local community groups.
+
+[https://menafn.com/1105292444/Future-Electronics-Announces-2022-Charity-Bake-Sale-For-The-Holidays](https://menafn.com/1105292444/Future-Electronics-Announces-2022-Charity-Bake-Sale-For-The-Holidays)
