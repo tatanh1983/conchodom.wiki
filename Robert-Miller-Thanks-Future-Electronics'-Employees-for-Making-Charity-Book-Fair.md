@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics, thanked everyone who contributed to the success of this year's Book Fair. The employee Book Fair is part of Future Electronics' annual Spirit of the Holidays campaign, a series of charitable events which rai
+
+[https://prsafe.com/release/15103-robert-miller-thanks-future-electronics-employees-for-making-charity-book-fair-a/](https://prsafe.com/release/15103-robert-miller-thanks-future-electronics-employees-for-making-charity-book-fair-a/)
