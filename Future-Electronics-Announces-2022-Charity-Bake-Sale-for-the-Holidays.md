@@ -1,0 +1,3 @@
+Employees are encouraged to participate by preparing homemade baked goods and bringing them to work on the morning of the Bake Sale. Employees will have the option to purchase baked goods with cash or by electronic payment.
+
+[https://menafn.com/1105283042/Future-Electronics-Announces-2022-Charity-Bake-Sale-For-The-Holidays](https://menafn.com/1105283042/Future-Electronics-Announces-2022-Charity-Bake-Sale-For-The-Holidays)
