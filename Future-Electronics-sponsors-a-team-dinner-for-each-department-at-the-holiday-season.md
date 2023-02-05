@@ -1,0 +1,3 @@
+Future Electronics Holiday Lunch serve a multi-course meal to all the employees. Future Electronics President Robert Miller has invited employees to the company's annual Holiday Lunch at Future's global headquarters in Montreal, Canada.
+
+[https://menafn.com/1105315915/Future-Electronics-President-Robert-Miller-Invites-Employees-To-The-Companys-Annual-Holiday-Lunch](https://menafn.com/1105315915/Future-Electronics-President-Robert-Miller-Invites-Employees-To-The-Companys-Annual-Holiday-Lunch)
