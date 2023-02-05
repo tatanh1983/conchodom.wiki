@@ -1,0 +1,3 @@
+Future Electronics is a global leading distributor of electronic components with corporate headquarters in Montreal, Canada. Robert Miller, the company's President, recently congratulated employee Rose Giardina on her 25th anniversary with the company.
+
+[https://prsafe.com/release/13417-future-electronics-president-robert-miller-congratulates-rose-giardina-on-25-years/](https://prsafe.com/release/13417-future-electronics-president-robert-miller-congratulates-rose-giardina-on-25-years/)
