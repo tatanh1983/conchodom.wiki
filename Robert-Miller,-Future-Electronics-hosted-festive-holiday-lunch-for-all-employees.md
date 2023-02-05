@@ -1,0 +1,3 @@
+Robert Miller, Founder and President of Future Electronics, established the tradition to bring everyone together during the holiday season, and as a way of thanking employees for another year of hard work and dedication on behalf of Future's customers and
+
+[https://www.1888pressrelease.com/future-electronics-president-robert-miller-invites-employees-pr-715838.html](https://www.1888pressrelease.com/future-electronics-president-robert-miller-invites-employees-pr-715838.html)
