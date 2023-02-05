@@ -1,0 +1,3 @@
+Employees are encouraged to participate by preparing homemade baked goods and bringing them to work on the morning of the Bake Sale. Employees will have the option to purchase baked goods with cash or by electronic payment.
+
+[http://prsync.com/future-electronics/future-electronics-announces--holiday-book-fair-for-charity-3685534/](http://prsync.com/future-electronics/future-electronics-announces--holiday-book-fair-for-charity-3685534/)
