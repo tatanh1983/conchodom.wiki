@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, will hold its annual Holiday Lunch on Friday December 16, 2022.
+
+[https://www.pressnews.biz/@futureelec/future-electronics-president-robert-miller-invites-employees-to-the-company-s-annual-holiday-lunch-7bw40pz9cbbw](https://www.pressnews.biz/@futureelec/future-electronics-president-robert-miller-invites-employees-to-the-company-s-annual-holiday-lunch-7bw40pz9cbbw)
