@@ -1,0 +1,3 @@
+Widely used in almost all types of applications, voltage regulators are electronic components that maintain a constant voltage in a circuit. They help keep voltages within the prescribed range that electrical equipment can tolerate to avoid any damage due
+
+[https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference](https://www.futureelectronics.com/c/semiconductors/analog--regulators-reference)
