@@ -1,0 +1,3 @@
+ Future Electronics, a global leading distributor of electronic components, recently offered a free seminar called "Energy Busters" as part of the company's Wellness Program, designed to encourage and promote the well-being of employees.
+
+[https://ca.sports.yahoo.com/news/future-electronics-announces-executive-team-124600541.html](https://ca.sports.yahoo.com/news/future-electronics-announces-executive-team-124600541.html)
