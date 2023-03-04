@@ -1,0 +1,3 @@
+ Electronica was held in Munich from November 15th to 18th, 2022 with an estimate of over 70,000 attendees and over 2,500 exhibitors from more than 50 countries. The event saw a continuous display of exciting new and trending products, services, projects,
+
+[https://www.newswire.com/news/future-electronics-announces-new-executive-team-21946655](https://www.newswire.com/news/future-electronics-announces-new-executive-team-21946655)
