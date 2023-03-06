@@ -1,0 +1,3 @@
+ Advanced Engineering University (AEU) 2022, this premier event held by Future Electronics provides training to members of its Advanced Engineering Group on the latest technologies and applications from their valued partner suppliers.
+
+[https://www.einnews.com/pr_news/615749995/future-electronics-announces-new-executive-team](https://www.einnews.com/pr_news/615749995/future-electronics-announces-new-executive-team)
