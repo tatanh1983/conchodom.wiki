@@ -1,0 +1,3 @@
+ The annual Supplier Fair provides an excellent opportunity for Future Electronics Field Application Engineers (FAEs) to network with key supplier personnel while acquiring expert-level insight into the next generation of electronic technologies.
+
+[https://www.einnews.com/pr_news/615860496/future-electronics-announces-new-executive-team](https://www.einnews.com/pr_news/615860496/future-electronics-announces-new-executive-team)
