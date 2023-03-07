@@ -1,0 +1,3 @@
+ Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://menafn.com/1105557137/Future-Electronics-Announces-New-Executive-Team](https://menafn.com/1105557137/Future-Electronics-Announces-New-Executive-Team)
