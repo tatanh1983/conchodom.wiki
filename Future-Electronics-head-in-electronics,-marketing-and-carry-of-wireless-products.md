@@ -1,0 +1,3 @@
+ Future Electronics’ strong global presence and success is established through world-class supply chain solutions, market intelligence, engineering expertise, a dedicated sales team just a click or call away, and the innovative products to bring product i
+
+[https://www.benzinga.com/pressreleases/23/02/30806282/future-electronics-announces-new-executive-team](https://www.benzinga.com/pressreleases/23/02/30806282/future-electronics-announces-new-executive-team)
