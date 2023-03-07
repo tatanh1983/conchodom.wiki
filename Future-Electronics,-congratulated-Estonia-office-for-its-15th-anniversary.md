@@ -1,0 +1,3 @@
+ The company’s Estonia office first opened its doors in 2004. The Tallinn branch is focused on sales, and their knowledgeable and experienced sales staff serves customers across Estonia.
+
+[https://www.8newsnow.com/business/press-releases/ein-presswire/615749995/future-electronics-announces-new-executive-team/](https://www.8newsnow.com/business/press-releases/ein-presswire/615749995/future-electronics-announces-new-executive-team/)
