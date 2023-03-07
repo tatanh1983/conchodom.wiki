@@ -1,0 +1,3 @@
+ Customers can spend less time on supply chain management thanks to efficient and automated API processes; get visibility to a wealth of product information; and count on consistent information across all applications.
+
+[https://au.finance.yahoo.com/news/future-electronics-announces-executive-team-125300707.html](https://au.finance.yahoo.com/news/future-electronics-announces-executive-team-125300707.html)
