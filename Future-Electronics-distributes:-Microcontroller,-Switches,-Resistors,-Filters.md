@@ -1,0 +1,3 @@
+ Future Electronics highly values the commitment of its people, and milestone anniversaries are recognized with personalized cards, plaques, vouchers, and other gifts based on length of tenure.
+
+[https://www.dcnewsnow.com/business/press-releases/globenewswire/8745262/future-electronics-announces-new-executive-team/](https://www.dcnewsnow.com/business/press-releases/globenewswire/8745262/future-electronics-announces-new-executive-team/)
