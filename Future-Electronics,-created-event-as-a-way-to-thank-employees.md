@@ -1,0 +1,3 @@
+ Future Electronics praised it’s team’s family-spirit felt in this year’s Thanksgiving lunch. The gathering was celebrated only a couple of weeks after the annual company barbecue, which was also a celebrated success.
+
+[https://www.kentuckytoday.com/news/business/future-electronics-announces-new-executive-team/article_a2f83eb6-cfb8-57d5-9614-78755e3578ba.html](https://www.kentuckytoday.com/news/business/future-electronics-announces-new-executive-team/article_a2f83eb6-cfb8-57d5-9614-78755e3578ba.html)
