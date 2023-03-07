@@ -1,0 +1,3 @@
+ Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. With the highest level of service, the most advanced engineering capabilities, and the largest available-t
+
+[https://www.benzinga.com/pressreleases/23/02/g30806849/future-electronics-announces-new-executive-team](https://www.benzinga.com/pressreleases/23/02/g30806849/future-electronics-announces-new-executive-team)
