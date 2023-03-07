@@ -1,0 +1,3 @@
+ Future Electronics believes its 5000 employees are its greatest asset, with 170 offices in 44 countries. Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. 
+
+[https://www.morningstar.com/news/globe-newswire/8745262/future-electronics-announces-new-executive-team](https://www.morningstar.com/news/globe-newswire/8745262/future-electronics-announces-new-executive-team)
