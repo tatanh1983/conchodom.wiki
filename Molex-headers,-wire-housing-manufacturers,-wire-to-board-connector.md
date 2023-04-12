@@ -1,0 +1,3 @@
+DTM Series 2 Position 4.19 mm Pitch Wire to Wire Single Row Receptacle Housing
+
+[https://www.futureelectronics.com/p/interconnect--rectangular-connectors/dtm04-2p-te-connectivity-%20https://www.futureelectronics.com/p/interconnect--connectors-](https://www.futureelectronics.com/p/interconnect--rectangular-connectors/dtm04-2p-te-connectivity-%20https://www.futureelectronics.com/p/interconnect--connectors-)
