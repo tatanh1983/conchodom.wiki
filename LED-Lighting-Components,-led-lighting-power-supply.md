@@ -1,0 +1,3 @@
+100 - 277Vac, 6W, 500mA, 6-12V, [0-10V, TRI...], IP64 LED Driver
+
+[https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/ess010w-0500-12-erp-power-1123664](https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/ess010w-0500-12-erp-power-1123664)
