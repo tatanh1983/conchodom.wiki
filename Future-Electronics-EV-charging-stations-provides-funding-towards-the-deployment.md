@@ -1,0 +1,3 @@
+The Electric Vehicle (EV) business has swiftly gone from a plausible carbon vehicle alternative, to the soon-to-be standard. As we move globally towards decarbonization and clean energy sources, electric vehicles will play a major role in this shift.
+
+[https://www.ktsm.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/](https://www.ktsm.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/)
