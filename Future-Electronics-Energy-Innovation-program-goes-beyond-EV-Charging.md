@@ -1,0 +1,3 @@
+The Energy Innovation program goes beyond EV Charging to encompass all areas of market trends - 2023 and beyond. 
+
+[https://www.khon2.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/](https://www.khon2.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/)
