@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components, is helping customers become, and stay, future-ready with a new Energy Innovation program. A major tenant of this program is EV Charging.
+
+[https://www.fox44news.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/](https://www.fox44news.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/)
