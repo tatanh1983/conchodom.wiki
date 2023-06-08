@@ -1,0 +1,3 @@
+As the world continues to evolve quickly, whether it be lead time trends, inventory updates, or tight design windows of opportunity, Future Electronics remains a trusted partner and advisor
+
+[https://www.wjhl.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/](https://www.wjhl.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation/)
