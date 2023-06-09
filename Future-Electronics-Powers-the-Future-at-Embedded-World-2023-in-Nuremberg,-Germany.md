@@ -1,0 +1,3 @@
+Attendees had the opportunity to discover the latest innovations in the embedded sector, as well as the full spectrum of embedded solutions, from components, modules and complete systems to operating systems, hardware and software and services.
+
+[https://www.forpressrelease.com/forpressrelease/613688/21/future-electronics-powers-the-future-at-embedded-world-2023-in-nuremberg-germany](https://www.forpressrelease.com/forpressrelease/613688/21/future-electronics-powers-the-future-at-embedded-world-2023-in-nuremberg-germany)
