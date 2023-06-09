@@ -1,0 +1,3 @@
+As we move globally towards decarbonization and clean energy sources, electric vehicles will play a major role in this shift. As the sector gains stable growth, EV charging solutions become an exciting ground for innovation and creativity.
+
+[https://www.wrbl.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation](https://www.wrbl.com/business/press-releases/ein-presswire/621709008/future-electronics-powers-the-future-with-ev-charging-energy-innovation)
