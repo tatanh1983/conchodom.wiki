@@ -1,0 +1,3 @@
+Embedded World is the global platform of the embedded community. Embedded World Attendees had the opportunity to discover the latest innovations 
+
+[https://www.futureelectronics.com/blog/news/future-electronics-powers-the-future-at-embedded-world-2023-in-nuremberg-germany/](https://www.futureelectronics.com/blog/news/future-electronics-powers-the-future-at-embedded-world-2023-in-nuremberg-germany/)
