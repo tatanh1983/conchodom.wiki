@@ -1,0 +1,3 @@
+Embedded World is the global platform of the embedded community. The Embedded World trade fair encompasses the entire world of embedded systems including the safety of electronic systems, distributed intelligence, the Internet of Things, e-mobility and energy efficiency.
+
+[http://prsync.com/future-electronics/future-electronics-powers-the-future-at-embedded-world--in-nuremberg-germany-3705357/](http://prsync.com/future-electronics/future-electronics-powers-the-future-at-embedded-world--in-nuremberg-germany-3705357/)
