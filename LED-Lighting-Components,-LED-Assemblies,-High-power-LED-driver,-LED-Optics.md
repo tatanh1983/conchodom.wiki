@@ -1,0 +1,3 @@
+100 - 277Vac, 100W, 100 - 1100mA, 48-143V, [0-10V], IP66 LED Driver
+
+[https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/xi100c110v143bsy1-signify-north-america-8130071](https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/xi100c110v143bsy1-signify-north-america-8130071)
