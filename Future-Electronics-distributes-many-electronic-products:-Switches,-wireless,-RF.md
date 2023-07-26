@@ -1,0 +1,3 @@
+Future Electronics launch “Grean Team” program at Montreal Company headquarters. Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. With the highest level of service, the most advanced engineering capabilities,
+
+[https://www.futureelectronics.com/blog/news/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.futureelectronics.com/blog/news/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
