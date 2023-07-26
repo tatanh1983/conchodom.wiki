@@ -1,0 +1,3 @@
+Future Electronics and its employees will support this year One Tree Planted. Future Electronics has over 5,500 employees and operates in 170 offices in 44 countries around the world. 
+
+[https://menafn.com/1106151905/Future-Electronics-Contributes-To-Reforestation-Efforts-In-Quebec-For-Earth-Day-2023](https://menafn.com/1106151905/Future-Electronics-Contributes-To-Reforestation-Efforts-In-Quebec-For-Earth-Day-2023)
