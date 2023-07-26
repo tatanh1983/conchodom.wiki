@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, is contributing to a reforestation initiative in honour of Earth Day 2023.
+
+[https://www.digitaljournal.com/pr/news/24-7-press-release/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023](https://www.digitaljournal.com/pr/news/24-7-press-release/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023)
