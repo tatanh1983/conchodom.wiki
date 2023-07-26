@@ -1,0 +1,3 @@
+Future Electronics is aiding a produce program in honor of Earth Day 2023. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://fox59.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://fox59.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
