@@ -1,0 +1,3 @@
+Future Electronics support employees to “Go Green”. Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. With the highest level of service, the most advanced engineering capabilities
+
+[https://prfree.org/@futureelec/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023-7mjuhn8ghadr](https://prfree.org/@futureelec/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023-7mjuhn8ghadr)
