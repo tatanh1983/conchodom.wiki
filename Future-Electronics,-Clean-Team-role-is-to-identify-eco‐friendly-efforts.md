@@ -1,3 +1,3 @@
-Reforestation is the intentional restocking of existing forests and woodlands that have been depleted.
+Future Electronics, a leading global distributor of electronic components, is contributing to a reforestation initiative in honour of Earth Day 2023.
 
-[https://world.einnews.com/amp/pr_news/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023](https://world.einnews.com/amp/pr_news/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023)
+[https://www.ktsm.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.ktsm.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
