@@ -1,0 +1,3 @@
+Future Electronics donated money for Earth Day. Future Electronics matched each employee’s donation 1 for 1. The funds were sent to One Tree Planted for their reforestation initiative in Quebec. 
+
+[https://www.wearegreenbay.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.wearegreenbay.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
