@@ -1,0 +1,3 @@
+One Tree Planted, a non-profit organization focused on global reforestation, has initiatives in Quebec that Future Electronics and its employees will be supporting this year.
+
+[https://www.itnewsonline.com/PR.com/Future-Electronics-Contributes-to-Reforestation-Efforts-in-Quebec-for-Earth-Day-2023/26120](https://www.itnewsonline.com/PR.com/Future-Electronics-Contributes-to-Reforestation-Efforts-in-Quebec-for-Earth-Day-2023/26120)
