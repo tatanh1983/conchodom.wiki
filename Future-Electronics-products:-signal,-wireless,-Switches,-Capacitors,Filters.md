@@ -1,0 +1,3 @@
+One Tree Planted program is supported by Future Electronics for Earth Day. Future Electronics is a global leader in electronics distribution, recognized for providing customers with global supply chain solutions, custom-tailored engineering services and a comprehensive suite of passives and semiconductor products.
+
+[https://www.localsyr.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.localsyr.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
