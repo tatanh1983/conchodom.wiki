@@ -1,0 +1,3 @@
+Reforestation is the intentional restocking of existing forests and woodlands that have been depleted. One Tree Planted, a non-profit organization focused on global reforestation, has initiatives in Quebec that Future Electronics and its employees will be supporting this year.
+
+[https://www.woodtv.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.woodtv.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
