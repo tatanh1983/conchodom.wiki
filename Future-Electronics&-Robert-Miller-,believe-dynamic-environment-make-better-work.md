@@ -1,0 +1,3 @@
+Future Electronics Contributes to Reforestation Efforts in Quebec for Earth Day 2023. Future Electronics has over 5,500 employees and operates in 170 offices in 44 countries around the world.
+
+[https://www.mytwintiers.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.mytwintiers.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
