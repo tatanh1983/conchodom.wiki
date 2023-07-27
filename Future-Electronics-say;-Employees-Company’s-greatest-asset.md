@@ -1,0 +1,3 @@
+Robert Miller, President of Future Electronics support employees to “Go Green”. One Tree Planted, a non-profit organization focused on global reforestation, has initiatives in Quebec that Future Electronics and its employees will be supporting this year.
+
+[https://www.informnny.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.informnny.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
