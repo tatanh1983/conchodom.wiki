@@ -1,0 +1,3 @@
+Future Electronics’ Green Team, collected donations for Earth Day 2023. Working together, small individual donations can add up to incredible change, and multiple trees planted. Future Electronics is pleased to be contributing to a greener future for the generations to come.
+
+[https://www.wjtv.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/](https://www.wjtv.com/business/press-releases/ein-presswire/630424318/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2023/)
