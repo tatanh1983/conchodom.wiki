@@ -1,0 +1,3 @@
+TN2540 Series 600 V 25 A - D2PAK
+
+[https://www.futureelectronics.com/p/electromechanical--circuit-protection--protection-thyristors/tn2540-600g-tr-stmicroelectronics-1324102](https://www.futureelectronics.com/p/electromechanical--circuit-protection--protection-thyristors/tn2540-600g-tr-stmicroelectronics-1324102)
