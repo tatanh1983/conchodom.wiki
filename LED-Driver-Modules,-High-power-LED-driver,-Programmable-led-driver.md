@@ -1,0 +1,3 @@
+277 - 480Vac, 240W, 70 - 1000mA, 120-343V, [0-10V, PWM...], IP67 LED Driver
+
+[https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/esd-240s100dt-inventronics-2052024](https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/esd-240s100dt-inventronics-2052024)
