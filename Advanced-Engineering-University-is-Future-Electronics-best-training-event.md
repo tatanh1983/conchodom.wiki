@@ -1,0 +1,3 @@
+Engineers attending will be able to choose from a range of courses to attend the training most relevant to their role and home market.
+
+[https://www.businesslend.com/technology/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec/](https://www.businesslend.com/technology/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec/)
