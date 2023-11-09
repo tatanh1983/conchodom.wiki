@@ -1,0 +1,4 @@
+future electronics will host annual advanced engineering university in pointe Claire, Quebec in November 2023.
+this premier event will feature 58+ suppliers, all future electronics engineers from north and south America, and members of future electronics' marketing and sales teams. historically, over 300 people have attended the technology expo.
+
+[https://www.einnews.com/pr_news/641414264/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec](https://www.einnews.com/pr_news/641414264/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec)
