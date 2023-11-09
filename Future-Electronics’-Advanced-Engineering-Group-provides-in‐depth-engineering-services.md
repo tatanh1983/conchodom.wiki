@@ -1,0 +1,3 @@
+From November 6th to 10th, 2023, over 120 future electronics generalist, specialist, and system design engineers will convene in Montreal to learn about the latest technologies and applications from future electronics' valued partner suppliers. 
+
+[https://www.24-7pressrelease.com/press-release/502168/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec](https://www.24-7pressrelease.com/press-release/502168/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec)
