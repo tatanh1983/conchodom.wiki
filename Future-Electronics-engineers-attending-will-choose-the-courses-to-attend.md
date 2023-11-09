@@ -1,0 +1,3 @@
+Future Electronics Looks Forward to Advanced Engineering University 2023 In Pointe Claire, Quebec. Each day will consist of training courses, including classes from over 30 suppliers showcasing their latest products.
+
+[https://www.forpressrelease.com/forpressrelease/617756/21/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec](https://www.forpressrelease.com/forpressrelease/617756/21/future-electronics-looks-forward-to-advanced-engineering-university-2023-in-pointe-claire-quebec)
