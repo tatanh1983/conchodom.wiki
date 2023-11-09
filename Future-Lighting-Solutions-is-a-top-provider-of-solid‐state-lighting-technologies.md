@@ -1,0 +1,3 @@
+Future Electronics, a global leading distributor of electronic components is discounting their selection of electronic components for lighting.
+
+[https://prfree.org/@futureelec/future-electronics-announces-limited-time-online-promotion-on-connectors-interconnect-accessories-p6sx2iimlvlj](https://prfree.org/@futureelec/future-electronics-announces-limited-time-online-promotion-on-connectors-interconnect-accessories-p6sx2iimlvlj)
