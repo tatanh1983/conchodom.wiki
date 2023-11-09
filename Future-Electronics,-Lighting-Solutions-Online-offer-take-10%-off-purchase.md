@@ -1,0 +1,3 @@
+Online customers can take advantage of 10% off their purchase of select lighting components, solutions and optics on the Future Electronics website for a limited time.
+
+[https://pressnews.biz/@futureelec/future-electronics-launches-limited-time-online-promotion-on-lighting-components-and-solutions-ckwzetjnqgil](https://pressnews.biz/@futureelec/future-electronics-launches-limited-time-online-promotion-on-lighting-components-and-solutions-ckwzetjnqgil)
