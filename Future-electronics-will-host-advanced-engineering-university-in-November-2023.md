@@ -1,0 +1,3 @@
+Montreal, Quebec, Canada, June 27, 2023/ future electronics, a leading global supplier of electronic components, will be hosting their annual advanced engineering university in pointe Caire, Quebec for the 2023 edition of the event.
+
+[https://menafn.com/1106507548/Future-Electronics-Looks-Forward-To-Advanced-Engineering-University-2023-In-Pointe-Claire-Quebec](https://menafn.com/1106507548/Future-Electronics-Looks-Forward-To-Advanced-Engineering-University-2023-In-Pointe-Claire-Quebec)
