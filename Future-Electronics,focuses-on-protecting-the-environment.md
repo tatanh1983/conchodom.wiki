@@ -1,0 +1,3 @@
+Online PR News – 07-July-2023 – Pointe Claire, Quebec – Future Electronics, a leading global distributor of electronic components, is proud to be expanding environmental initiatives at the Montreal headquarters.
+
+[https://www.emsnow.com/future-electronics-increases-environmental-initiatives-and-continues-its-green-journey/](https://www.emsnow.com/future-electronics-increases-environmental-initiatives-and-continues-its-green-journey/)
