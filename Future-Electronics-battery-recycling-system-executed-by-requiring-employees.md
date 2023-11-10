@@ -1,0 +1,3 @@
+A battery recycling program has been implemented by providing employees with home recycling receptacles. Employees can bring used batteries to the office where they will be safely disposed 
+
+[https://www.forpressrelease.com/forpressrelease/618179/21/future-electronics-increases-environmental-initiatives-and-continues-its-green-journey](https://www.forpressrelease.com/forpressrelease/618179/21/future-electronics-increases-environmental-initiatives-and-continues-its-green-journey)
