@@ -1,0 +1,3 @@
+In a continuation of pre-pandemic efforts, all disposable paper coffee cups have been replaced with reusable mugs. With employees back in the office multiple days per week, this will keep tens of thousands of wasted cups out of landfills, annually.
+
+[https://pressnews.biz/@futureelec/future-electronics-increases-environmental-initiatives-and-continues-its-green-journey-wx7lgmjvsxu7](https://pressnews.biz/@futureelec/future-electronics-increases-environmental-initiatives-and-continues-its-green-journey-wx7lgmjvsxu7)
