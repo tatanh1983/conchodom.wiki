@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, is proud to be expanding environmental initiatives at the Montreal headquarters.
+
+[https://www.prnewsdistribution.co.uk/https:prnewsdistribution.co.ukfuture-electronics-increases-environmental-initiatives-and-continues-its-green-journey](https://www.prnewsdistribution.co.uk/https:prnewsdistribution.co.ukfuture-electronics-increases-environmental-initiatives-and-continues-its-green-journey)
