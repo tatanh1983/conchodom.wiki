@@ -1,0 +1,3 @@
+Advanced engineering university (aeu) is a highly anticipated week of training, networking, and conferences for future electronics engineers across north and south america. 
+
+[https://www.itnewsonline.com/PR.com/Future-Electronics-Looks-Forward-to-Advanced-Engineering-University-2023-in-Pointe-Claire-Quebec/26351](https://www.itnewsonline.com/PR.com/Future-Electronics-Looks-Forward-to-Advanced-Engineering-University-2023-in-Pointe-Claire-Quebec/26351)
