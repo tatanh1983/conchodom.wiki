@@ -1,0 +1,3 @@
+E-Switch offers an extensive range of vandal-resistant switches that can be ordered prewired as a stock item. The optional prewired feature is available for the PV series and ULV series anti-vandal products. In addition to the direct wired option, the PV series switch line offers a socket extension to quickly and easily connect power behind the equipment panel. 
+
+[https://prsafe.com/releases/?search=Future+Electronics](https://prsafe.com/releases/?search=Future+Electronics)
