@@ -1,0 +1,3 @@
+Future Electronics is inviting all HQ employees to a delicious lunch in the Montreal cafeteria. The menu will consist of traditional Thanksgiving fare with turkey, gravy, roasted squash with sage, homemade cranberry sauce, buttered green beans and much more. The celebration would not be complete without pumpkin pie and apple tartes for dessert. Gluten-free and vegetarian options will be available.
+
+[http://prsync.com/user/491599/](http://prsync.com/user/491599/)
