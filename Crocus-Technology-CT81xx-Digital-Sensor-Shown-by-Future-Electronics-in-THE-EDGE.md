@@ -1,0 +1,3 @@
+The CT81xx by Crocus Technology is a product family of Tunnel Magneto-resistance (TMR) digital latches and analog sensors that are designed for consumer and industrial applications. They are based on Crocus Technology’s patented Extremeness’® TMR technology with an integrated CMOS process to provide a monolithic solution for superior sensing performance.
+
+[https://www.1888pressrelease.com/future-electronics-203839-company-pr.html](https://www.1888pressrelease.com/future-electronics-203839-company-pr.html)
