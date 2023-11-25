@@ -1,0 +1,3 @@
+Future Electronics, lighting, display, energy, supply chain solutions, Microcontrollers, Microprocessors, Switching Diodes Memory, wireless
+
+[https://www.krqe.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.krqe.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
