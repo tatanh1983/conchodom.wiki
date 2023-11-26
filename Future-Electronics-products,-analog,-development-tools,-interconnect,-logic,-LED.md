@@ -1,0 +1,3 @@
+ Future Electronics, a leading global distributor of electronic components, recently hosted a customer and supplier event at the 2023 Calgary Stampede.​
+
+[https://www.valleycentral.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.valleycentral.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
