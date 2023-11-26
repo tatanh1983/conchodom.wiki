@@ -1,0 +1,3 @@
+Future Electronics, Capacitors, Film Capacitors, Mica Capacitors, Filters, Resistors, Microcontroller, Switches, Amplifiers, Microcontrollers, Microprocessors, Memory, wireless, RF
+
+[https://www.upmatters.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.upmatters.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
