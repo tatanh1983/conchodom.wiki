@@ -1,0 +1,3 @@
+ Future Electronics attended the 2023 Calgary Stampede and hosted employees, customers, and suppliers for a VIP experience.
+
+[https://www.wbtw.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.wbtw.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
