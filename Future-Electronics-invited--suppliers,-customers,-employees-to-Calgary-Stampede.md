@@ -1,0 +1,3 @@
+ A great time was had by all at the Stampede. Future Electronics truly cares about connecting with and giving back to their customers and suppliers. 
+
+[https://www.wowktv.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.wowktv.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
