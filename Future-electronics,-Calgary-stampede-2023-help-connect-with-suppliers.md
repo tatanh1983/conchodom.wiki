@@ -1,0 +1,3 @@
+ Future Electronics invited a selection of suppliers, customers, and employees to Calgary, Alberta for a memorable corporate event at the 2023 Calgary Stampede.
+
+[https://www.ktalnews.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.ktalnews.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
