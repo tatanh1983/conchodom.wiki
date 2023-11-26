@@ -1,0 +1,3 @@
+ The Calgary Stampede has been instrumental in connecting with future electronics suppliers and fostering relations. 
+
+[https://www.wrbl.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.wrbl.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
