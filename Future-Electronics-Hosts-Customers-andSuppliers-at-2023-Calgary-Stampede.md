@@ -1,0 +1,3 @@
+ Future Electronics executives in attendance were Karim Yasmine, Anna-Maria Pietromonaco, Anthony Alberga, Craig Sydell, and Alex Nowak.
+
+[https://www.kxnet.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/](https://www.kxnet.com/business/press-releases/ein-presswire/646490267/future-electronics-hosts-customers-and-suppliers-at-2023-calgary-stampede/)
