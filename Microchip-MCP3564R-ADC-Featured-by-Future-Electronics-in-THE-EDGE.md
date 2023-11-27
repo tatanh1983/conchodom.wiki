@@ -1,0 +1,3 @@
+ The MCP3564R by Microchip is a low-noise 24-bit Delta-Sigma Analog-to-Digital Converter (ADC), with eight single-ended or four differential input channels and a programmable data rate of up to 153.6 kSPS. It offers integrated features such as internal Vref, oscillator, temperature sensor and burnout sensor detection, in order to reduce system component count and total solution cost.
+
+[http://prsync.com/user/491599/](http://prsync.com/user/491599/)
