@@ -1,0 +1,3 @@
+ AEU helps equip engineers with the knowledge to identify opportunities and best support their customers. The intimate week also facilitates a connection between peers, leading to greater trust and performance on the job.
+
+[https://panhandle.newschannelnebraska.com/story/49388081/future-electronics-hosts-advanced-engineering-university-in-singapore](https://panhandle.newschannelnebraska.com/story/49388081/future-electronics-hosts-advanced-engineering-university-in-singapore)
