@@ -1,0 +1,3 @@
+ Future Electronics has hosted numerous editions of AEU, but this is the first time the event has been hosted in Singapore. Participants enjoyed ample opportunities for face-to-face discussions with suppliers and customers, and the ability to discuss project and technology needs and trends. 
+
+[https://kalkinemedia.com/news/world-news/future-electronics-hosts-advanced-engineering-university-in-singapore](https://kalkinemedia.com/news/world-news/future-electronics-hosts-advanced-engineering-university-in-singapore)
