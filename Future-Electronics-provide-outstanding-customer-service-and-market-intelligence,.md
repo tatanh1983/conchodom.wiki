@@ -1,0 +1,3 @@
+The topics presented at the event were designed to allow sales leaders to learn from and share with their colleagues from the United States, Canada, and Latin America. At the conference, attendees also learned best practices and dove deep into key industry topics, all focused on Delighting the Customer.
+
+https://www.wdtn.com/business/press-releases/ein-presswire/646863222/future-electronics-hosts-conference-for-sales-leaders-across-americas-region/
