@@ -1,0 +1,3 @@
+The Electronic Distribution Show, also called the EDS Leadership Summit, occurs annually in Las Vegas. This year, EDS was hosted at the Mirage Hotel from May 16 to 19, 2023 and industry leaders from across the globe were present. At the Awards Ceremony, Future Electronics was presented with the Americas Distributor of the Year Award for 2022 by Nexperia.
+
+https://express-press-release.net/news/2023/08/16/1445179
