@@ -1,0 +1,3 @@
+Founded in 1968, Future Electronics believes its 5500 employees are its greatest asset, with 170 offices in 45 countries. Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers. 
+
+https://www.forpressrelease.com/forpressrelease/620028/9/future-electronics-presents-exclusive-artificial-intelligence-embedded-security-seminar
