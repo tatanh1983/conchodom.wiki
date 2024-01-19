@@ -1,0 +1,3 @@
+Nexperia serves a global customer base, shipping more than 100 billion products annually. These products are recognized as benchmarks in efficiency – in process, size, power and performance. Nexperia's commitment to innovation, efficiency and stringent industry requirements is evident in its extensive IP portfolio, its expanding product range and its certification to IATF 16949, ISO 9001, ISO 14001 and ISO 45001 standards.
+
+https://www.itnewsonline.com/PR.com/Future-Electronics-Wins-the-2022-Americas-Distributor-of-the-Year-Award-from-Nexperia/26551
