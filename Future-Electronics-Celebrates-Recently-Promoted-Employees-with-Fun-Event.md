@@ -1,0 +1,3 @@
+The event featured a fun FUTURE People Magazine photo frame for each promoted employee to celebrate their promotion. Games were played (with prizes for the top three winners!), followed by a delicious buffet lunch. The event was open to all promoted employees, Head of Depts, Vice Presidents, and Managing Directors.
+
+https://www.crunchbase.com/organization/future-electronics/signals_and_news/timeline
