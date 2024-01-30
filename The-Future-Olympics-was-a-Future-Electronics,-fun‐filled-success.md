@@ -1,0 +1,3 @@
+The Future Olympics was a fun-filled success that brought the teams together through light-hearted competition and laughter. All activities were aimed at being inclusive, fun, and collaborative for participants and highlighted how working together brings stronger, higher and faster results.
+
+https://pressnews.biz/@futureelec/future-electronics-hosts-the-future-olympics-team-building-event-29ssdy9ctuw0
