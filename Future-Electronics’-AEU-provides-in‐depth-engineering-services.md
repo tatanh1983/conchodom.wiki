@@ -1,0 +1,3 @@
+The sessions covered growing applications such as automotive, motor control, green energy, intelligent manufacturing, sensors, and solid-state lighting. Future engineers fully communicated with suppliers at Supplier Fair event and effectively enhanced the partnership.
+
+https://energy.einnews.com/amp/pr_news/666469829/future-electronics-hosts-advanced-engineering-university-gear-up-for-growth-in-shanghai
