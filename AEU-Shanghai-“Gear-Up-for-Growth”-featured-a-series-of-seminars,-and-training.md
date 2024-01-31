@@ -1,0 +1,3 @@
+AEU Shanghai began on October 16, 2023. “Gear Up for Growth” featured a series of keynote speeches, seminars, and hands-on training sessions while bringing world-renowned semiconductor suppliers and their latest product lines together with Future Electronics engineers
+
+https://it.einnews.com/amp/pr_news/666469829/future-electronics-hosts-advanced-engineering-university-gear-up-for-growth-in-shanghai
