@@ -1,0 +1,3 @@
+As the global market for electronics manufacturing grows more competitive, Future Electronics is committed to strengthening their capabilities in demand creation. This edition of AEU, entitled “Gear Up for Growth” featured a comprehensive training program centred around demand creation.
+
+https://fox8.com/business/press-releases/ein-presswire/666469829/future-electronics-hosts-advanced-engineering-university-gear-up-for-growth-in-shanghai/
