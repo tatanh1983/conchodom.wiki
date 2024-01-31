@@ -1,0 +1,3 @@
+On November 8th, 2023, the annual Technology Expo event will take place. Supplier attendees will have interactive booths showcasing their latest products and application technologies, allowing the engineers to interact with a wide range of experts and in turn bring these technologies to the hands of customers. 
+
+https://menafn.com/1107364859/Future-Electronics-To-Host-Advanced-Engineering-University-2023-In-Montreal
