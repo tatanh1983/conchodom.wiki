@@ -1,0 +1,3 @@
+Each day AEU will consist of hands-on training, including classes from 35 supplier partners showcasing their latest products. Each course timeslot will have three options so attendees can attend the training most relevant to their role and home market.
+
+https://markets.financialcontent.com/wral/article/247pressrelease-2023-11-3-future-electronics-to-host-advanced-engineering-university-2023-in-montreal
