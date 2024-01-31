@@ -1,0 +1,3 @@
+The event lasted five days as over 130 exceptional Future Electronics China engineers (from 22 cities in China!) gathered at AEU to network with one another as well as distinguished suppliers and partners, participate in technology innovation learning activities, and bring advanced semiconductor technologies and solutions into Demand Creation to serve and delight Future Electronics customers.
+
+https://www.owler.com/reports/future-electronics/press-release--future-electronics---future-electro/1699423921164
