@@ -1,0 +1,3 @@
+FIRST, For Inspiration and Recognition of Science and Technology, is the world’s leading youth-serving nonprofit advancing STEM education. The organization aims to inspire young people to be science and technology innovators while equipping them with life skills such as self-confidence, communication, and leadership.
+
+https://cw39.com/business/press-releases/ein-presswire/666468191/future-electronics-makes-generous-donation-to-youth-in-stem-organization-first/
