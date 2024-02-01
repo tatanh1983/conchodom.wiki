@@ -1,0 +1,3 @@
+FIRST was founded by Dean Kamen, a prolific inventor, entrepreneur, and tireless advocate for science and technology. His passion and determination to help young people discover the excitement and rewards of science and technology are the cornerstones of FIRST. For over 30 years, Mr. Kamen has resolutely led the growth of FIRST to where it is now universally recognized as the leading, not-for-profit STEM engagement program for kids worldwide.
+
+https://hype.news/future-electronics/future-electronics-makes-generous-donation-to-youth-in-stem-organization-first-hq0qcjc1
