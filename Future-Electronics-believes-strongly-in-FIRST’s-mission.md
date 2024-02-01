@@ -1,0 +1,3 @@
+The organization will use the donation to fund programs worldwide including FIRST Lego League, FIRST Tech Challenge, and FIRST Robotics Competition. As a company deeply passionate about innovation, Future Electronics believes strongly in FIRST’s mission. Future Electronics is delighted to contribute to such a wonderful organization.
+
+https://menafn.com/1107384843/Future-Electronics-Makes-Generous-Donation-To-Youth-In-STEM-Organization-FIRST
