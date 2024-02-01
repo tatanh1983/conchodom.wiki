@@ -1,0 +1,3 @@
+In November 2023, Future Electronics will host its premier training and conference event, Advanced Engineering University. Over 35 supplier partners will participate in helping prepare Future Electronics employees for customer and industry demands. In lieu of gifts to these suppliers.
+
+https://www.24-7pressrelease.com/press-release/505788/future-electronics-makes-generous-donation-to-youth-in-stem-organization-first
