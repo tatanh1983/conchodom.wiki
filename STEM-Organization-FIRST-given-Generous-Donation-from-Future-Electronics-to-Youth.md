@@ -1,0 +1,3 @@
+FIRST is on a global mission with teams in 110 countries and over 679,000 students participating in the 2019-2020 season. The mission of FIRST is to inspire young people (ages 4-18) to be science and technology leaders and innovators, by engaging them in exciting mentor-based research and robotics programs that build science, engineering, and technology skills while equipping them with the confidence to be leaders in their schools and communities.
+
+https://energy.einnews.com/amp/pr_news/666468191/future-electronics-makes-generous-donation-to-youth-in-stem-organization-first
