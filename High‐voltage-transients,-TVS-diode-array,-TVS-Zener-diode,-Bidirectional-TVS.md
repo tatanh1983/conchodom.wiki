@@ -1,3 +1,3 @@
-SM6T Series 600 W 36 V Bi Directional Transient Voltage Suppressor - DO-214AA
+USBLC6 Series 4 Line 6 V Uni / Bi-Directional ESD Protection - SOT-23-6
 
-[https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/sm6t36cay-stmicroelectronics-6152925](https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/sm6t36cay-stmicroelectronics-6152925)
+https://www.futureelectronics.com/p/electromechanical--circuit-protection--esd-protection/usblc6-2sc6-stmicroelectronics-5742044
