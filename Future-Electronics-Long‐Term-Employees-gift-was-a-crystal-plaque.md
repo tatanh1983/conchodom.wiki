@@ -1,0 +1,3 @@
+At the event, each employee was presented with a crystal plaque denoting their years of service, as well as a certificate. A fun game was held called “hum the song” where employees who guessed the song correctly won gift vouchers. This was a great opportunity for colleagues to laugh and have fun together while toasting their achievements.
+
+https://menafn.com/1107620256/Future-Electronics-Hosted-A-Special-Event-In-Recognition-Of-Long-Term-Employees-Service-Anniversaries
