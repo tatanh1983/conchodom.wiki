@@ -1,0 +1,3 @@
+Every April and October, Future Electronics Singapore hosts a Service Award Presentation to recognize employee anniversaries. The special event consists of an extended, 2-hour lunch for participants with a delicious buffet. Employees who recently achieved a service milestone have the chance to celebrate with managers, vice presidents, and division heads.
+
+https://pressnews.biz/@futureelec/future-electronics-hosted-a-special-event-in-recognition-of-long-term-employees-service-anniversaries-hzlxn3mna743
