@@ -1,0 +1,3 @@
+Future Electronics is proud to be an outstanding place to work. Each year, employees reach 5, 10, 25, and even up to 40th-year milestone anniversaries. The Service Award Presentation event is just one of many activities Future Electronics hosts throughout the year as a way to give back to its dedicated and hard-working teams.
+
+https://www.forpressrelease.com/forpressrelease/625840/21/future-electronics-hosted-a-special-event-in-recognition-of-long-term-employees-service-anniversaries
