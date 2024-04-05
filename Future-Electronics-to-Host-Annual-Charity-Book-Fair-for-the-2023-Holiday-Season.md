@@ -1,0 +1,3 @@
+The Holiday Book Fair is a beloved tradition at Future Electronics' Montreal office. From the 4th to the 7th of December, collection for the annual Future Electronics Book Fair is underway. Employees can bring used books and magazines to the HR department, who will organize and prepare the selection.
+
+https://hype.news/future-electronics/future-electronics-recognized-deborah-brander-for-25-years-of-service-rivc2ler
