@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, recently celebrated Halloween with their Montreal teams. Future Electronics invited all Montreal employees to embrace their creativity (and perhaps their spooky side!) and wear their best workplace-appropriate costumes to work.
+
+https://www.prnewsdistribution.co.uk/https:prnewsdistribution.co.ukFuture-Electronics-Celebrates-Halloween-2023-with-Costumes-and-Candy
