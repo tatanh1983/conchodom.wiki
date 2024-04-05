@@ -1,0 +1,3 @@
+The highly recognized program, created by Queen University in collaboration with TELUS Health, was launched at Future Electronics at the beginning of the summer of 2023. Queens University describes the program as a “focus on fostering leadership practices and competencies that support the development of a mentally healthy workplace. It equips leaders to effectively respond to and manage mental health challenges in the workplace. ​
+
+http://exactrelease.com/forty-four-future-electronics--link-1162137.html
