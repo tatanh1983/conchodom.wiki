@@ -1,0 +1,3 @@
+Future Electronics, a global leader in electronic components distribution, is excited to announce the launch of the fourth season of its renowned video podcast series, The Current. Dedicated to exploring the forefront of application technology, The Current features industry-leading engineers who deliver insightful discussions on the newest, fastest-growing, and most exciting technologies within the embedded semiconductor industry.
+
+https://www.freepressreleasedb.com/username/futureelec/
