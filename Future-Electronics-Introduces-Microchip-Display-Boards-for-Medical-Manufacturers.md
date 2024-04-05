@@ -1,0 +1,3 @@
+Future Electronics and Microchip are experienced partners that can help meet design requirements smoothly and safely by helping medical manufacturers design and implement clinical, wearable and life-critical devices. In addition to the extensive selection of products, our engineer, software and support specialists can equip you with the tools you need to get the job done.
+
+https://www.zoominfo.com/c/future-electronics/48205265
