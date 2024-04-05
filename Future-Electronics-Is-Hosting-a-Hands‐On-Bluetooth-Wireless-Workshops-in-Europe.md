@@ -1,0 +1,3 @@
+Future Electronics has planned up to 20 workshops across Europe, with the first seminar taking place on February 21st, 2024 in San Sebastian, Spain. The hands-on workshop will last a full day and will be moderated by Future’s Advanced Engineers who are industry specialists in connectivity.
+
+https://freepressreleasedb.com/pr/Future-Electronics-Is-Hosting-a-Series-of-Hands-On-Bluetooth-Wireless-Workshops-in-Europe-PR327447/
