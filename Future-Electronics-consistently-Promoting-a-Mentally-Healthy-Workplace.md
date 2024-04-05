@@ -1,0 +1,3 @@
+The certificate consists of three modules: Promoting a Mentally Healthy Workplace, Factors that Influence Mental Health and the Leaders’ Role in Early Intervention, and The Leader’s Role in Recovery and Return to Work. Each module includes in-class lessons, eLearning, and a final exam.
+
+https://journalofcyberpolicy.com/forty-four-future-electronics-leaders-complete-queens-university-workplace-mental-health-leadership-certificate/
