@@ -1,0 +1,3 @@
+As of November 2023, 44 Future Electronics’ managers and executives have completed the certificate. These leaders are now qualified to join the Future Wellness Ambassador team, whose goal is to advance Future Electronics’ commitment to addressing and improving the wellness and mental health of employees.
+
+https://kalkinemedia.com/news/world-news/forty-four-future-electronics-leaders-complete-queens-university-workplace-mental-health-leadership-certificate
