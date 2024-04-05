@@ -1,0 +1,3 @@
+The Mooncake Festival, also referred to as the Moon Festival or the Mid-Autumn Festival is an annual Chinese festival celebrated in many parts of the world, including Singapore. One of the traditions surrounding the Festival is to gift mooncakes to colleagues, friends, and loved ones as a symbol of good luck to come.
+
+https://www.prnewsdistribution.co.uk/https:prnewsdistribution.co.ukFuture-Electronics-Gifted-Mooncakes-to-Employees-for-the-Mid-Autumn-Festival-2023
