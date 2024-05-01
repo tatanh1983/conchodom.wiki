@@ -1,3 +1,3 @@
-SMCJ Series 30 V 1500 W SMT BI-directional Transient Voltage Suppressor
+SMDA05 Series 4 Channel 5 V 10 Vcl 550 pF Unidirectional TVS Array - SOIC-8
 
-[https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/smcj30ca-13-f-diodes-incorporated-8146698](https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/smcj30ca-13-f-diodes-incorporated-8146698)
+https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/smda05-lf-t7-protek-devices-3683539
