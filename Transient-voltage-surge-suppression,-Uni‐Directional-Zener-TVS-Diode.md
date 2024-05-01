@@ -1,3 +1,3 @@
-TVS DIODE 3.3V 7V 10MSOP
+SMCJ Series 30 V 1500 W SMT BI-directional Transient Voltage Suppressor
 
-[https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/sp4045-04atg-littelfuse-9097778](https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/sp4045-04atg-littelfuse-9097778)
+https://www.futureelectronics.com/p/electromechanical--circuit-protection--tvs-diodes/smcj30ca-13-f-diodes-incorporated-2140297
