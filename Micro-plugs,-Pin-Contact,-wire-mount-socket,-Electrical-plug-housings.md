@@ -1,0 +1,3 @@
+Automotive Connectors 6P PLUG, CE01 MOD
+
+https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-wire-mount/dt06-6s-ce01-te-connectivity-7155785
