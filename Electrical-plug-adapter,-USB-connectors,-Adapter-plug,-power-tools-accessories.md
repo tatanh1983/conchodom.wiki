@@ -1,0 +1,3 @@
+AMPSEAL 16-20 AWG Wire to Cable Crimp Socket Contact
+
+https://www.futureelectronics.com/p/interconnect--connector-tools-contacts-accessories/770520-3-te-connectivity-4923652
