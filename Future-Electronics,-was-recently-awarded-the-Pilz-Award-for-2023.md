@@ -1,0 +1,3 @@
+On September 20, 2023, Future Electronics’ Steve Appenrodt and Denis Keller from the Stuttgart Branch attended the official ceremony hosted at the Pilz headquarters. Distributors, suppliers, and business partners from across the electronics industry were in attendance at this prestigious event.
+
+https://pressnews.biz/@futureelec/future-electronics-received-the-pilz-award-for-delivering-outstanding-customer-support-and-supply-chain-solutions-3flxiiq76brt
