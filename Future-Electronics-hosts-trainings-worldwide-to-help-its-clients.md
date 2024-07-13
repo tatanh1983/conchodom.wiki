@@ -1,0 +1,3 @@
+The seminar was moderated by Can Pollok, Branch Manager at the Dortmund office. Presentations were made by executives from top companies in the industry such as Onsemi, Littelfuse, Nexperia, and Vishay. The presentations centred around lead-time development, component pricing, supplier investments, and market development.
+
+https://menafn.com/1107871838/Future-Electronics-Hosted-A-Market-Intelligence-Seminar-In-Dortmund-Germany
