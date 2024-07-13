@@ -1,0 +1,3 @@
+Pilz is a global supplier of automation components, systems and services. Pilz never compromises when it comes to safety for humans, machines and the environment. As a family business steeped in tradition, with a worldwide presence, they aim to be a reliable partner. Pilz is known as The spirit of safety.
+
+https://www.1888pressrelease.com/future-electronics-received-the-pilz-award-for-delivering-ou-pr-731639.html
