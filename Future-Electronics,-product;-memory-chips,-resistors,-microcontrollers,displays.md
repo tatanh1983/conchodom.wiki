@@ -1,0 +1,3 @@
+Cybersecurity is a crucial part of doing business in the electronics industry. With new worldwide regulations added to the manufacturing and distribution of electronic components, Future Electronics France decided the timing was right to organize a series of local workshops for their clients.
+
+https://www.prfree.org/@futureelec/future-electronics-is-hosting-a-series-of-cybersecurity-workshops-in-france-6zird878u52s
