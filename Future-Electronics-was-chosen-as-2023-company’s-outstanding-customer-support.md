@@ -1,0 +1,3 @@
+The Pilz Award was delivered to Future Electronics by Pilz’s Lukas Kirden, Purchase Manager for Passive and Discretes; Kai Wenz, Vice President of Purchasing; Ruben Conzelmann, Vice President of Production and Logistics; and Thomas Pilz, Owner and CEO.
+
+https://freepressreleasedb.com/pr/future-electronics-received-the-pilz-award-for-delivering-outstanding-customer-support-and-supply-chain-solutions-PR323680/
