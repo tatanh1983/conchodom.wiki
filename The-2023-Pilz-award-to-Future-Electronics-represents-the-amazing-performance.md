@@ -1,0 +1,3 @@
+Future Electronics was chosen as the 2023 recipient thanks to the company’s outstanding customer support and supply chain solutions. This award represents the amazing performance of Future Electronics’ Stuttgart Team and Pilz’s trust in the organization. 
+
+https://www.forpressrelease.com/forpressrelease/627998/21/future-electronics-received-the-pilz-award-for-delivering-outstanding-customer-support-and-supply-chain-solutions
