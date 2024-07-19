@@ -1,0 +1,3 @@
+This exciting series of events is geared towards the Engineers and Systems architects of Future Electronics’ customers. As such, the seminars will be held in multiple regions across Europe. Future Electronics’ goal is for customers to feel confident when designing their next board using the STM32WBA family of MCUs.
+
+https://www.1888pressrelease.com/future-electronics-is-hosting-a-series-of-hands-on-bluetooth-pr-733048.html
