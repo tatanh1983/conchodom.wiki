@@ -1,0 +1,3 @@
+The focus of each Tech Day is always evolving to match what is currently growing and trending in the electronics industry. Hosting these seminars around the world allows participants to meet with local counterparts and solve challenges through innovative solutions.
+
+https://www.forpressrelease.com/forpressrelease/630155/21/future-electronics-to-host-tech-day-driving-innovation-in-automotive-electronics-in-wuhan-china
