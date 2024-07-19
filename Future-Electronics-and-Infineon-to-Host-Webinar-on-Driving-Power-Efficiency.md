@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, is excited to announce a technical webinar in collaboration with Infineon Technologies.
+
+[https://www.freepressreleasedb.com/pr/Future-Electronics-and-Infineon-Technologies-to-Host-Webinar-on-Driving-Power-Efficiency-PR335358/](https://www.freepressreleasedb.com/pr/Future-Electronics-and-Infineon-Technologies-to-Host-Webinar-on-Driving-Power-Efficiency-PR335358/)
