@@ -1,0 +1,3 @@
+International Women’s Day is a day to celebrate women’s achievements and act as a call to action for accelerating women’s equality. Prior to March 8th, 2024, Future Electronics surveyed all female employees in the Montreal office, inviting them to share their thoughts. The inspiring results were shared on March 8th, 2024.
+
+https://www.knowasiak.com/post/1680_future-electronics-celebrated-international-women-s-day-future-electronics-a-lea.html
