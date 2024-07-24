@@ -1,0 +1,3 @@
+PCIM Europe afford stage for Future Electronics to present latest its innovation. Founded in 1968, Future Electronics believes its 5,100 employees are its greatest asset, with a presence in 48 countries and regions. Future Electronics is globally integrated, with a unified IT infrastructure that delivers real-time inventory availability and access to customers.
+
+https://menafn.com/1108097220/Future-Electronics-Celebrates-Successful-Embedded-World-2024-In-Nuremberg-Germany
