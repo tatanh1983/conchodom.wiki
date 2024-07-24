@@ -1,0 +1,3 @@
+MobileKnowledge provides consultancy, design and development services for HW systems, embedded FW, mobile phone applications and secure cloud solutions, leveraging on smart, connected and secure technologies. Supporting customers on a worldwide basis, MobileKnowledge is leading the UWB engineering development tools market, with more than 800 development kits sold to 450 customers in 40 different countries worldwide since 2020.
+
+http://prsync.com/future-electronics-/future-electronics-signs-new-global-partnership-agreement-with-mobileknowledge-4095569/
