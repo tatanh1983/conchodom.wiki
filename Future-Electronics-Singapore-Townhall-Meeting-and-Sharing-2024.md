@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, recently conducted a Townhall 2024 meeting and sharing at the Singapore Regional Office with the Singapore employees. The Townhall meeting is an occasion for the employees to learn more about the company direction and goals for the upcoming year. 
+
+https://prfree.org/@futureelec/future-electronics-singapore-townhall-meeting-and-sharing-2024-vqbmxmy390cw
