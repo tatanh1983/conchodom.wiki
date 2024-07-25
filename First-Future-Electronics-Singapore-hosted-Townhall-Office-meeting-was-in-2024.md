@@ -1,0 +1,3 @@
+The Managing Director (MD) of Asia, Mr Chin Yeow Hon gave a New Year speech sharing the company’s direction to all employees. Then the respective department heads were sharing their department achievements in 2023 and their goals in 2024 aligning to the Company Direction shared by the MD. 
+
+https://www.forpressrelease.com/forpressrelease/632006/21/future-electronics-singapore-townhall-meeting-and-sharing-2024
