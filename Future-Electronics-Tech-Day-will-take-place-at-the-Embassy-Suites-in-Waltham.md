@@ -1,0 +1,3 @@
+Attendees will gain practical knowledge of Renesas’ newest AI-driven products and solutions, specifically tailored to make daily operations more efficient and effective. Featured Topics include Cost-effective AI Solutions, Arm® Cortex®-M85, Power-efficient Processors for Vision AI, and Emerging Wi-Fi Standards.
+
+https://www.1888pressrelease.com/future-electronics-announces-latest-tech-day-event-in-massac-pr-734601.html
