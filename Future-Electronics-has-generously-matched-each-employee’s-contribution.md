@@ -1,0 +1,3 @@
+By pooling together these individual contributions, Future Electronics is making a meaningful impact with a variety of initiatives implemented this past year such as replacing single-use plastics, introducing communal garbage bins, and using biodegradable packing materials.
+
+https://www.forpressrelease.com/forpressrelease/632433/21/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2024
