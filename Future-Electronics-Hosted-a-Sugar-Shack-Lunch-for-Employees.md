@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, recently hosted a Sugar Shack-themed employee appreciation lunch. Spring in Quebec is Maple Syrup season, and the harvest comes with numerous historic traditions. The iconic “Sugar Shack” is a traditional brunch menu served at maple farms across the province.
+
+https://prfree.org/@futureelec/future-electronics-hosted-a-sugar-shack-lunch-for-employees-4ig0zjg1le55
