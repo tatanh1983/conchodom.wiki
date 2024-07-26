@@ -1,0 +1,3 @@
+As part of Future Electronics' commitment to reducing its environmental footprint, all employees living within 5 km of the corporate location are encouraged to bike or rollerblade to work every Friday, from July 5th to October 25th. Those that participate are entitled to a complimentary breakfast at the corporate cafeteria.
+
+https://hype.news/future-electronics/future-electronics-reintroduces-the-2024-bike-to-work-initiative-yl7ujd3w
