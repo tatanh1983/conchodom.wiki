@@ -1,0 +1,3 @@
+The company’s environmentally conscious employees have diligently collected donations for one week to honor Earth Day on April 22. Future Electronics has generously matched each employee’s contribution on a 1:1 basis. These funds have been directed to One Tree Planted, a non-profit organization dedicated to global reforestation efforts. Specifically, the focus is on reforesting areas in Quebec.
+
+https://prfree.org/@futureelec/future-electronics-contributes-to-reforestation-efforts-in-quebec-for-earth-day-2024-rylb2gbm25a0
