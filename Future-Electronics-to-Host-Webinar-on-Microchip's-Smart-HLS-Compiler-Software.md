@@ -1,0 +1,3 @@
+ Future Electronics, a leading global distributor of electronic components, is pleased to announce a webinar on accelerating designs with Microchip's SmartHLS compiler software. scheduled for July 4, 2024. This webinar will provide valuable insights into how Microchip's SmartHLS compiler software can significantly enhance field programmable gate array (FPGA) design processes.
+
+https://prsafe.com/release/16410
