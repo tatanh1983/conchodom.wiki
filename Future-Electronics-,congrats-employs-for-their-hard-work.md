@@ -1,0 +1,3 @@
+With over 5,000 employees around the world, Future Electronics continues to be an excellent employer in addition to a global leader in electronics distribution. Lisa Ann Batzler's 25-year milestone is a celebration of her achievements as well as a reflection of Future Electronics' commitment to fostering long-term career success for all its employees
+
+http://prsync.com/future-electronics-/future-electronics-celebrated-the-th-milestone-service-anniversary-of-lutz-guenther-4116283/
