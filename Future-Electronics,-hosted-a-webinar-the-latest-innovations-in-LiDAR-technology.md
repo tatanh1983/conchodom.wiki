@@ -1,0 +1,3 @@
+The one-hour webinar brought together sensing experts from Future Electronics, onsemi, and OSRAM to discuss the diverse applications of LiDAR technology in modern industrial sectors. Participants gained insights into the role of LiDAR in robotics, automated guided vehicles, range finders, pulsed LiDAR laser applications,
+
+https://www.forpressrelease.com/forpressrelease/634004/21/future-electronics-webinar-explores-new-industrial-applications-for-lidar-technology
