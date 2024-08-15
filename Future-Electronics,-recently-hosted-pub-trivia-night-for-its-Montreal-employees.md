@@ -1,0 +1,3 @@
+“Future Pub Trivia Night” was held on March 27th, after hours in the corporate dining room. Future Electronics’ employees were made aware of the event in advance and had the opportunity to build teams of six to compete and win the Trivia game. The event was heavily attended with a strong turnout of over 180 participants.
+
+https://pressnews.biz/@futureelec/future-electronics-hosted-future-pub-trivia-night-for-montreal-employees-r1w5hzgpqk3g
