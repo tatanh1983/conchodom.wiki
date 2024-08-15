@@ -1,0 +1,3 @@
+Future Electronics will be represented by a team of over 25 marketing professionals, where they will engage in meetings with key manufacturers, local representatives, and customers. With a packed agenda spanning four days, the team aims to strategize and establish goals for the company.
+
+https://www.forpressrelease.com/forpressrelease/633559/21/future-electronics-to-attend-the-2024-eds-leadership-summit
