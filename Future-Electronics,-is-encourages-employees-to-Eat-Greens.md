@@ -1,0 +1,3 @@
+EDS is a unique event that combines multiple dimensions, serving as both an appointment-centered meeting place and a marketplace were conversation and conference lead to commerce. Attendees can explore industry trends, participate in formal and informal learning sessions, and connect with industry peers and experts.
+
+https://www.1888pressrelease.com/future-electronics-to-attend-the-2024-eds-leadership-summit-pr-735520.html
