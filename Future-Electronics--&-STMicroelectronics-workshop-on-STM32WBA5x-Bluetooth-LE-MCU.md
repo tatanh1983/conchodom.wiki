@@ -1,0 +1,3 @@
+Through interactive discussions, attendees learned about embedding security features to comply with CE RED certification and EN 18031 regulations. They also delved into creating tailored Bluetooth LE devices with custom GATT profiles for precise wireless solutions control.
+
+https://www.forpressrelease.com/forpressrelease/634105/21/future-electronics-and-stmicroelectronics-continue-successful-seminar-series-on-the-stm32wba5x
