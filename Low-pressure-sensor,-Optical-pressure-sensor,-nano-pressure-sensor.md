@@ -1,0 +1,1 @@
+BMP388 Series 125 kPa 3.6 V Digital Barometric Pressure Sensorhttps://www.futureelectronics.com/p/semiconductors--analog--sensors--pressure/bmp388-bosch-sensortec-1097861
