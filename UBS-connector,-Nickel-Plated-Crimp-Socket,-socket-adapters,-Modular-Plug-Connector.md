@@ -1,4 +1,3 @@
-1062-16-0122
-14 - 18 AWG Size 16 Nickel Plated Crimp Socket
+DT Series Contact Size 16 2 Way Gray Plug
 
-[https://www.futureelectronics.com/p/interconnect--connector-tools-contacts-accessories/1062-16-0122-te-connectivity-5076059](https://www.futureelectronics.com/p/interconnect--connector-tools-contacts-accessories/1062-16-0122-te-connectivity-5076059)
+https://www.futureelectronics.com/p/interconnect--connector-tools-contacts-accessories/dt06-2s-c015-te-connectivity-6076068
