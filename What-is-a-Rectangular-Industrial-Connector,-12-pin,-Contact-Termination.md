@@ -1,3 +1,3 @@
-DT Series 4 Position Dual Row Female Socket Free Hanging Plug Housing
+PLG 12P GRY N SEAL RET ENH KEY A
 
-[https://www.futureelectronics.com/p/interconnect--rectangular-connectors/dt06-4s-te-connectivity-9076067](https://www.futureelectronics.com/p/interconnect--rectangular-connectors/dt06-4s-te-connectivity-9076067)
+https://www.futureelectronics.com/p/interconnect--automotive-connectors/dt06-12sa-p012-te-connectivity-6076067
