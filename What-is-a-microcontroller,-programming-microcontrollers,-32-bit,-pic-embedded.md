@@ -1,3 +1,3 @@
-LPC13xx Series 32 kB Flash 8 kB RAM SMT 32-Bit-Microcontroller - HVQFN-33
+STM32F Series 2 MB Flash 256 KB RAM 100 MHz 32-Bit Microcontroller - LQFP-144
 
-https://www.futureelectronics.com/p/semiconductors--microcontrollers--32-bit/mimxrt1062dvl6b-nxp-2134022
+https://www.futureelectronics.com/p/semiconductors--microcontrollers--32-bit/stm32f429zit6tr-stmicroelectronics-8101935
