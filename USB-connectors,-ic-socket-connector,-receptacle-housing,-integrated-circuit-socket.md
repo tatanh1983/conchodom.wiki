@@ -1,3 +1,3 @@
-XA Series 4 Circuits 7.5 x 15 mm Surface Mount Shrouded Header
+AMPSEAL 14 Position 4 mm Pitch Triple Row Wire to Board Right Angle Header
 
-[https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/bm04b-xass-tf-lf-sn-jst-1960004](https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/bm04b-xass-tf-lf-sn-jst-1960004)
+https://www.futureelectronics.com/p/interconnect--pin-and-socket-connectors--header-plug-board-mount/1-776267-1-te-connectivity-2030723
