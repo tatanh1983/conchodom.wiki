@@ -1,3 +1,3 @@
-100 - 277Vac, 55W, 100 - 1800mA, 18-54V, [0-10V], IP66 LED Driver
+100 - 277Vac, 29.4W, 700mA, 24-42V, [0-10V, TRI...], IP20 LED Driver
 
-https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/xi055c180v054bsj1-signify-north-america-1084261
+https://www.futureelectronics.com/p/semiconductors--Led-lighting-components--led-driver-modules-rev--constant-current-acdc-led-drivers/esm030w-0700-42-erp-power-1122150
