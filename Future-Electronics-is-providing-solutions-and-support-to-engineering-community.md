@@ -1,0 +1,3 @@
+Future Electronics' industry experts will demonstrate the intelligent peripherals and on-chip accelerators of the MCX N, showing how the MCX A can revolutionize various applications with its scalability and energy efficiency. 
+
+[https://express-press-release.net/news/2024/09/30/1626335](https://detroit.newsnetmedia.com/story/51399917/future-electronics-and-nxp-to-host-seminar-on-latest-mcx-microcontrollers)
