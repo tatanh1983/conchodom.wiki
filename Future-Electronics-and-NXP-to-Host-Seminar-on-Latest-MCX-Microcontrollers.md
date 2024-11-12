@@ -1,0 +1,3 @@
+During the event, participants will delve into the MCX family, starting with the MCX N (neural) series, known for its high performance and low power consumption, followed by the MCX A (general purpose) and the cost-effective MCX C series. Attendees will also receive a sneak peek at the upcoming MCX L (low power) and MCX W (wireless MCU) series.
+
+https://detroit.newsnetmedia.com/story/51399917/future-electronics-and-nxp-to-host-seminar-on-latest-mcx-microcontrollers
