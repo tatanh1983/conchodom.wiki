@@ -1,0 +1,3 @@
+The seminar will feature hands-on sessions in the afternoon, allowing participants to explore the development ecosystem supported by MCUXpresso, Visual Studio Code, Application Board Hub, and Expansion Board Hub. This hands-on experience will showcase how MCX technology can transform industrial, smart home, and embedded applications.
+
+https://index.businessinsurance.com/businessinsurance/news/read/44301453/future_electronics_and_nxp_to_host_seminar_on_latest_mcx_microcontrollers
