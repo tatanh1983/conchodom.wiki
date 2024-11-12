@@ -1,0 +1,3 @@
+Future Electronics and NXP Semiconductors are thrilled to announce an exclusive seminar on September 24, 2024, to introduce the latest MCX microcontroller (MCU) family. This new, engineer-friendly MCX portfolio includes five advanced product series, all scalable through the MCUX presso development platform.
+
+http://prsync.com/future-electronics-/future-electronics-and-nxp-to-host-seminar-on-latest-mcx-microcontrollers-4274001/
