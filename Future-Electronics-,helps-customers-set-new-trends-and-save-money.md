@@ -1,0 +1,3 @@
+Future Electronics partners with Hirose to deliver high quality connector solutions across various industries, including automotive, consumer electronics, industrial, medical, telecommunications, and lighting. Hirose's advanced technologies and innovative products benefit greatly from the global reach and expertise provided by Future Electronics.
+
+https://freepressreleasedb.com/pr/hirose-gives-2023-distributor-of-the-year-award-to-future-electronics-PR338560/
