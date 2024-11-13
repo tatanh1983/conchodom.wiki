@@ -1,0 +1,3 @@
+This webinar, presented by representatives from Future Electronics and STMicroelectronics, will offer a deep dive into how the LSM6DSV16X IMU is revolutionizing robotics. Presenters will discuss important features of the IMU, like advanced sensor fusion, machine learning capabilities, in-sensor processing and the high-powered QVAR Function—which allows detection of human presence and motion through measuring electrostatic variation.
+
+https://freepressreleasedb.com/pr/future-electronics-to-host-webinar-on-ai-enhanced-inertial-measurement-units-imus-PR339179/
