@@ -1,0 +1,3 @@
+Future Electronics, a global leader in electronics distribution, is excited to announce a comprehensive seminar on driving power efficiency through wide band gap (WBG) technology. The event will take place on Tuesday, September 10, 2024, from 10:00 to 16:00 CET, in Hattersheim, Germany, conveniently located near the Frankfurt Airport.
+
+https://freepressreleasedb.com/pr/future-electronics-hosts-seminar-on-driving-power-efficiency-with-wide-band-gap-technology-PR339245/
