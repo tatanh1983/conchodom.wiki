@@ -1,3 +1,3 @@
-Future Electronics, a leading global distributor of electronic components, is hosting a series of workshops centred around the STM32WBA5x wireless Bluetooth LE MCU from STMicroelectronics.
+Future Electronics is set to host a webinar on September 5th, 2024, from 10:00 to 11:00 CET, showcasing the latest advancements in Inertial Measurement Units (IMUs) from STMicroelectronics. The event will spotlight the innovative STMicroelectronics LSM6DSV16X 6-Axis IMU, a cutting-edge technology that is driving significant advancements in the field of robotics.
 
-https://menafn.com/1107965737/Future-Electronics-Is-Hosting-A-Series-Of-Hands-On-Bluetooth-Wireless-Workshops-In-Europe
+https://news.salemnewsheadlines.com/story/688484/future-electronics-to-host-webinar-on-aienhanced-inertial-measurement-units-imus.html
