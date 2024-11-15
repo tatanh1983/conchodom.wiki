@@ -1,2 +1,3 @@
-PIC16 Series 192 B RAM 4 K x 14 Bit EPROM 8-Bit CMOS Microcontroller - SPDIP-28
-https://www.futureelectronics.com/p/semiconductors--microcontrollers--8-bit/pic16c73b-04-sp-microchip-1274299
+STM32G Series 256 kB Flash 128 kB RAM 170 MHz 32-Bit Microcontroller - LQFP-128
+
+https://www.futureelectronics.com/p/semiconductors--microcontrollers--32-bit/stm32g474qct6-stmicroelectronics-8189028
