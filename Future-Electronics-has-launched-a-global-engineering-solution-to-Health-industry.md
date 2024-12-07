@@ -1,0 +1,3 @@
+Health technology empowers individuals on their journey to wellbeing by providing a powerful ally in technology. By providing solutions that improve conditions in the healthcare industry, devices that bring healthcare into consumers' homes, and wearable technology that can monitor important factors of a patient's condition in their day-to-day lives, health tech and digital health innovations are revolutionizing the way we approach healthcare. 
+
+https://fox5sandiego.com/business/press-releases/ein-presswire/746411178/future-electronics-announces-health-wellness-as-key-industry-focus/
