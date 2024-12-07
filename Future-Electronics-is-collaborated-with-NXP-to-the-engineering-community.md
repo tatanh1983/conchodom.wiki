@@ -1,0 +1,3 @@
+Attendees will learn from NXP and Future Electronics specialists on how these microcontrollers simplify design complexity, offering scalability and flexibility. With tools like the MCX FRDM ecosystem and MCUXpresso, participants will discover how to accelerate their prototyping and development processes, gaining firsthand knowledge through real-world applications. 
+
+https://www.openpr.com/news/3651414/future-electronics-and-nxp-to-host-seminar-on-latest-mcx#:~:text=Future%20Electronics%20and%20NXP%20Semiconductors,microcontroller%20families%2C%20designed%20for%20engineers
