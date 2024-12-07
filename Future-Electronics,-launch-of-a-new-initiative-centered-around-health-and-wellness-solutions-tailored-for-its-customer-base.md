@@ -1,0 +1,3 @@
+This transformation has resulted in a booming industry that is fertile ground for innovation and business opportunities. Sources forecast market growths from $371.4 billion in 2022 to $439.5 billion in 2023, with a compound annual growth rate (CAGR) of more than 18% for the healthcare technology market.
+
+https://ktla.com/business/press-releases/ein-presswire/746411178/future-electronics-announces-health-wellness-as-key-industry-focus/
