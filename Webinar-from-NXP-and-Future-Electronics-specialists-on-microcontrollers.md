@@ -1,3 +1,3 @@
 Future Electronics is committed to helping engineers unlock the potential of these microcontrollers, driving the future of design and innovation. Future Electronics is proud to collaborate with NXP to bring industry-leading insights and solutions to the engineering community.
 
-https://markets.financialcontent.com/stocks/article/getnews-2024-9-24-future-electronics-to-host-webinar-on-nxps-mcx-family
+https://freepressreleasedb.com/pr/future-electronics-to-host-webinar-on-nxps-mcx-family-PR340367/
