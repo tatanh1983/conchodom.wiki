@@ -1,0 +1,3 @@
+Advanced sensor technology is shaping the healthcare industry of today. And as advancements continue, we can expect the transformation to follow, taking us to a world where sensors are increasingly embedded into various aspects of daily life—from innovations in the wearables we know today, to clothing, home environments, and all types of personal devices. This will allow us our general approach to healthcare from reactive to proactive, preventing a crisis before it’s too late.  
+
+https://whnt.com/business/press-releases/ein-presswire/746411178/future-electronics-announces-health-wellness-as-key-industry-focus/
