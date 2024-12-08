@@ -1,0 +1,2 @@
+Future Electronics, a global leader in electronics distribution, will present an exclusive webinar on October 1st, 2024, offering an in-depth exploration of NXP's latest MCX microcontroller series. This event will provide expert insights into the MCX N (Neural); MCX A (Essential); MCX W (Wireless); MCX C (Entry-level) and the upcoming MCX L (Low-power) models, showcasing their potential to drive innovation across various industries.
+https://hype.news/future-electronics/future-electronics-to-host-webinar-on-nxps-mcx-family-oocfch1s
