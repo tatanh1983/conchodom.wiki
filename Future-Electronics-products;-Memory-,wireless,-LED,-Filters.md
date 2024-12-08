@@ -1,0 +1,3 @@
+Future Electronics are looking to help you find the missing pieces of the puzzle and enable you to design the next industry-defining innovation. We are your trusted partner for all electronic solutions in the Health and Wellness realm. This quarter, we are bringing cutting-edge devices, industry insight, and new opportunities to your business.
+
+https://www.kxan.com/business/press-releases/ein-presswire/746411178/future-electronics-announces-health-wellness-as-key-industry-focus/
