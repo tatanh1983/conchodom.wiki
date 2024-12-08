@@ -1,3 +1,3 @@
-Future Electronics, a global leading distributor of electronic components, is excited to launch a new Vision System Solutions hub, a comprehensive web resource for all things image sensors, camera modules and fully customized imaging solutions.
+Future Electronics is a trusted partner for customers seeking cutting-edge vision systems. For designs in automotive, industrial, medical, or consumer markets, the full new suite is designed to meet many specific requirements.
 
-https://world.einnews.com/pr_news/unitedstates/746418059/future-electronics-launches-new-vision-system-solutions-hub-offering-complete-imaging-component-ecosystem
+https://www.ktalnews.com/business/press-releases/ein-presswire/746418059/future-electronics-launches-new-vision-system-solutions-hub-offering-complete-imaging-component-ecosystem/
