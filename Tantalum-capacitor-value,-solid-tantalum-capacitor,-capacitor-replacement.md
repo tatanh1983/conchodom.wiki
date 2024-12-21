@@ -1,3 +1,3 @@
-TMCM Series 6.3 V 100 µF 1411 (3528 Metric) Solid Tantalum Chip Capacitor
+TPS Series 470 uF ±20 % 6.3V Surface Mount Low ESR Tantalum Chip Capacitor
 
-[https://www.futureelectronics.com/p/passives--capacitors--tantalum-capacitors/tmcmb0j107mtrf-vishay-1123412](https://www.futureelectronics.com/p/passives--capacitors--tantalum-capacitors/tmcmb0j107mtrf-vishay-1123412)
+https://www.futureelectronics.com/p/passives--capacitors--tantalum-capacitors/tpsd477m006r0100-kyocera-avx-2542561
