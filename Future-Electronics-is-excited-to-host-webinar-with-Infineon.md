@@ -1,0 +1,3 @@
+Future Electronics pleased with Infineon Webinar on LV MOSFET. Future Electronics is a global leader in the electronic components industry. Future Electronics’ award-winning customer service, global supply chain programs and industry-leading engineering design.
+
+[https://world.einnews.com/pr_news/unitedstates/746431890/future-electronics-and-infineon-to-host-webinar-on-lv-mosfet-technology](https://world.einnews.com/pr_news/unitedstates/746431890/future-electronics-and-infineon-to-host-webinar-on-lv-mosfet-technologyhttp://)
