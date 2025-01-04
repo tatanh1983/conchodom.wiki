@@ -1,0 +1,3 @@
+They will also learn about the OptiMOS™ range, designed for high-switching frequency applications, and the next generation of LV Si MOSFETs. Additionally, representatives from Future Electronics and Infineon will explain how StrongIRFET™ 2, with its improved RDS(on) and total gate charge (Qg), can enhance existing designs with minimal resources.
+
+https://whnt.com/business/press-releases/ein-presswire/746431890/future-electronics-and-infineon-to-host-webinar-on-lv-mosfet-technology/
