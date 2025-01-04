@@ -1,0 +1,3 @@
+Infineon’s latest LV MOSFETs are engineered to meet the demanding requirements of industrial applications, including enhanced power density and a wide safe-operating-area (SOA).
+
+[https://fox40.com/business/press-releases/ein-presswire/746431890/future-electronics-and-infineon-to-host-webinar-on-lv-mosfet-technology/](https://fox40.com/business/press-releases/ein-presswire/746431890/future-electronics-and-infineon-to-host-webinar-on-lv-mosfet-technology/http://)
