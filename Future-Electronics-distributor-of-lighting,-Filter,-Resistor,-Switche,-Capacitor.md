@@ -1,0 +1,3 @@
+During the webinar, participants will have the opportunity to explore the capabilities of Infineon’s silicon (Si), silicon carbide (SiC), and gallium nitride (GaN) technologies. They will also learn about the OptiMOS™ range, designed for high-switching frequency applications, and the next generation of LV Si MOSFETs.
+
+https://www.kxan.com/business/press-releases/ein-presswire/746431890/future-electronics-and-infineon-to-host-webinar-on-lv-mosfet-technology/
