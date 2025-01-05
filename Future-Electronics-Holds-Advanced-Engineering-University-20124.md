@@ -1,0 +1,3 @@
+Future Electronics, a global leader in electronics distribution, recently celebrated the successful conclusion of its annual Advanced Engineering University (AEU) 2024 event with a prestigious Closing Gala. Held at the company's headquarters in Pointe-Claire, Quebec, the event honored the outstanding achievements of employees and celebrated their contributions to the company's ongoing success.
+
+[https://business.theeveningleader.com/theeveningleader/article/getnews-2024-10-9-future-electronics-hosts-its-annual-advanced-engineering-university-2024-awards-gala](https://business.theeveningleader.com/theeveningleader/article/getnews-2024-10-9-future-electronics-hosts-its-annual-advanced-engineering-university-2024-awards-galahttp://)
