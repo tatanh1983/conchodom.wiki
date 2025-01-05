@@ -1,0 +1,3 @@
+AEU 2024, a five-day premier technical training and conference event, provided Future Electronics' sales and engineering teams with the latest insights into industry trends, innovations, and solutions. Over 50 classes were conducted by expert supplier partners, covering a range of cutting-edge technologies. 
+
+https://business.times-online.com/times-online/news/read/44350667/future_electronics_hosts_its_annual_advanced_engineering_university_2024_awards_gala
