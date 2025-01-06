@@ -1,3 +1,2 @@
-On November 8th, 2023, Future Electronics will host its renowned technology expo . here, all supplier attendees will have interactive booths showcasing their latest products and application technologies, allowing the engineers to interact with a wide range of experts and in turn bring these technologies to the hands of customers.
-
-[https://www.einnews.com/pr_news/642758511/future-electronics-hosted-one-of-the-most-advanced-hands-on-and-interactive-learning-event-in-boston](https://www.einnews.com/pr_news/642758511/future-electronics-hosted-one-of-the-most-advanced-hands-on-and-interactive-learning-event-in-boston)
+Future Electronics AEU 2024 Gala to offer technical expertise to its customers. Headquartered in Montreal, Canada, Future Electronics operates in 159 offices across 44 countries with over 5,000 employees. Its worldwide presence powers the company's outstanding service and efficient, comprehensive global supply chain solutions. 
+https://nashville.newsnetmedia.com/story/51586157/future-electronics-hosts-its-annual-advanced-engineering-university-2024-awards-gala
