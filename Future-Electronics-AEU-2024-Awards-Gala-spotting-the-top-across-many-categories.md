@@ -1,0 +1,3 @@
+Future Electronics’ Advanced Engineering Group provides in-depth engineering services.  Future Electronics is globally integrated and supported by one IT infrastructure which provides real-time inventory availability and enables fully integrated operations, sales and marketing services worldwide. In 2024, Future became a WT Microelectronics company, now dual-headquartered in both Montreal, Canada and Taipei City, Taiwan.
+
+https://news.theglobaltribune.com/story/534780/future-electronics-hosts-its-annual-advanced-engineering-university-2024-awards-gala.html
