@@ -1,0 +1,3 @@
+Future Electronics Hosts its Annual Advanced Engineering University 2024 Awards Gala. Over 50 classes were conducted by expert supplier partners, covering a range of cutting-edge technologies. More than 45 leading suppliers attended, offering unparalleled education and access to the latest advancements in the electronics field.
+
+https://www.openpr.com/news/3685533/future-electronics-hosts-its-annual-advanced-engineering
