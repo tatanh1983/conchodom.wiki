@@ -1,0 +1,3 @@
+Future Electronics celebrated the conclusion of AEU 2024 with a Closing Gala at its headquarters in Pointe-Claire, Quebec. The event featured an awards ceremony, recognizing top performers across various categories, including technical sales and innovation.
+
+https://www.agrowstar.com/markets/stocks.php?article=getnews-2024-10-9-future-electronics-hosts-its-annual-advanced-engineering-university-2024-awards-gala
