@@ -1,3 +1,3 @@
-BAT54SW Series 30 V 600 mA Surface Mount Schottky Barrier Diode - SOT-323
+NSR0320MW2T1 Series 20 V 50 uA Surface Mount Schottky Barrier Diode - SOD-323
 
-[https://www.futureelectronics.com/p/semiconductors--discretes--diodes--schottky-diodes/bat54sw-7-f-diodes-incorporated-4009812](https://www.futureelectronics.com/p/semiconductors--discretes--diodes--schottky-diodes/bat54sw-7-f-diodes-incorporated-4009812)
+https://www.futureelectronics.com/p/semiconductors--discretes--diodes--schottky-diodes/nsr0320mw2t1g-onsemi-2184714
