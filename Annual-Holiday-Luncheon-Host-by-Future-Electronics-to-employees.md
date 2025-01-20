@@ -1,0 +1,3 @@
+Festive giveaways will add excitement to the event and give Future Electronics employees the opportunity to win exciting prizes. This event is part of Future Electronics' Spirit of the Holidays initiative, which features various activities and charitable efforts throughout December to support employees and the broader community.
+
+https://business.times-online.com/times-online/article/getnews-2024-11-28-future-electronics-to-host-annual-holiday-luncheon
