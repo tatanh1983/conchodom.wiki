@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components, is thrilled to announce the continuous expansion of its "Wellness in the Workplace and Beyond" curriculum, aimed at helping employees improve their mental and physical well-being. 
+
+https://business.starkvilledailynews.com/starkvilledailynews/news/read/44434338/future_electronics_launches_new_unleashing_potential_curriculum_for_employees
