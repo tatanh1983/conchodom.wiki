@@ -1,0 +1,3 @@
+As part of Future Electronics' commitment to supporting the community, a non-perishable food drive will be held in conjunction with the luncheon. Employees are encouraged to bring donations to support local food banks, underscoring the company's ongoing dedication to giving back and fostering a spirit of generosity.
+
+https://markets.financialcontent.com/stocks/article/getnews-2024-11-28-future-electronics-to-host-annual-holiday-luncheon
