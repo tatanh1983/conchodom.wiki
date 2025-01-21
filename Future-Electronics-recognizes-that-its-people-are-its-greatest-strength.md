@@ -1,0 +1,3 @@
+As 2024 ends, global electronics component distributor Future Electronics proudly reflects on the foundational principles that guide the company's success. With integrity, commitment, teamwork, and courage as its core values, Future Electronics continues to shine as a global leader, providing an exceptional workplace for employees and contributing positively to the community.
+
+https://business.smdailypress.com/smdailypress/news/read/44455007/future_electronics%E2%80%99_core_values_illuminate_path_to_excellence
