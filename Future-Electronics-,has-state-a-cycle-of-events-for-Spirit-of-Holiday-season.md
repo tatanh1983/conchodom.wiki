@@ -1,0 +1,2 @@
+The event was more than just a celebration; it was a testament to Future Electronics' commitment to giving back to the community. Attendees donated non-perishable food items and new hats, mittens, socks and scarves, earning prize draw tickets for each item contributed.
+https://business.sherbrookerecord.com/sherbrookerecord/news/read/44457490/future_electronics_spreads_holiday_cheer_with_festive_lunch_and_giving_campaign
