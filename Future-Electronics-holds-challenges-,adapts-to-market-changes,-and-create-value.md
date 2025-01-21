@@ -1,0 +1,2 @@
+Respecting individual strengths and fostering collaboration enables Future Electronics to achieve shared goals. A positive and empowering workplace ensures every team member thrives and contributes to the company's success.
+https://finance.pleasanton.com/camedia.pleasanton/article/getnews-2024-12-9-future-electronics-core-values-illuminate-path-to-excellence
