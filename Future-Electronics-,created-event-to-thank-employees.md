@@ -1,0 +1,2 @@
+The generosity of employees was rewarded with chances to win exciting prizes, including gift cards, electronics and more. The donated items were then placed around Future Electronics' two "Community Trees."
+https://freepressreleasedb.com/pr/future-electronics-to-host-annual-holiday-luncheon-PR342620/
