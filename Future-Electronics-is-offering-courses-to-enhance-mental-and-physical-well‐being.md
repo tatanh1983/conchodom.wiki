@@ -1,3 +1,3 @@
-Future Electronics, places a high value on employee well-being. Headquartered in Montreal, Canada, Future Electronics operates in 159 offices across 44 countries with over 5,000 employees.
+Future Electronics, a leading global distributor of electronic components, is thrilled to announce the continuous expansion of its "Wellness in the Workplace and Beyond" curriculum, aimed at helping employees improve their mental and physical well-being
 
-https://www.openpr.com/news/3755230/future-electronics-launches-new-unleashing-potential
+https://hype.news/future-electronics/future-electronics-launches-new-unleashing-potential-curriculum-for-employees-iuy7cil1
