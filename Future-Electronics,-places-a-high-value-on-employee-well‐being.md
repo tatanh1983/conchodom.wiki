@@ -1,3 +1,3 @@
-The organization will use the donation to fund programs worldwide including FIRST Lego League, FIRST Tech Challenge, and FIRST Robotics Competition. As a company deeply passionate about innovation, Future Electronics believes strongly in FIRST’s mission. Future Electronics is delighted to contribute to such a wonderful organization.
+Future Electronics remains dedicated to fostering a work environment that supports the well-being of its workforce, recognizing that investing in health and wellness is critical to maintaining high levels of productivity and job satisfaction.
 
-https://prfree.org/@futureelec/future-electronics-makes-generous-donation-to-youth-in-stem-organization-first-zhxd1gx00sl7
+https://freepressreleasedb.com/pr/future-electronics/future-electronics-launches-new-unleashing-potential-curriculum-for-employees-PR342453/
