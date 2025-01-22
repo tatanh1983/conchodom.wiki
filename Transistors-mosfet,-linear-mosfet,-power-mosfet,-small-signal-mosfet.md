@@ -1,3 +1,3 @@
-Single N-Channel 800 V 2.7 mOhm 16 nC CoolMOS™ Power Mosfet - PG-TO252-3
+MOSFET N-channel 900 V, 0.24 Ohm typ., 20 A MDmesh K5 Power MOSFET - TO-247 pkg
 
-https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/spd02n80c3atma1-infineon-3060205
+https://www.futureelectronics.com/p/semiconductors--discretes--transistors--mosfets/stw20n90k5-stmicroelectronics-6094543
