@@ -1,0 +1,3 @@
+Future Electronics has reinforced their position as leader in components for Energy Innovation. Future Electronics' award-winning customer service, global supply chain programs and industry-leading engineering design services have made the company a strategic partner of choice.
+
+https://rivercountry.newschannelnebraska.com/story/52165997/future-electronics-launches-quarterly-digital-campaign-focused-on-energy-innovation
