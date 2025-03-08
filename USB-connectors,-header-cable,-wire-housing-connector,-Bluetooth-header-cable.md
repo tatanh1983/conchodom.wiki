@@ -1,3 +1,3 @@
-AMPSEAL 35 Position Latch Lock Crimp Terminal Free Hanging Plug Housing
+DTHD Series 1 Position Wire-to-Wire Male Pin Automotive Connector
 
-https://www.futureelectronics.com/p/interconnect--connectors-rectangular-plastic-industrial/776164-1-te-connectivity-2424471
+https://www.futureelectronics.com/p/interconnect--connectors-rectangular-plastic-industrial/dthd04-1-8p-te-connectivity-7082097
