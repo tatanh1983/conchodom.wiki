@@ -1,0 +1,3 @@
+Employees came together to collect 4000 pounds of winter essentials, including gloves, hats, scarves, and socks, for the West Island Mission. The size of the donation was noted by the West Island Mission's staff as one of the most significant contributions they have ever received from a company
+
+https://markets.financialcontent.com/stocks/article/getnews-2025-1-15-future-electronics-employees-collect-record-donations-for-west-island-mission
