@@ -1,0 +1,3 @@
+Future Electronics, a global leader in electronic component distribution, proudly celebrated its Core Values at a recent presentation held at the Memphis Area Distribution Center (MADC). The event, attended by the management and salaried teams on November 20, emphasized the company's unwavering commitment to its guiding principles: integrity, commitment, teamwork, and courage.
+
+https://hype.news/future-electronics/future-electronics-presents-core-values-at-memphis-area-distribution-center-xqnhxvu9
