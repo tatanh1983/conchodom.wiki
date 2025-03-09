@@ -1,0 +1,2 @@
+Future Electronics has been working with the West Island Mission since the COVID-19 pandemic, when the company launched an electronic donation campaign and matched employee contributions. Following the return to the office, the company expanded its support to include physical collections of non-perishable goods and essential items.
+https://news.conversationpoint.com/story/486144/future-electronics-launches-build-hope-together-charitable-foundation-to-uplift-and-empower-local-communities.html
