@@ -1,0 +1,3 @@
+Future Electronics, a leading global distributor of electronic components and technology solutions, is proud to announce the launch of its latest quarterly digital campaign centered on Energy Innovation. This initiative underscores the company's commitment to empowering its customers with solutions in power generation, energy storage, EV charging, and everything in between.
+
+https://hype.news/future-electronics/future-electronics-launches-quarterly-digital-campaign-focused-on-energy-innovation-gm9wawcq
