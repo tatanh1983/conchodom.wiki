@@ -1,0 +1,3 @@
+Future Electronics is pleased to announce the success of its recent non-perishable food and winter essentials drive, organized by its Human Resources Department. Employees came together to collect 4000 pounds of winter essentials, including gloves, hats, scarves, and socks, for the West Island Mission.
+
+https://hype.news/future-electronics/future-electronics-employees-collect-record-donations-for-west-island-mission-5b3cm4ij
