@@ -1,0 +1,3 @@
+This drive was made possible through the generous participation of Future Electronics employees and the organizational efforts of the company's Facilities team. It reflects the company's continued commitment to fostering teamwork and giving back to the communities it serves.
+
+https://www.newsnetmedia.com/story/52182239/future-electronics-launches-build-hope-together-charitable-foundation-to-uplift-and-empower-local-communities
