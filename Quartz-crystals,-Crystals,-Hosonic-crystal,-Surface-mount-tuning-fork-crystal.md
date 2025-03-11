@@ -1,0 +1,3 @@
+ABM3 Series 25 MHz ±20 ppm 18 pF -40 to +85°C SMT Miniature Ceramic Crystal
+
+https://www.futureelectronics.com/p/electromechanical--timing-devices--crystals/abm3-25-000mhz-d2y-t-abracon-3024760
