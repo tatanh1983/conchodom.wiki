@@ -1,3 +1,3 @@
- TS393 Series 16 V 600 pA SMT Micropower Dual CMOS Voltage Comparator - SOP-8
+TS86 Series 1 Element Rail to Rail Micropower BiCMOS Comparator - SOT-23-5
 
-[https://www.futureelectronics.com/p/semiconductors--analog--amplifiers--general-purpose/ts393idt-stmicroelectronics-1027334](https://www.futureelectronics.com/p/semiconductors--analog--amplifiers--general-purpose/ts393idt-stmicroelectronics-1027334)
+https://www.futureelectronics.com/p/semiconductors--analog--amplifiers--general-purpose/ts861ilt-stmicroelectronics-4186178
