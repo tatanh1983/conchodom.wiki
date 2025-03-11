@@ -1,3 +1,3 @@
-Capacitors website containing a full tantalum chip capacitor selection of many sizes and types from several different manufacturers including AVX & Vishay. Choices include wet tantalum capacitor, 1 uf, 10uf tantalum electrolytic capacitor, etc.
+TAJ Series 10 uF ±10% 16 V Surface Mount Standard Tantalum Chip Capacitor
 
-[https://www.futureelectronics.com/c/passives/capacitors--tantalum-capacitors](https://www.futureelectronics.com/c/passives/capacitors--tantalum-capacitors)
+https://www.futureelectronics.com/p/passives--capacitors--tantalum-capacitors/taja106k016rnjv-kyocera-avx-5854724
